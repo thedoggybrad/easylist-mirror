@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: ZzlJdPoYb/3PPtM+FPwtaQ
-! Version: 202611290912
+! Checksum: BU8CNeJaclvQwT89/KD+cw
+! Version: 202611290922
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 29 Nov 2026 09:12 UTC
+! Last modified: 29 Nov 2026 09:22 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -401,7 +401,7 @@ ru##[title="Выбрать соцсеть для шаринга"]
 ||weacom.ru/static/presentations/telegram/
 ||webagent.mail.ru^$domain=~webagent.mail.ru
 ||wintorrents.ru/soc_knopki_ya.png
-||yani.tv/promo-iframe$domain=yummy-ani.me|yummy-anime.ru|yummyani.me
+||yani.tv/promo-iframe$domain=yummy-ani.me|yummyani.me
 ! *** ruadlist:bitblock/social_specific_hide.txt ***
 ruwiki.ru###Article-toolbar__button_share
 kinofilms.ua###KFside > aside a[href*="facebook.com/"]
@@ -3132,10 +3132,10 @@ mybryansk.ru##article ~ .socShare + h2
 drukarnia.com.ua##article ~ .sticky > .justify-center
 bloomchain.ru##article ~ div[class] > .btn-link ~ [class]
 fontanka.ru#?#article ~ section:-abp-has(> div[class^="links_"])
-yummy-ani.me,yummy-anime.ru,yummyani.me##aside .ban_ner
+yummy-ani.me,yummyani.me##aside .ban_ner
 sichnews.ua##aside .is-layout-flow > h2:first-child
 kriminal.net.ua#?#aside .widget:-abp-has(> .body > .widget_html_block > [src*="facebook"])
-yummy-ani.me,yummy-anime.ru,yummyani.me##aside > #recommends
+yummy-ani.me,yummyani.me##aside > #recommends
 vsthemes.org#?#aside > .aside-block:-abp-has([data-clickgoal*="social"])
 fakty.com.ua##aside > .aside-title:first-child
 winitpro.ru##aside > .block-search
@@ -5253,6 +5253,7 @@ sports.ru#?#.aside-news-list__item:-abp-has(a[href^="https://trbna.co/"])
 comments.ua##.atlanta
 rlsnet.ru##.attention-modal
 speka.ua##.author-card__controls
+agroreview.com,agroweek.com##.awgs
 lolz.guru##.axsBackground
 serfery.ru##.b-accept-cookie
 factor.ua##.b-app-banner
@@ -7741,6 +7742,7 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 shelter.in.ua##[data-ad-slot]
 uakino-hd.com##body:not(#id):style(padding-top: 0 !important)
 igromania.ru##html.is-mobile [class^="MaterialsManufacturerPage_infiniteWrap"] > div[class^="InfiniteScrollWrap_content"] > div[style^="margin-bottom:"] ~ div[style^="margin-bottom:"]
+yummyani.me##img[src^="/assets/AdBlock"]
 libertycity.*,vgtimes.*##+js(href-sanitizer, [href*="url=https"], ?url)
 libertycity.*,vgtimes.*##+js(prevent-setTimeout, ad_fullscreen_shown)
 !
@@ -7790,6 +7792,7 @@ profinance.ru##main.markets-layout > .content-grid > aside
 ! news
 ?from=$document,xmlhttprequest,removeparam=from,domain=libertycity.net|libertycity.ru|vedomosti.ru|vgtimes.com|vgtimes.ru
 ||digitalcaramel.com/caramel.sdk.js
+||yummyani.me/assets/AdBlock
 !
 ?source=liveball.$popup,domain=liveball.im|liveball.sx
 ||cdn.lbs.pw/st/
