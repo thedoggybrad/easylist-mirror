@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: lMwubLYsoUCrhRMgFZQG7Q
-! Version: 202611292222
+! Checksum: DJYH2b51abGeWwZir7hc5g
+! Version: 202611292232
 ! Title: Dandelion Sprout's Nordic Filters+EasyList
-! Last modified: 29 Nov 2026 22:22 UTC
+! Last modified: 29 Nov 2026 22:32 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md
 !
@@ -8784,7 +8784,7 @@ _prebid.js$script
 ! *** easylist:easylist/easylist_general_block_dimensions.txt ***
 -120-600.
 -120_600_
--120x600-
+-120x600-$image,subdocument
 -120x600.
 -120x600_
 -160-600.
@@ -65650,6 +65650,7 @@ browsershots.org#@#.advert_area
 ||yizjfsgpdtkpq.space^
 ||yjakwxjgjdweg.site^
 ||yjbbefafnukqy.com^
+||yjcdjgtiqhiqr.site^
 ||yjfhpbpnofkne.website^
 ||yjfivvaueahxg.space^
 ||yjflqogyltlsc.website^
@@ -83693,6 +83694,7 @@ imgbabes.com##div[style^="width:604px;"]
 interglot.com,sodapdf.com,stopmalvertising.com##div[style^="width:728px;"]
 ebay.com##div[title="ADVERTISEMENT"]
 metropcs.mobi##div[title="Advertisement"]
+zemail.me##div[wire\:name="ad-banner"]
 presearch.com##div[x-show*="_ad_click"]
 adblock-tester.com##embed[width="240"]
 staige.tv##fanpage-club-sponsor
