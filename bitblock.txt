@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 024NsRf2aNngjQ5X8hQ7FA
-! Version: 202611290952
+! Checksum: EoWaaddqW1it3bVnUEs9tg
+! Version: 202611291003
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 29 Nov 2026 09:52 UTC
+! Last modified: 29 Nov 2026 10:03 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1099,6 +1099,7 @@ economistua.com##.cp-slidein-popup-container
 ukrsport.pro##.cs-follow
 ukrsport.pro##.cs-social
 banker.ua##.cs_telegram-container
+computerra.ru##.cta-row
 rbc.ru##.cta-social-block
 bzh.life##.cta-subscribe
 topgir.com.ua##.custom-html-widget > blockquote
@@ -2315,6 +2316,7 @@ edabez.ru,nsn.net.ua##.social-bottom
 eadaily.com,toneto.net,zn.ua##.social-box
 ficbook.net,keenetic.ru,patrol.police.gov.ua,speka.ua##.social-btn
 nikopolnews.net,unian.info,unian.net,unian.ua##.social-btn-bottom
+computerra.ru##.social-btns
 gismeteo.ru##.social-btns-wrapper
 ecology-of.ru,gamestatus.info,wotpack.ru##.social-button
 regions.ru##.social-button-desktop
@@ -3041,7 +3043,6 @@ ukrs.com.ua##a[class^="finewp-social-icon-"][target="_blank"]
 vgorodekirove.ru##a[class^="soc_"]
 motor.ru##a[href$="/motorru"][target="_blank"][class]
 mogilev.online##a[href*="://t.me/"]
-computerra.ru##a[href*="://tele.click/"]
 domodedovod.ru##a[href*="https://t.me/"]
 bel.ru##a[href*="news"][href*="favid"]
 osnova.news##a[href*="share_"]
@@ -7739,6 +7740,7 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 !
 ! косметические правила и скриплеты
 ! news
+computerra.ru##.banner-top
 shelter.in.ua##[data-ad-slot]
 uakino-hd.com##body:not(#id):style(padding-top: 0 !important)
 igromania.ru##html.is-mobile [class^="MaterialsManufacturerPage_infiniteWrap"] > div[class^="InfiniteScrollWrap_content"] > div[style^="margin-bottom:"] ~ div[style^="margin-bottom:"]
@@ -7791,6 +7793,7 @@ profinance.ru##main.markets-layout > .content-grid > aside
 ! сетевые правила
 ! news
 ?from=$document,xmlhttprequest,removeparam=from,domain=libertycity.net|libertycity.ru|vedomosti.ru|vgtimes.com|vgtimes.ru
+||campaigns.computerra.ru/
 ||digitalcaramel.com/caramel.sdk.js
 ||yummyani.me/assets/AdBlock
 !
