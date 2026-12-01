@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: kFMoKueKSG/BI6mvafLbmQ
-! Version: 202612011653
+! Checksum: k8nWG4tIBBoOtCCa31Lr5A
+! Version: 202612011702
 ! Title: ABP filters
-! Last modified: 01 Dec 2026 16:53 UTC
+! Last modified: 01 Dec 2026 17:02 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -2199,7 +2199,7 @@ aternos.org#$#replace-argument document.querySelector 0 JhDBwAcDYbiVU nonexisten
 minecraftskins.com#$#replace-argument document.querySelector 0 pk/ nonexistent; replace-argument document.querySelector 0 page-kit.io/sdk.js nonexistent; override-property-read as_loader_version true
 ! #CV-5018
 ||ridge-river-cdn-92.workers.dev^$domain=modesdemploi.fr
-modesdemploi.fr#$#abort-on-property-write _ad_blocker_detected; abort-on-property-write _unblock_aa
+bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-read document.currentScript
 ! #CV-4780
 theisleofthanetnews.com#$#hide-if-matches-xpath './/a[contains(@href,"communityjournalism") or contains(@href,"academyfmthanet") or contains(@href,"impress.press") or contains(@href,"cookeandco") or contains(@href,"rsp.co.uk") or contains(@href,"ekctraining.ac.uk") or contains(@href,"com.cab.despatch") or contains(@href,"thepalacecinema.co") or contains(@href,"javessecurity.com") or contains(@href,"medixishealthcare.co") or contains(@href,"foodanddrinkshop") or contains(@href,"unionchurchmargate.org/food-for-thought") or contains(@href,"hbthanet.com") or contains(@href,"johnston-marketing.co") or contains(@href,"thanet.domestics")]/img[@data-ll-status]/ancestor::div[2]'
 ! #CV-1935
