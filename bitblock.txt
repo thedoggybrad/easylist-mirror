@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: UxpbJOE6CdOcmOzfBWOwPQ
-! Version: 202612010913
+! Checksum: ad45hPT70rCM8EoznKGelA
+! Version: 202612010923
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 01 Dec 2026 09:13 UTC
+! Last modified: 01 Dec 2026 09:23 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -411,8 +411,6 @@ filmy-2017.online###Vk-group
 sochi.com###ab-sidebar
 radio.nv.ua###allrecords > div:last-child .tn-atom[href] > img
 news-tape.ru###ampz_sidebar
-theins.ru###articleContainer div[class] > ul[id]
-theins.ru###articleTopShares
 podrobnosti.ua#?##article_content > p:-abp-has(> a[href^="https://t.me/"])
 tv-gubernia.ru###banner_telegram
 zaholovok.com.ua###block-banerforma
@@ -1885,7 +1883,6 @@ kurufin.ru##.polotno + .add1
 popcake.news##.popcake-max-banner-wrap
 peterburg2.ru##.popover-container
 lelang.su##.popular2
-theins.ru##.popup > div > nav ~ ul
 highload.tech##.popup-bottom
 vtomske.ru##.portal-foot-social
 cxid.media##.post-banner
@@ -3308,12 +3305,14 @@ hightech.plus,lipetsknews.ru,myliski.ru,newskrasnodar.ru,newtambov.ru,ngzt.ru,pg
 yamal-media.ru##div[class^="article_ShareBlockWrapper"]
 russiatoday.ru##div[class^="article__share "]
 greenpost.ua##div[class^="article_share_side_"]
+theins.ru##div[class^="bottomSocials_wrapper_"]
 mayaksbor.ru##div[class^="d-news-comments-share"]
 trashbox.mobi,trashbox.ru##div[class^="div_social_"]
 btu.org.ua##div[class^="dle_b_telegram"]
 ekabu.ru##div[class^="f-social-container"]
 bombardir.ru##div[class^="flyin-"]
 food.ru##div[class^="footer_socialLinks"]
+theins.ru##div[class^="footer_socialsOnly_"]
 rutube.ru##div[class^="freyja_char-share-url__buttons"]
 domclick.ru##div[class^="ftr-styles-socialNetworks-"]
 liveresult.ru##div[class^="iconblock"]
@@ -3335,6 +3334,7 @@ sportsdaily.ru##div[class^="shareButtons_"]
 yamal-media.ru##div[class^="share_Share"]
 iz.ru##div[class^="share_bottom"]
 78.ru##div[class^="sharing-row_container_"]
+theins.ru##div[class^="sidebarMenu_socialsBlock_"]
 glavagronom.ru##div[class^="socIcons"]
 buzulukday.ru,cybersport.ru,nsday.ru,orenday.ru,perevolockday.ru,saltday.ru,sorochinskday.ru##div[class^="social"]
 ukrlib.com.ua##div[class^="social-box-item"]
@@ -3347,6 +3347,7 @@ timeweb.cloud##div[class^="socialBlock-"]
 sportsdaily.ru##div[class^="socialList_social_"]
 360tv.ru##div[class^="socialSnackbar"]
 zarplata.ru##div[class^="socialbuttons"]
+theins.ru##div[class^="socialsWidget_wrapper_"]
 dostfilms.org##div[class^="socnet"]
 zr.ru##div[class^="styled__SubscribeSocial"]
 diletant.media##div[class^="styles__SocialsWrapper-sc-"]
@@ -3433,7 +3434,6 @@ v-variant.com.ua##footer a[aria-label$=" link"][target="_blank"]
 dline-media.com##footer a[href$="media"][target="_blank"]
 banki.ru##footer a[target="_blank"][rel][data-title]
 zaycev.net##footer a[target="_blank"][title^="Официальн"]
-theins.ru##footer div > nav ~ ul
 voshod-solnca.ru#?#footer div:-abp-has(> .footer__column-header ~ #vk-footer)
 obukhiv.info#?#footer div:-abp-has(> a[href*="://t.me/"])
 eda.ru#?#footer div:-abp-has(> div > [title="vkontakte"])
@@ -4752,7 +4752,6 @@ mamba.ru#?##app section:-abp-has(> div[class] > form#closeCookieBanner)
 vk.com###app_container_outer + div[style]
 terrikon.com###appeal
 novayagazeta.ru#?##article-body div:-abp-has(> div > div > [placeholder])
-theins.ru#?##articleContainer > div:-abp-has(form [name="email"])
 martrending.ru###article_likes
 nv.ua###async_subscribe_block
 avtosale.ua###backgroundPopup
@@ -6548,9 +6547,11 @@ silver.ru##[class^="button-subscribe_news"]
 svoi.ru##[class^="component__StyledCookieBanner"]
 byxatab.com##[class^="donat_block"]
 vgorode.ua##[class^="donate_"]
+theins.ru##[class^="header_supportUs_"]
 timeweb.cloud##[class^="jivoButton-"]
 znanija.com##[class^="mobile-app-store-"]
 onlinemschool.com##[class^="oms_gp"]
+theins.ru##[class^="sideNewsList_vpnButtonInline_"]
 podarkus.ru##[class^="styles-module_footer_"] > [class^="styles-module_right_"]
 livejournal.com##[cookies-alert]
 postimees.ee##[custom-classes^="structured-content__block--coma"]
@@ -6663,7 +6664,6 @@ mmr.net.ua,my.rv.ua,rivne.media,vsviti.com.ua##a[href*="/support"][target="_blan
 freesoft.ru##a[href*="/yandex-browser.html"]
 finobzor.ru,politobzor.net,warfiles.ru##a[href*="://auction.vo-media.ru/"]
 itcrowd.top##a[href*="://donate.stream/"]
-theins.ru##a[href*="://donate.theins.ru/"]
 tvrain.tv##a[href*="DONAT"]
 www.rambler.ru##a[href*="_promo-widget_"]
 advetime.ru##a[href*="adveshop.com"]
@@ -6931,9 +6931,11 @@ culture.ru##div[class^="styles_CookieNotify"]
 auchan.ru##div[class^="styles_acceptCookieAlert"]
 kufar.by##div[class^="styles_webpush_banner"]
 parlament.ua##div[class^="subscribe-text-block"]
+theins.ru##div[class^="subscribeWidget_wrapper_"]
 okko.tv##div[class^="toast-list_containerDown"]
 avito.ru##div[class^="top-banner-root-"]
 userstyles.org#?#div[class^="us-stylecard--"]:-abp-has(> .fallbackDiv)
+theins.ru##div[class^="vpnWidget_wrapper_"]
 bibliofond.ru##div[class^="widget-promo"]
 shotam.info##div[class^="wp-block-ugb-"],div[class^="wp-block-ugb-"] + div
 t-j.ru##div[data-analytics="banner"]
@@ -7096,6 +7098,7 @@ remanga.org##section[aria-label="Notifications alt+T"]
 rutube.ru##section[aria-label="RUTUBE x PREMIER"]
 allsks.ru##section[class*="a-cookies"]
 vk.com,vk.ru##section[class*="vkitRecommendationBlock_"]
+theins.ru##section[class^="supportStack_stack_"]
 kaspersky.ru##section[data-at-selector="cookie-banner"]
 esports.ru##section[data-name="container/section"]:nth-child(-n+3) > div.block.overflow-hidden
 habr.com##section[id^="promo_block_"]
@@ -7950,7 +7953,6 @@ myshared.ru#@#.ya-share2_inited
 @@/youtube.png$domain=metalarea.org|samforum.org
 @@_facebook.png$domain=antivirus.ua
 @@||194.186.171.75/images/default2/default/ui-userbar/
-@@||1worldonline.com^$domain=theins.ru
 @@||500px.com/unity/img/icons/userbar/
 @@||addthis.com/js/250/addthis_widget.js$domain=tomtom.com
 @@||apester.com^$domain=aif.ru|bigpicture.ru|football.ua|kfund-media.com|kp.ru|vokrugsveta.ru
