@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: bzn0wlpLz86NsOhoi2ZkdQ
-! Version: 202612031352
+! Checksum: 5/3eYruNZPsM20T5B2Lf8A
+! Version: 202612031402
 ! Title: ABPVN List
-! Last modified: 03 Dec 2026 13:52 UTC
+! Last modified: 03 Dec 2026 14:02 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://abpvn.com/
 !
@@ -10,8 +10,8 @@
 !
 ! *** abpvn:filter/abpvn.txt ***
 ! id: D4028CDD-3D39-4624-ACC7-8140F4EC3888
-! Last modified: 03 Dec 2026 17:04:46 UTC+7
-! Diff-Path: patches/20261203170446955.patch#abpvn
+! Last modified: 03 Dec 2026 20:51:22 UTC+7
+! Diff-Path: patches/20261203205122609.patch#abpvn
 ! Diff-Expires: 60 minutes
 !
 ! ABPVN List filter
@@ -993,6 +993,7 @@ docufind.org.uk/wp-content/themes/vlxx/js/*-adx.js$script
 ||sexdiaryx.to$csp=script-src 'self' 'unsafe-eval'
 ||sexmupxinh.net^*.gif$image,domain=sexmupxinh.net
 ||sexviet88.cam^*.gif
+||sexvietnamonline.com^*.gif$image
 ||sharelink.me/images/*.gif$domain=sexviet69.cc
 ||truyensextv.com/anh/$image
 ||truyensextv.com^*.gif
@@ -1011,7 +1012,7 @@ docufind.org.uk/wp-content/themes/vlxx/js/*-adx.js$script
 !---------- ABPVN Adult Element Hide ---------------
 18tube.uk##.ads-gated
 @@||lxmanga.top$generichide
-aphimsex.com,sexmupxinh.net,haysexhihi.biz##.xx-ads
+aphimsex.com,sexmupxinh.net,haysexhihi.biz,sexvietnamonline.com##.xx-ads
 buomtv.guru##._1vguhxv.cosll6e._3yp41v.row-3.lgy>._1lbf8q9
 buomtv.guru##._1vguhxv.cwzsl22.czdj0j5.c1skg1w3.c1q1n9rc.c1f8a55r.c2wbcgy.c1qs0lzc.cq980mc.cosll6e.cjq7bud.c10dklm2.c1xtmnwt.dlnefd1
 buomtv.guru##._9xtpcl.c1mnguco.c9pdtme.c1q1n9rc.c1f8a55r.c2wbcgy.c1qs0lzc.cq980mc.cosll6e.cxngf0m.c199xq07.c1xtmnwt
@@ -1084,6 +1085,9 @@ sexmupxinh.net,haysexhihi.biz,laalmirchitakeaway.co.uk##.catfish-top
 sexphimhayw.pro,xphimsexvl.com##.quangcaomobile
 sextop.asia##div[style^="position:fixed;inset:0px;z-index:100000;"]
 sextop.asia,dynadot.rsocdomains.com###video_player ~ div[id]
+sexvietnamonline.com###vl-header-wrapper
+sexvietnamonline.com##body {overflow: auto !important}
+sexvietnamonline.com##body>div
 sojazzorchestra.com###popup-ad-box
 sojazzorchestra.com##.banner-ad
 streamobs.net###AgeModal
