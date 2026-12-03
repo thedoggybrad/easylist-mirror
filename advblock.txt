@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: O1wCXlMLzbl9pLGYyhRd9w
-! Version: 202612031433
+! Checksum: ijqGz82M7Akm/iBNcHGjGA
+! Version: 202612031442
 ! Title: RU, UA, UZ, KZ
-! Last modified: 03 Dec 2026 14:33 UTC
+! Last modified: 03 Dec 2026 14:42 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -24198,6 +24198,7 @@ pikabu.ru#?#article:-abp-has(> .story__main > div:only-child)
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] + div[class])
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] + header > :empty)
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] + header > div > span:empty:only-child)
+pikabu.ru#?#article:-abp-has(> .story__main > div[class] > div:empty)
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] ~ :empty ~ div[class])
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] ~ :not([class]))
 pikabu.ru#?#article:-abp-has(> .story__main > div[class] ~ span)
