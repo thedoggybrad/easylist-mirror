@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: mhcR4JP//FF3xEC66hRP0A
-! Version: 202612040822
+! Checksum: VjAoaKN72+VkfYXp9rphoQ
+! Version: 202612040832
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 04 Dec 2026 08:22 UTC
+! Last modified: 04 Dec 2026 08:32 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -7745,6 +7745,7 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 !
 ! косметические правила и скриплеты
 ! news
+vkplay.ru###eva-subnav-alabuga
 cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top###main_content > a[href^="/oxita/"]
 cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top###main_content > div > a[href^="/oxita/"]
 tproger.ru##+js(abort-on-property-read, Element.prototype.attachShadow)
@@ -7770,6 +7771,7 @@ libertycity.*,vgtimes.*##+js(prevent-setTimeout, ad_fullscreen_shown)
 !
 ! сетевые правила
 ! news
+/6kqkl?$third-party,xmlhttprequest
 /endpoints/materials/otvetai*.$~third-party,xmlhttprequest
 /plugins/kinobalancer/assets/front/vdeos/otvetai$media,~third-party
 ?from=$document,xmlhttprequest,removeparam=from,domain=libertycity.net|libertycity.ru|vedomosti.ru|vgtimes.com|vgtimes.ru
