@@ -1,8 +1,8 @@
 [Adblock Plus 1.1]
-! Checksum: rbQWAuFz130i3nJTULKD9A
-! Version: 202612041052
+! Checksum: K5M+32qA2alXRmQXba+XjQ
+! Version: 202612041102
 ! Title: EasyPrivacy without international filters
-! Last modified: 04 Dec 2026 10:52 UTC
+! Last modified: 04 Dec 2026 11:02 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -1876,6 +1876,7 @@
 /pixel.modern.js
 /pixel.track
 /pixel/email/*$image
+/pixel/ndp.js
 /pixel/nvrwe?
 /pixel/sbs?
 /pixel/view?
@@ -8487,6 +8488,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||relay-prod.typeracer.com/flags/
 ||relay.fiverr.com^
 ||remarkable.com/api/proxy/marker
+||rentecdirect.com/lib/rentec/analytics
 ||report.senzia.cc^
 ||reports.tunein.com^
 ||researchgate.net/beacon/
