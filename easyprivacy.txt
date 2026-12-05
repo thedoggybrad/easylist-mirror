@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612050552
+! Version: 202612050600
 ! Title: EasyPrivacy
-! Last modified: 05 Dec 2026 05:52 UTC
+! Last modified: 05 Dec 2026 06:00 UTC
 ! Expires: 4 days (update frequency)
-! Commit: f06fb6d1977467e997491ad9e8d6d580f168a9f2
+! Commit: c02fcb614844111af4f11a1c24ee24abdbc2803b
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -980,6 +980,7 @@
 /ezoicanalytics.js
 /ezytrack.js
 /f.gif?
+/facebook-capi/event
 /facebook-pixel-worker.js
 /facebook-pixel.js
 /facebook/pixel.js
@@ -1346,6 +1347,7 @@
 /intake/v2/rum.js
 /interaction/beacon
 /intercept/intercept.js
+/iokarsten/event
 /IOL.Analytics.Tracking.min.js
 /IPbeacon.min.js
 /ipdvdc.min.js
@@ -1870,6 +1872,7 @@
 /pix.gif?
 /pixall.min.js
 /pixel-caffeine/build/frontend.js
+/pixel-events.js
 /pixel-manager.js?
 /pixel-tracker.js
 /pixel-tracking.
