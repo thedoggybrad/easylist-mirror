@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: vfwvY7spD99S9C6Klh9uYA
-! Version: 202612051232
+! Checksum: E7MGDotNkQp4LA5K5SlmMw
+! Version: 202612051242
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 05 Dec 2026 12:32 UTC
+! Last modified: 05 Dec 2026 12:42 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -7096,6 +7096,7 @@ nsn.fm#?#section:-abp-has(> div > div > form)
 rutube.ru##section[aria-label="Cкачать приложения"]
 remanga.org##section[aria-label="Notifications alt+T"]
 rutube.ru##section[aria-label="RUTUBE x PREMIER"]
+vk.com,vk.ru##section[class*="RightBlockLayout__group"]
 allsks.ru##section[class*="a-cookies"]
 vk.com,vk.ru##section[class*="vkitRecommendationBlock_"]
 theins.ru##section[class^="supportStack_stack_"]
@@ -7746,6 +7747,10 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 !
 ! косметические правила и скриплеты
 ! news
+byxatab.org##.ggkod-side-topup
+vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
+vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] div:nth-child(2) > div + div > div span[data-role])
+sosalkino.guru,sosalkino.*##.jvpn-banner
 !
 ! сетевые правила
 ! news
