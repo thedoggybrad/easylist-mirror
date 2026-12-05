@@ -1,8 +1,8 @@
 [Adblock Plus 1.1]
-! Checksum: jRZbPva9ySArCrsRv8S3wg
-! Version: 202612050612
+! Checksum: UptklBHz+4dX3q9A99FGcQ
+! Version: 202612050622
 ! Title: EasyPrivacy without international filters
-! Last modified: 05 Dec 2026 06:12 UTC
+! Last modified: 05 Dec 2026 06:22 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -1368,6 +1368,7 @@
 /jquery.iframetracker-
 /jquery.trackstar.js
 /js-cdn/scstats.js
+/js-mixpanel-
 /js-responsive/minimal-analytics-$script
 /js-sdk-event.min.js
 /js/_analytics.js
@@ -8167,6 +8168,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||motorsport.com/stat/
 ||mov.t-mobile.com/p/js/1.js
 ||movetv.com/sa-events
+||mozilla.org/media/js/gtm-snippet.
 ||mp.imgur.com^
 ||mp.sintra.ai^
 ||mp.theepochtimes.com^
