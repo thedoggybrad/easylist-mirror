@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612050620
+! Version: 202612050629
 ! Title: EasyPrivacy
-! Last modified: 05 Dec 2026 06:20 UTC
+! Last modified: 05 Dec 2026 06:29 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 251497262f6ec194d42407f9ed9783d0e7d2c8e8
+! Commit: c217d4ffd4af3127ff5beabd0a867419bcbd7a2d
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -64,6 +64,7 @@
 .jp/pv?
 .jp/static/js/track.js
 .js?analyticsCommon=
+.js?id=GTM-
 .net/l.gif?
 .no/app/aas/a
 .outbound-links.file-downloads.js
@@ -4526,6 +4527,7 @@ omni.soundestlink.com$image
 ||ccgateway.net^$third-party
 ||ccscserver.com^$third-party
 ||cdn-net.com^$third-party
+||cdnaffs.com^$third-party
 ||cdnlibjs.com^$third-party
 ||cdnmaster.com^$third-party
 ||cdnopw.com^$third-party
