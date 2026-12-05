@@ -1,8 +1,8 @@
 [Adblock Plus 1.1]
-! Checksum: N7Pyxdic/gQ4aDEbYQgXQg
-! Version: 202612050602
+! Checksum: jRZbPva9ySArCrsRv8S3wg
+! Version: 202612050612
 ! Title: EasyPrivacy without international filters
-! Last modified: 05 Dec 2026 06:02 UTC
+! Last modified: 05 Dec 2026 06:12 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -105,6 +105,7 @@
 /?compression=*&ip=
 /?dm=*&blogid=$script
 /?essb_counter_
+/?id=GTM-
 /?l=gtmDataLayer
 /?livehit=
 /?log=experiment&
@@ -1192,6 +1193,7 @@
 /GoogleAnalyticsPlus/distilled.FirstTouch.js
 /googleAnalyticsTracking.js
 /googleEventTracking.js
+/googlesitekit-events-
 /googletag.js
 /googletagmanageranalytics.js
 /googletrack.js
@@ -2857,6 +2859,7 @@
 /web-pixel-shopify-custom-pixel@
 /web-pixels@*/web-pixel-*/sandbox/modern/*
 /web-vitals-analytics.js
+/web-vitals-ga4.js
 /web-vitals-with-attribution.js
 /web-vitals.iife.js
 /web/push?
