@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: BzL7yJUJu7PMgP2o8y2FvQ
-! Version: 202612071022
+! Checksum: dgnLmZMayJrwvcbXU7D6/A
+! Version: 202612071031
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 07 Dec 2026 10:22 UTC
+! Last modified: 07 Dec 2026 10:31 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -7778,6 +7778,8 @@ sosalkino.guru,sosalkino.*##.jvpn-banner
 ! news
 $removeparam=ref2,domain=sports.ru
 /^https?://(?:www\.)?u-news\.com\.ua/[0-9a-f]{10}\.js\?[0-9]\.[0-9]+$/$script
+/ss3v4kivl3uk?$third-party,xmlhttprequest
+||adlook.online^$third-party
 ||digitalcaramel.com^$third-party
 ||profinance.ru/aspnet/ads/
 ||profinance.ru/aspnet/assets/andromeda/
