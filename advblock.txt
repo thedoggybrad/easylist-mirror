@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: kiISZl2mcDth83gJ/m2BtQ
-! Version: 202612071022
+! Checksum: LfaFyQHl4vne4U0YK4czZg
+! Version: 202612071031
 ! Title: RU, UA, UZ, KZ
-! Last modified: 07 Dec 2026 10:22 UTC
+! Last modified: 07 Dec 2026 10:31 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -4307,6 +4307,7 @@ _tizers.
 ||adlabsnetworks.com^$third-party
 ||adlabsretail.ru^$third-party
 ||adlmerge.com^$third-party
+||adlook.online^$third-party
 ||adlook.tech^$third-party
 ||adlook.tv^$third-party
 ||adluxe.ru^$third-party
@@ -8472,7 +8473,6 @@ _tizers.
 ||ochanki.ru^$third-party
 ||ochze.com^$third-party
 ||octclck.xyz^$third-party
-||octo25.me^$third-party
 ||octobird.com^$third-party
 ||octoclick.net^$third-party
 ||octomarket.com^
@@ -24258,12 +24258,12 @@ livetvstream.pro,me,online##body[bgcolor] > div[id^="iframe-container"]
 $popup,domain=rstprgapipt.com|temp2cdn.link|temptcdn.com
 .link/$third-party,domain=gorodyshka.link|kurolesya.link|perepolokha.link|player.temptcdn.com|shortener2.link|tazaromikaz.link
 .org/$third-party,domain=gorodyshka.link|kurolesya.link|perepolokha.link|player.temptcdn.com|shortener2.link|tazaromikaz.link
-/6kqkl?$third-party,xmlhttprequest
 /ad-rotator/ad-list.json
 /ad-rotator/vast.xml
 /api-integration/*?unique=$third-party,xmlhttprequest
 /api-integration/ad-rotator/*$third-party,xmlhttprequest
 /api-integration/assets/*.txt?*=$third-party,xmlhttprequest
+/ss3v4kivl3uk?$third-party,xmlhttprequest
 /vast/ad-rotator/*
 ?utm_source=veoveo$popup
 ||antonshipanov.org^$third-party
