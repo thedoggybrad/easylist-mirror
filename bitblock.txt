@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: KeRBFKZy0n9n4/sqimmS4w
-! Version: 202612070902
+! Checksum: C7Wn9eF0w9jVu8wBpLBw6Q
+! Version: 202612070912
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 07 Dec 2026 09:02 UTC
+! Last modified: 07 Dec 2026 09:12 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1630,6 +1630,7 @@ zaycev.fm##.m-soc > noindex
 ex-fs.net##.m-strip_item-sn
 arigus.tv##.m_soc
 gazeta.press,gazeta.ru##.m_social
+moonanime.net##.ma-vjs-badge
 newsru.co.il##.main--menu--icons
 thepublic.info##.main-article-share
 afishasakhcom.ru#?#.main-block-left-col:-abp-has(> .social-likes)
@@ -1921,6 +1922,7 @@ glavcom.ua##.post_socials
 fbc.biz.ua##.post_subscribe
 winreview.ru##.postmeta + noindex
 iphones.ru##.postpage_telega
+novyny.live##.preferred-source
 kraj.by##.preheader-social
 profinance.ru##.press-subscriptions
 kurkul.com##.prices-widget
@@ -2705,6 +2707,8 @@ overclockers.ru#?#.ui.grid:-abp-has(> .column > .message > .telegram)
 gamegpu.com##.uk-float-right > .uk-panel a[href^="https://"] > img
 novate.ru##.ul_top > .li_site ~ li
 com-x.life##.un-actions > a[target="_blank"]
+u-news.com.ua##.unews-im-slot
+u-news.com.ua##.unews-share
 korrespondent.net##.unipopup
 magnit.ru##.unit-footer-socials
 korrespondent.net#?#.unit-rubric:-abp-has(> ul > #lifacebook)
@@ -5830,6 +5834,7 @@ tribuna.kr.ua##.ltteleg-overlay
 psm7.com##.m-cookies
 premier.one##.m-notifications-container
 gazeta.press,gazeta.ru##.m_articles
+moonanime.net##.ma-promo
 marieclaire.ru,maximonline.ru,vokrugsveta.ru##.magazine__links
 psychologies.ru##.magazine__links-block
 zorbasmedia.ru##.mail
@@ -7644,8 +7649,8 @@ mail.ru##div[id^="mailru"]
 www.kinopoisk.ru##iframe[src*="kinopoisk-ru.clstorage.net/"]
 mail.*##.tv-widget [class^="vk-video"]
 mail.*##.tv-widget [class^="vk-video"] {remove:true;}
-mail.yandex.ru,mail.yandex.*##[id^="js-mail-layout-content-header"] > .message-list-banner-portal + div:not([class*="message"]):not(:last-child)
-mail.yandex.ru,mail.yandex.*##[id^="js-mail-layout-content-header"] > div[class*="search"] ~ div[class$="-portal"]
+mail.yandex.ru,mail.yandex.*##[id^="js-mail-"][id$="-content-header"] > .message-list-banner-portal + div:not([class*="message"]):not(:last-child)
+mail.yandex.ru,mail.yandex.*##[id^="js-mail-"][id$="-content-header"] > div[class*="search"] ~ div[class$="-portal"]
 mail.yandex.ru,mail.yandex.*##div#js-layout-inner[class^="PageLayout-m__main--"][id="js-layout-inner"] ~ [class]
 translate.yandex.ru,translate.yandex.*##.side-block > div
 vk.com,vk.ru,vkvideo.ru##vk-video-player div[class^="PauseSuggestionsSlider"]
@@ -7749,20 +7754,29 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 !
 ! косметические правила и скриплеты
 ! news
+defence-ua.com##+js(remove-node-text, script, "Shadow)
 profinance.ru##.andromeda-crown
 profinance.ru##.andromeda-spread:style(all: inherit !important)
+sports.ru#?#.aside-news-list__item:-abp-has(> [href^="https://conxkq.s.gy/"])
 rknweb.ru##.btn-help
 byxatab.org##.ggkod-side-topup
+defence-ua.com##.mdtextad
 profinance.ru##.page-shell:style(padding-top: 0 !important)
 profinance.ru##[aria-label^="Реклама"]
+sports.ru##article.material-list__item[data-link^="https://conxkq.s.gy/"]
+sb##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"] > [id$="er"]:nth-child(-n+3):style(width: unset !important)
+sb##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"]:style(padding-top: 0 !important; background-color: inherit !important)
 mydash.ru#?#div[class*="lot_"]:-abp-has(> article > [class*="_adMarker_"])
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] div:nth-child(2) > div + div > div span[data-role])
 anti-malware.ru##div[class^="searchbar"][style^="background-color:"]
+mail.yandex.*##[id^="js-mail-"][id$="-content-header"] > div ~ div:not([data-testid]):style(min-height: 0 !important; margin-top: unset !important)
+mail.yandex.*##div[class^="PageLayout-m__body-"] [data-testid="layout-main"] ~ div:not(:empty):style(display: none !important)
 sosalkino.guru,sosalkino.*##.jvpn-banner
 !
 ! сетевые правила
 ! news
+/^https?://(?:www\.)?u-news\.com\.ua/[0-9a-f]{10}\.js\?[0-9]\.[0-9]+$/$script
 ||digitalcaramel.com^$third-party
 ||profinance.ru/aspnet/ads/
 ||profinance.ru/aspnet/assets/andromeda/
