@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: xNnwE5lBKuE/8FkNDIzlew
-! Version: 202612071102
+! Checksum: YWxbCJPSKvEi/UmnXwLdGg
+! Version: 202612071112
 ! Title: ABPindo
-! Last modified: 07 Dec 2026 11:02 UTC
+! Last modified: 07 Dec 2026 11:12 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 !
@@ -10,7 +10,7 @@
 !
 ! *** indonesianadblockrules:subscriptions/abpindo.txt ***
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia.
-! Last modified: 07 Dec 2026 10:32 UTC
+! Last modified: 07 Dec 2026 11:05 UTC
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
 !
 ! Please report any unblocked adverts or problems:
@@ -1343,6 +1343,8 @@ indoxx1.com###player-side-right
 kuramanime.*###playerOverplay
 metrotvnews.com###popup-ads
 bioskopkeren.*,dunia21official.*,terbit21.*###popup-banner
+tafsirweb.com###popup-promo-banner
+tafsirweb.com###popup-promo-box
 anoboy.*###popup_box
 streambola.group###popupklan
 streambola.group###popupklanfooter
@@ -1351,6 +1353,7 @@ pikiran-rakyat.com###prmn__megabillboard
 tafsirweb.com###promo-after
 tafsirweb.com###promo-banner
 tafsirweb.com###promo-box
+tafsirweb.com###promo-overlay
 bioskopkeren.*,dunia21official.*,layarkaca21.*,terbit21.*###ptbanner
 zonabola.com###rAds
 suara.com###recWidgetRecommendation
@@ -2370,7 +2373,7 @@ voratoon.*##div[class^="ranking-promo-popup"]
 jagosatu.com##div[data-ad-slot="mgid_under_article"]
 jagosatu.com##div[data-ad-slot="recreative_under_article"]
 ceposonline.com##div[data-ad-slot]
-wolipop.detik.com##div[data-ads]
+detik.com##div[data-ads]
 kuyhaa.me##div[data-nosnippet] a[target="_blank"] input[type="image"]
 tokopedia.com##div[data-ssr="findProductSSR"]:has(span[data-testid="lblTopads"])
 tokopedia.com##div[data-ssr="findProductSSR"]:has(span[data-testid="linkProductTopads"])
