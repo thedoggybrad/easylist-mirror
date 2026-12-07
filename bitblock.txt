@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: Vcd22OKMqqnDky5xU9/k/Q
-! Version: 202612072031
+! Checksum: HwRcTVH9EiddrbXzFPVurA
+! Version: 202612072042
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 07 Dec 2026 20:31 UTC
+! Last modified: 07 Dec 2026 20:42 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -6659,7 +6659,7 @@ rbc.ru##a[class^="styles_message-bar_"]
 zn.ua##a[href$="/fond"]
 youla.ru##a[href*=".com/"][href*="/app"][title][target="_blank"]
 sibnet.ru##a[href*="/delivery/ck.php"][target="_blank"]
-18000.com.ua,1kr.ua,2ip.ua,babel.ua,chytomo.com,delo.ua,expert.in.ua,fastpic.org,forumodua.com,glav.su,infoindustria.com.ua,inforesist.org,itechua.com,jewishnews.com.ua,lb.ua,mmr.net.ua,novayagazeta.eu,prufy.ru,remontka.pro,rubryka.com,sknews.net,slk.kh.ua,tvrain.tv,zona.media##a[href*="/donate"]
+18000.com.ua,1kr.ua,babel.ua,chytomo.com,delo.ua,expert.in.ua,fastpic.org,forumodua.com,glav.su,infoindustria.com.ua,inforesist.org,itechua.com,jewishnews.com.ua,lb.ua,mmr.net.ua,novayagazeta.eu,prufy.ru,remontka.pro,rubryka.com,sknews.net,slk.kh.ua,tvrain.tv,zona.media##a[href*="/donate"]
 f1news.ru,liga.net##a[href*="/donation"]
 shazoo.ru##a[href*="/hubs"]
 point.md##a[href*="/meteo/"] ~ .active a[href*="://sales.simpals.com/"] ~ div
@@ -7768,6 +7768,7 @@ profinance.ru##[aria-label^="Реклама"]
 sports.ru##article.material-list__item[data-link^="https://conxkq.s.gy/"]
 sb##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"] > [id$="er"]:nth-child(-n+3):style(width: unset !important)
 sb##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"]:style(padding-top: 0 !important; background-color: inherit !important)
+2ip.ua##div[class*="adsense"]
 mydash.ru#?#div[class*="lot_"]:-abp-has(> article > [class*="_adMarker_"])
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] div:nth-child(2) > div + div > div span[data-role])
