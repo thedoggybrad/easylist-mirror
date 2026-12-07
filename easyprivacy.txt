@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612071704
+! Version: 202612071716
 ! Title: EasyPrivacy
-! Last modified: 07 Dec 2026 17:04 UTC
+! Last modified: 07 Dec 2026 17:16 UTC
 ! Expires: 4 days (update frequency)
-! Commit: ca5a90e61eb614749a965ea984768640843d9529
+! Commit: 47f0b516c1fe323d29eac5951320700fc046141b
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -3523,6 +3523,7 @@ _WebVitalsReporter_
 /tracking.srv2.de/op/*$image
 /tracking/email.php
 /trcksp.
+/us.list-manage.com^*?e=*&c2id=$image
 /use1-track.atlassian.com/*
 /wf/open?upn=$image
 /wizrocketmail.net/r?$image
