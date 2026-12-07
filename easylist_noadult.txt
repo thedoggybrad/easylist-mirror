@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: eVI41L7Ep4oN/hgCVsfB9w
-! Version: 202612071822
+! Checksum: vJyosq9c/cVbMALbje6meA
+! Version: 202612071832
 ! Title: EasyList without rules for adult sites
-! Last modified: 07 Dec 2026 18:22 UTC
+! Last modified: 07 Dec 2026 18:32 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -50948,6 +50948,7 @@ browsershots.org#@#.advert_area
 ||spasconfidenappies.cfd^
 ||spatacquaint.com^
 ||spatioludwig.com^
+||spatsvall.cyou^
 ||spatulasodding.com^
 ||spatulekarmic.cyou^
 ||spatzleecotype.com^
@@ -58744,6 +58745,7 @@ browsershots.org#@#.advert_area
 ||xoanonpacking.com^
 ||xoaveubcbdpld.com^
 ||xoeekttjkifhz.online^
+||xoehpcjpanftu.space^
 ||xofnqfle.com^
 ||xogwwjckgvwht.site^
 ||xogzdcvdylxqg.site^
@@ -76238,6 +76240,7 @@ bier-universum.*##.abc-wrapper
 leroymerlin.*##.arm-dss-content-sponsored
 flashscore.*,flashscoreusa.com,livescore.*,soccer24.com##.banner
 yandex.*##.business-card-title-view__advert
+emag.*##.card-item:has(> .card-v2 .card-v2-badge-cmp > span.d-none)
 emag.*##.card-item:has(a[href*="ref=sponsored_products"])
 emag.*##.card-item[data-aid]
 emag.*##.card-item[data-url="ref=sponsored_"]
@@ -76302,6 +76305,7 @@ checkfelix.com,kayak.*,momondo.*,swoodoo.*##div[class$="-result-item-container"]
 checkfelix.com,kayak.*,momondo.*,swoodoo.*##div[class$="-result-item-container"]:has(div[class$="-ad-badge"])
 kayak.*##div[class*="-sponsored-result"]
 skyscanner.*##div[class*="InlineAd_card-wrapper"]
+deliveroo.*##div[class*="_suggestionBox"] > div:has([class*="_uiSpanTag"])
 walmart.*##div[class="mv3 ml3 mv4-xl mh0-xl"][data-testid="sp-item"]
 tripadvisor.*##div[class="ui_container dSjaD _S"]
 skyscanner.*##div[class^="FlightsInlineAdContainer_"]
@@ -76338,7 +76342,9 @@ autoscout24.*##img[referrerpolicy="unsafe-url"]
 deliveroo.*##li:has(> [class^="MenuItemCard"] [data-testid="sponsored-ad-tag"])
 sameday.costco.*##li:has([aria-label="Product"]):has([data-fp-eligible]):not(:has(h2))
 deliveroo.*##li:not(:has(li)):has([data-testid="promotional-sponsor-label"])
+deliveroo.*##li:not(:has(li)):has([data-testid="sponsored-tag"], [data-testid="sponsored-ad-tag"])
 yandex.*##li[class*="_card"]:has(a[href^="https://yandex.com/search/_crpd/"])
+deliveroo.*##li[class*="_cell-full-width"]:has(h3):not(:has(a[href], [data-testid]))
 deliveroo.*##li[class^="HomeFeedGrid"]:has([data-testid="sponsored-tag"])
 deliveroo.*##li[class^="Slide-"]:has(div[data-testid="sponsored-tag"] > p[data-testid="label"])
 deliveroo.*##li[class^="Slide-"]:has(div[data-testid="sponsored-tag"] > p[data-testid="sponsored-tag-label"])
