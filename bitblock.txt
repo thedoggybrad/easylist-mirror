@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: CF/yiQHiWEc3E772WZ5Tyg
-! Version: 202612080852
+! Checksum: +1cAsMfZR25cH8vH8dXsMg
+! Version: 202612080903
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 08 Dec 2026 08:52 UTC
+! Last modified: 08 Dec 2026 09:03 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -2321,7 +2321,7 @@ bfm.ru##.social-buttons > a
 appstorrent.ru,newsland.com##.social-card
 peterburg2.ru##.social-chanels
 anidub.com,nn.ru##.social-cont
-banki24.by,russiatoday.ru,stmods.org,xenforo.info##.social-container
+banki24.by,russiatoday.ru,stmods.org,tochka.net,xenforo.info##.social-container
 okino.ua##.social-customize
 meteovesti.ru##.social-descr
 pravda.ru##.social-desktop
@@ -2330,6 +2330,7 @@ uatv.ua##.social-entry
 politros.com##.social-foot-title
 tonkosti.ru##.social-friends
 ua.news##.social-group > a
+povarenok.ru##.social-groups
 zi.ua##.social-header-icos
 4eva.ru,darada.co##.social-header-wrap
 bragazeta.ru,hronikers.com##.social-icon
@@ -3410,7 +3411,8 @@ epscape.*##.block > div > [href$="/epscape"]
 epscape.*##.main-telegram-schedule-button
 epscape.*##article > .post__body ~ div .items-center > span
 fanserial.*,fanserial.сс,1fanserials.ru,myfanserial.net##.novelty-banner
-filmix.*,filmix.gg,filmix.date,filmix.life,filmix.pub,filmix.tech##.android-telegram-main
+filmix.*,filmix.gg##.android-telegram-main
+filmix.*,filmix.gg##.filmix-telegram
 zmi.ck.ua##footer .b1
 zmi.ck.ua##footer .b2
 ctv7.ru##footer .btn_soc
@@ -7000,7 +7002,7 @@ pikabu.ru##div[style^="position: fixed; left: 0px;"]
 outlook.live.com##div[tabindex][role="region"][aria-label] > div + div > div > .ms-FocusZone ~ div[class]:not([role]) > button
 youla.ru#?#div[width="0.25"]:-abp-has(> div > a[href*=".com/"][href*="/app"][title][target="_blank"])
 socportal.info##div[x-lazyload*="g-ytsubscribe"]
-filmix.*,filmix.gg,filmix.date,filmix.life,filmix.pub,filmix.tech###dle-content > article ~ div a[href$="/pro.html"]
+filmix.*,filmix.gg###dle-content > article ~ div a[href$="/pro.html"]
 vinnitsa.info##footer + div[class] + div[class]
 v-variant.com.ua#?#footer > .container > div:-abp-has(> [href$="/membership/"])
 nplus1.ru##footer > .fixed
