@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: 7aJvkIGG1CuopgGxj/DmMw
-! Version: 202612081342
+! Checksum: Uuv64uuOMIxWiZF8XaZIQw
+! Version: 202612081352
 ! Title: ABP filters
-! Last modified: 08 Dec 2026 13:42 UTC
+! Last modified: 08 Dec 2026 13:52 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -3795,6 +3795,8 @@ xmoviesforyou.com#$#hide-if-matches-xpath './/span[text()="AD"]/parent::node()[s
 pureleaks.net#$#hide-if-matches-xpath '//p[a[contains(concat(" ",normalize-space(@rel)," ")," sponsored")][@target="_blank"][starts-with(@href,"http")][not(contains(@href,"pureleaks.net"))]]'
 luxuretv.com#?#div:-abp-has(> iframe[data-src*="//rokymedia.com/"])
 producthunt.com#$#hide-if-contains /^Promoted$/ 'section[data-container], div[style*="cursor"]' span
+producthunt.com#$#hide-if-contains /^Promoted$/ 'section[data-container], div[style*="cursor"]' 'span, div.text-xs'
+producthunt.com##div[style*="cursor:pointer"]:has(> img[style*="aspect-ratio:5 / 1"])
 aznude.com###aznlive-banner
 aznude.com##a[href*="/v1/d.php?z="]
 /?zones=[$xmlhttprequest,domain=aznude.com
