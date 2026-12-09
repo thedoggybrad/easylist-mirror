@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612091320
+! Version: 202612091332
 ! Title: EasyList
-! Last modified: 09 Dec 2026 13:20 UTC
+! Last modified: 09 Dec 2026 13:32 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 084c3072efcf16a1c925e35c0ebe4d819238c24a
+! Commit: 2508038d30aba93e0618cf444bc071f33f2dfe2a
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -33244,6 +33244,7 @@ browsershots.org#@#.advert_area
 ||hpk42r7a.de^
 ||hpksppeewaoyu.website^
 ||hplorfdbzidtd.site^
+||hpmbyhkmydnna.space^
 ||hpmstr.com^
 ||hpojauedaxizv.site^
 ||hpowfhyhqgtvg.website^
@@ -38451,6 +38452,7 @@ browsershots.org#@#.advert_area
 ||liyzeqeyezorg.online^
 ||lizardvibrateencumbrance.com^
 ||lizasrvp.in^
+||ljajnkfbaxqdr.site^
 ||ljbpalqzirfba.site^
 ||ljbqfyfrafzla.space^
 ||ljcazzzclwglt.site^
@@ -68937,6 +68939,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||4rfv.co.uk/advnew/
 ||5dariyanews.com/images/adherecolads.jpg
 ||80.lv/api/promos?
+||9292.nl/assets/adServer.$rewrite=abp-resource:blank-js,domain=9292.nl
 ||a.fsdn.com/con/js/sftheme/vendor/bizx-prebid.js$domain=sourceforge.net
 ||acs.woolworths.com.au^
 ||ad.animehub.ac^
@@ -78991,6 +78994,7 @@ webtools.fineaty.com##div[class*=" hidden-"]:has(.adsbygoogle)
 livejournal.com##div[class*="-close"]:has(a[href*="tired=ads"])
 qz.com##div[class*=":block"]:has(> .ay-ad-slot)
 pixabay.com##div[class*="SectionGroup"] > div:has(a[href*="sponsored_"])
+eventbrite.com##div[class*="__feedCardCell"]:has([class*="EventCardPromoted"])
 noon.com##div[class*="_emblaSlide_"]:has(div[class*="_labelContainer_"])
 pixabay.com##div[class*="container--"] > div:not([class*="--"]):has(a[href*="sponsored_"])
 qz.com##div[class*="my-"]:has(> .ay-ad-slot)
