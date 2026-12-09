@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: uNEcv0SdlCj+Elg3z4G44w
-! Version: 202612090942
+! Checksum: F/Asg2BfWFb67YTRfUhhdg
+! Version: 202612090952
 ! Title: ABP filters
-! Last modified: 09 Dec 2026 09:42 UTC
+! Last modified: 09 Dec 2026 09:52 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -3172,7 +3172,7 @@ mult34.com#$#abort-current-inline-script decodeURI; abort-on-property-read decod
 hdvid.*#$#abort-on-property-read Fingerprint2; abort-on-property-read atob
 dood.*,doods.*,doodstream.*,dooodster.*,dooood.*,streamsb.net#$#abort-on-property-read DoodPop; abort-on-property-write adb; override-property-read cRAds trueFunc; abort-on-property-write xRds; abort-on-property-write xPoPAdS
 vudeo.co,vudeo.io,vudeo.net,youdbox.com#$#abort-current-inline-script String.fromCharCode XMLHttpRequest
-ext.tofilecrypt.*,yifysubtitles.*#$#override-property-read isAdblock false; abort-current-inline-script EventTarget.prototype.addEventListener /key/; abort-on-property-read aclib; abort-on-property-read Adcash; override-property-read isAdblock2 false;
+ext.to,filecrypt.*,yifysubtitles.*#$#override-property-read isAdblock false; abort-current-inline-script EventTarget.prototype.addEventListener /key/; abort-on-property-read aclib; abort-on-property-read Adcash; override-property-read isAdblock2 false;
 filecrypt.*#$#prevent-listener mousedown /window\\.open/
 filecrypt.*#$#abort-on-property-read DDownloadFCConfig; abort-on-property-read DuckierFCConfig
 hclips.com,upornia.com#$#abort-on-property-read adver
@@ -5275,6 +5275,7 @@ open.spotify.com#$#use-blob
 ||540creative.net^
 ||6060industries.com^
 ||75inauthentics.net^
+||775j.net^
 ||7777align.net^
 ||777beta.net^
 ||8080inbroadband.com^
@@ -5363,6 +5364,7 @@ open.spotify.com#$#use-blob
 ||astraon255.net^
 ||astrayentireillegimateillegimate.com^
 ||atauntoxray.com^
+||atheizeparts.com^
 ||atrepsykayasth.com
 ||attendantsgleefulblot.com^
 ||attentiveshock.com^
@@ -5704,7 +5706,6 @@ open.spotify.com#$#use-blob
 ||fizzledesire.com^
 ||flakespunishmentscythe.com^
 ||flossedmoiled.com^
-||foamilyreif.com^
 ||focheglyzy.com^
 ||fogramcolcine.com^
 ||fondleaegipan.shop^
@@ -5737,6 +5738,7 @@ open.spotify.com#$#use-blob
 ||fyzxtimchkadr.space^
 ||gaggedtetrode.com^
 ||gainedtelephone.com^
+||gallerymodernexamples.com^
 ||gallootgullage.com^
 ||gappedpeatmen.com^
 ||garlicice.store^
@@ -5939,10 +5941,12 @@ open.spotify.com#$#use-blob
 ||lancetsupflow.com^
 ||landslidegraphsystems.com^
 ||latcherjeannieturrets.click^
+||lawmakecluther.com^
 ||lawmanbevor.com^
 ||lawscrax.com^
 ||laymanesprit.com^
 ||lcqeurxbcj.icu^
+||leakyheliaea.cfd^
 ||leaninghaed.shop^
 ||lebbekperjury.com^
 ||legistfetus.com^
@@ -5968,6 +5972,7 @@ open.spotify.com#$#use-blob
 ||loftmentiple.com^
 ||longedglioma.com^
 ||loppardyellowy.com^
+||loqeuzassx.icu^
 ||loristracked.com^
 ||loupesarkab.com^
 ||loupmismaze.com^
@@ -6118,7 +6123,6 @@ open.spotify.com#$#use-blob
 ||pastel-help.com^
 ||patchstoopedconceited.com^
 ||pavanesbedizen.com^
-||pavannemoll.com^
 ||pcb840.com^
 ||pcpaemkbmy.icu^
 ||peacefulbicycle.com^
@@ -6188,6 +6192,7 @@ open.spotify.com#$#use-blob
 ||rancorsmiserly.com^
 ||randanspartan.com^
 ||randeriridium.com^
+||randnedisain.com^
 ||rapid-university.com^
 ||reaveorganum.com^
 ||reaveryreplan.com^
@@ -6288,6 +6293,7 @@ open.spotify.com#$#use-blob
 ||shticksmazut.com^
 ||shumackeels.com^
 ||siaembraid.com^
+||siatenidantic.com^
 ||siccityrisings.cyou^
 ||sicknessbeggingnutty.com^
 ||sikagaylies.com^
@@ -6386,7 +6392,6 @@ open.spotify.com#$#use-blob
 ||tampurunrig.com^
 ||tankardgigots.com^
 ||tarafsaluted.shop^
-||tariffromanly.com^
 ||tarinraiding.com^
 ||tasterdinger.com^
 ||tattvaballute.com^
@@ -6557,7 +6562,6 @@ open.spotify.com#$#use-blob
 ||zapasizzard.com^
 ||zctdqxxbyz.icu^
 ||zealousimage.com^
-||zemstvooaken.com^
 ||zenaidavealer.com^
 ||zesty-career.com^
 ||zeugmatacket.com^
