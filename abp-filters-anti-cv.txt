@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: vRvuDaWd9kHT6Ysfrg96bA
-! Version: 202612091712
+! Checksum: UnyRt2gyCfTWfPhAGaxaGQ
+! Version: 202612091732
 ! Title: ABP filters
-! Last modified: 09 Dec 2026 17:12 UTC
+! Last modified: 09 Dec 2026 17:32 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -1188,6 +1188,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||magicalfern.info^
 ||magicalrecord.info^
 ||magicalsail.com^
+||mantabreeze.biz^
 ||mantavalley.me^
 ||maplecoral.com^
 ||marigoldgarden.biz^
@@ -4087,7 +4088,7 @@ yabeat.org#$#abort-on-property-read __meteor_runtime_config__
 xnxx-sexfilme.com#$#abort-on-property-read open; abort-on-property-write SpacialUp;
 ! Video ads
 chip.de,focus.de#$#json-override 'showAdLoading enableHomadDesktop' false adWaterfallSettings
-t-online.de#$#skip-video 'video:has(> source[src*="hmediacdn.com"])' '//video[source[contains(@src,"hmediacdn.com")]]' -skip-to:0
+t-online.de#$#prevent-listener seeking /seeked/; skip-video 'sn-video video:has(> source[src^="https://"]:not([src*="videos.t-online.de"]))' '//sn-video//video[source[starts-with(@src,"https://") and not(contains(@src,"videos.t-online.de"))]]' -stop-on-video-end:true
 chip.de,focus.de,golem.de#$#replace-xhr-response 'jsonpath($.enabled)' false /force_disabled|testadtags/
 ||n-tv.de/videoPlayer/homadClientConfig.json$xmlhttprequest,rewrite=abp-resource:blank-text,domain=n-tv.de
 ||smartclip.net/select$xmlhttprequest,rewrite=abp-resource:blank-html,domain=n-tv.de|gala.de|essen-und-trinken.de|brigitte.de|eltern.de
