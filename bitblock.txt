@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 2GIdrN1hzJ7gJ9HJCcInJA
-! Version: 202612101152
+! Checksum: l0vuATC96J5fggcfOSxEXQ
+! Version: 202612101203
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 10 Dec 2026 11:52 UTC
+! Last modified: 10 Dec 2026 12:03 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -7764,6 +7764,7 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 ! косметические правила и скриплеты
 ! news
 techora.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, playAutomatic)
+fcportables.com##+js(aost, Document.prototype.createElement, /AbortSignal|Animation/)
 www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, [disableremoteplayback])
 defence-ua.com##+js(remove-node-text, script, "Shadow)
 techora.ru##+js(set-constant, HTMLVideoElement.prototype.muted, {})
@@ -7777,10 +7778,13 @@ byxatab.org##.ggkod-side-topup
 cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.l-content > div > a[target="_blank"] > img
 defence-ua.com##.mdtextad
 profinance.ru##.page-shell:style(padding-top: 0 !important)
+allboxing.ru##.side-slot
+allboxing.ru##.strip-wide
 techora.ru##[aria-label="Установить приложение"]
 profinance.ru##[aria-label^="Реклама"]
 techora.ru##[data-feed-autoplay-video] > [aria-label*="звук"]
 techora.ru##[data-house-slot]
+cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##[jssor-slider]:style(max-width: 100% !important)
 sovsport.ru##a[href^="/goto/"]
 sports.ru##article.material-list__item[data-link^="https://conxkq.s.gy/"]
 sb,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"] > [id$="er"]:nth-child(-n+3):style(width: unset !important)
