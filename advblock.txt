@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: kMyNgmRXQzPfLMYngGAK/g
-! Version: 202612101132
+! Checksum: 8dEr1aCqgnU8V+d4Cr8UdA
+! Version: 202612101142
 ! Title: RU, UA, UZ, KZ
-! Last modified: 10 Dec 2026 11:32 UTC
+! Last modified: 10 Dec 2026 11:42 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -25469,6 +25469,7 @@ sovsport.ru##a[href*="?offer_id="]
 sovsport.ru##a[href*="bonus"]
 sovsport.ru##a[href*="winline.ru"]
 sovsport.ru##a[href="#match-forecasts"]
+sovsport.ru##a[href^="/goto/"]
 sovsport.ru##div[class$="_bet"]
 sovsport.ru##div[class$="_book"]
 sovsport.ru##div[class$="_disclaimer"]
