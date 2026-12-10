@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: MpcHT7UnqOlgOvD40xaT3w
-! Version: 202612101322
+! Checksum: YK4GUhD0/c8yKeLXscgMIw
+! Version: 202612101332
 ! Title: Dandelion Sprout's Nordic Filters+EasyList
-! Last modified: 10 Dec 2026 13:22 UTC
+! Last modified: 10 Dec 2026 13:32 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md
 !
@@ -47368,6 +47368,7 @@ browsershots.org#@#.advert_area
 ||marayshahin.shop^
 ||marazma.com^
 ||marbil24.co.za^
+||marblemoss.info^
 ||marchpublicationpiggy.com^
 ||marchshotgun.com^
 ||mardydemareewant.cyou^
@@ -87035,6 +87036,7 @@ x.com##[id^="urt"] > ul > li:has([target="_blank"][href*="?twclid="])
 x.com##[id^="urt"] > ul > li[data-index]:has(.x-link+button [href="#icon-more-dots-hor"])
 kayak.com##[role="button"]:has([class*="ad-marking"])
 staples.com##[role="complementary"] #observer-id-temp:has(> #SKU_FeaturedProductCarousel)
+pinterest.com##[role="listitem"]:has(.box_k[class^="box_k margin"] + .Flex_w .box_k[class^="box_k margin"] > .Flex_w > .FlexItem_w + .FlexItem_w):not(:has([href*="/pin/"]))
 mail.aol.com##[role="presentation"]:has(> div[data-ad-row-id])
 kayak.com##[role="tab"]:has([class*="sponsored"])
 pixiv.net##[span="1"]:has(> div > div > div[style="display: block; width: 100%; height: 434px;"])
