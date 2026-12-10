@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: TydLdASK3/NwtdKtIRrUGQ
-! Version: 202612101422
+! Checksum: 610mr5oMgTlW0gwtmRH/Yw
+! Version: 202612101432
 ! Title: ABP filters
-! Last modified: 10 Dec 2026 14:22 UTC
+! Last modified: 10 Dec 2026 14:32 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -3901,10 +3901,8 @@ nhentai.to#$#hide-if-matches-xpath '//a[contains(@rel,"sponsored")][parent::body
 1xxx-tube.com,asssex-hd.com,bigcockfreetube.com,bigdickwishes.com,enjoyfuck.com,fuckmonstercock.com,gobigtitsporn.com,gofetishsex.com,hard-tubesex.com,hd-analporn.com,lesbianfantasyxxx.com,modporntube.com,pornexpanse.com,pornokeep.com,pussytubeebony.com,tubesex.me,vintagesexpass.com,voyeur-pornvideos.com,voyeurspyporn.com,voyeurxxxfree.com,xxxtubenote.com#$#abort-on-property-read check98769837289173; hide-if-matches-xpath 'id("invideo_data")|id("invideo_data_mobile")|//div[iframe[contains(@src,"/content2/lib/")]]'
 pornflixhd.com#$#replace-argument document.getElementById 0 prerollData prerollData_off; prevent-element-src-loading iframe /[/]sn[/]pr[/]/; prevent-window-open _blank 2 obj
 vsembed.com#$#json-prune data.ads_load
-gamepadla.com##.padList > .gamepadCard:not([data-slug])
-gamepadla.com##.pMain ~ div:not([class])[style*="aspect-ratio"]
-gamepadla.com##.pMain:has(> .relative > div:empty)
-gamepadla.com#$#abort-current-inline-script document.querySelector attachShadow
+gamepadla.com##.pMain:has(> .relative > div > a[target="_blank"] + button)
+gamepadla.com##.padList > .gamepadCard:has(> div > a[target="_blank"] + button)
 pimpbunny.com#$#prevent-element-src-loading script /[/]sdk[/]v1[/]dd[.]/
 pimpbunny.com##div[class^="components-promoted-wrapper"]
 cloudwish.xyz,mycloudz.cc##div[style^="position:fixed;inset:0px;z-index:2147483647;background:black;opacity:0.01"]
