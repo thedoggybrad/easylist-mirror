@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: hbJ7dxAB2Ni+TadXMhTaaA
-! Version: 202612101452
+! Checksum: BWU/R6cEdbLD3IWDsaoQ9A
+! Version: 202612101502
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 10 Dec 2026 14:52 UTC
+! Last modified: 10 Dec 2026 15:02 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -7764,7 +7764,7 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 ! косметические правила и скриплеты
 ! news
 techora.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, playAutomatic)
-fcportables.com##+js(aost, Document.prototype.createElement, /AbortSignal|Animation/)
+fcportables.com##+js(aost, Document.prototype.createElement, inlineScript)
 www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, [disableremoteplayback])
 defence-ua.com##+js(remove-node-text, script, "Shadow)
 techora.ru##+js(set-constant, HTMLVideoElement.prototype.muted, {})
@@ -7772,6 +7772,7 @@ profinance.ru##.andromeda-crown
 profinance.ru##.andromeda-spread:style(all: inherit !important)
 sports.ru#?#.aside-news-list__item:-abp-has(> [href^="https://conxkq.s.gy/"])
 cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.b-main__new > div > a[href^="/oxita/"]
+gazeta.press,gazeta.ru##.b_footer_popup_widgets
 livacha.com##.bottom-0[title*="реклам"]
 rknweb.ru##.btn-help
 byxatab.org##.ggkod-side-topup
