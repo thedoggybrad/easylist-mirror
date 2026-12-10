@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 3JIZBvh4tgkHcyaax9sGIQ
-! Version: 202612100912
+! Checksum: ZbW5KmUh33pv5cYfPF6C4g
+! Version: 202612100922
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 10 Dec 2026 09:12 UTC
+! Last modified: 10 Dec 2026 09:22 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -7234,6 +7234,8 @@ www.kinopoisk.ru##div[class^="styles_popularMovie"] > a[href*="/film/"] > div[cl
 www.kinopoisk.ru##div[class^="styles_popupContent_"][aria-label="Коммуникация"]
 www.kinopoisk.ru##div[class^="styles_posterWrapper"] > [class^="styles_overlaySlot"] > div[class^="styles_promoNameplate"]
 www.kinopoisk.ru##div[class^="styles_posterWrapper"] > [class^="styles_overlaySlot"] > span[class^="styles_nameplate"]
+www.kinopoisk.ru##div[class^="styles_promo_"] [class^="styles_actions_"] > button:first-child:not([href])
+www.kinopoisk.ru##div[class^="styles_promo_"] [class^="styles_disclaimer_"]
 www.kinopoisk.ru##div[class^="styles_root__"] > div[style^="min-width:"] ~ div[class^="styles_blockClassName"]
 www.kinopoisk.ru##div[class^="styles_sidebarContainer"] a[href^="https://www.kinopoisk.ru/special/"]
 www.kinopoisk.ru##div[class^="styles_streamingShowcaseBlock_"]
@@ -7761,6 +7763,7 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 ! косметические правила и скриплеты
 ! news
 techora.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, playAutomatic)
+www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, [disableremoteplayback])
 defence-ua.com##+js(remove-node-text, script, "Shadow)
 techora.ru##+js(set-constant, HTMLVideoElement.prototype.muted, {})
 profinance.ru##.andromeda-crown
@@ -7787,6 +7790,7 @@ vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-p
 promokod.pikabu.ru##div[class^="_banner_"]
 sportsdzen.ru##div[class^="news-"][class*="_banner"]
 anti-malware.ru##div[class^="searchbar"][style^="background-color:"]
+www.kinopoisk.ru##div[class^="styles_"][class*="opBanner"]
 livacha.com##div[id^="adv-"]
 mail.yandex.*##[id^="js-mail-"][id$="-content-header"] > div ~ div:not([data-testid]):style(min-height: 0 !important; margin-top: unset !important)
 mail.yandex.*##div[class^="PageLayout-m__body-"] [data-testid="layout-main"] ~ div:not(:empty):style(display: none !important)
