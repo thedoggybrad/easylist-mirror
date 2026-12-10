@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: FTnATLKJa9l/peA9OznXSA
-! Version: 202612100503
+! Checksum: 1xh8Wo24VZzt34ifJcqdBw
+! Version: 202612100512
 ! Title: Dandelion Sprout's Nordic Filters+EasyList
-! Last modified: 10 Dec 2026 05:03 UTC
+! Last modified: 10 Dec 2026 05:12 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md
 !
@@ -7876,6 +7876,7 @@ srk.fi#@##CookielawBanner
 /ad-scripts--$script
 /ad-scroll.js$script
 /ad-server.$~script
+/ad-shield/e/*
 /ad.cgi?$~xmlhttprequest
 /ad.css?$stylesheet
 /ad.html?$~xmlhttprequest
@@ -42129,6 +42130,7 @@ browsershots.org#@#.advert_area
 ||imperfect-dead.pro^
 ||imperialsubjective.com^
 ||impersrefusesluluai.qpon^
+||imperswhishttankert.cfd^
 ||impetuousseatspeck.com^
 ||impetusorgansseparation.com^
 ||impetussoja.qpon^
@@ -74671,7 +74673,6 @@ browsershots.org#@#.advert_area
 ||cdn.makemula.ai/js/mula.js
 ||cdn.neighbourly.co.nz/widget/$subdocument
 ||cdn.speakup.ai/cookie-sync.js
-||cdn.statically.io/gh/ad-shield/
 ||cdn.thrad.ai^
 ||cdn.vaughnsoft.net/abvs/
 ||cdn.viously.com/js/sdk/boot.js
