@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612101159
+! Version: 202612101206
 ! Title: EasyList
-! Last modified: 10 Dec 2026 11:59 UTC
+! Last modified: 10 Dec 2026 12:06 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 99b082ca06d378ab8287907a61a8a0c4c25fb35f
+! Commit: bacb18e8cd9d8fae49f34262af6188dae9ed3631
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -43720,6 +43720,7 @@ browsershots.org#@#.advert_area
 ||opportunitysearch.net^
 ||opposerseizers.com^
 ||oppressiveindifferent.com^
+||opsdretraog.in^
 ||opsqbrqhqcamb.online^
 ||opsqpsncwswrg.site^
 ||opsyburned.com^
@@ -54989,6 +54990,7 @@ browsershots.org#@#.advert_area
 ||uaqngxxyfmzen.online^
 ||uarlonjzgxvlb.site^
 ||uarpzajluulqp.online^
+||uashiiaofghzv.space^
 ||uasxooeorosyz.site^
 ||uatwechiwfeef.space^
 ||uavnfdezxzote.site^
@@ -56737,6 +56739,7 @@ browsershots.org#@#.advert_area
 ||vfsohhefiebqh.site^
 ||vfthr.com^
 ||vftsnnkkoitbp.space^
+||vfugvewwqdmwd.site^
 ||vfuvsnwofwbtn.space^
 ||vfwektumalyop.com^
 ||vgbllzycxjrub.online^
@@ -78831,6 +78834,7 @@ leroymerlin.*##.arm-dss-content-sponsored
 flashscore.*,flashscoreusa.com,livescore.*,soccer24.com##.banner
 yandex.*##.business-card-title-view__advert
 emag.*##.card-item:has(> .card-v2 .card-v2-badge-cmp > span.d-none)
+emag.*##.card-item:has([data-dsa-a])
 emag.*##.card-item:has(a[href*="ref=sponsored_products"])
 emag.*##.card-item[data-aid]
 emag.*##.card-item[data-url="ref=sponsored_"]
