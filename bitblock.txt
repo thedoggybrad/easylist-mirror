@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: J7g1P4Wl9dwEdje6ic8aJQ
-! Version: 202612101033
+! Checksum: QMMITzpc5+bRn3F77nDdPA
+! Version: 202612101042
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 10 Dec 2026 10:33 UTC
+! Last modified: 10 Dec 2026 10:42 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -7766,6 +7766,7 @@ techora.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, playAutom
 www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, [disableremoteplayback])
 defence-ua.com##+js(remove-node-text, script, "Shadow)
 techora.ru##+js(set-constant, HTMLVideoElement.prototype.muted, {})
+www.kinopoisk.ru##+js(set-constant, Object.prototype.socialAlias, noopFunc)
 profinance.ru##.andromeda-crown
 profinance.ru##.andromeda-spread:style(all: inherit !important)
 sports.ru#?#.aside-news-list__item:-abp-has(> [href^="https://conxkq.s.gy/"])
