@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: sntPqs1XGyc+si6uqiwbKw
-! Version: 202612111142
+! Checksum: by4IZiO54d03nHt8dwjnRg
+! Version: 202612111152
 ! Title: Dandelion Sprout's Nordic Filters+EasyList
-! Last modified: 11 Dec 2026 11:42 UTC
+! Last modified: 11 Dec 2026 11:52 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md
 !
@@ -13924,7 +13924,6 @@ _800x80_
 ##.ad-box1
 ##.ad-box2
 ##.ad-box3
-##.ad-box:not(#ad-banner):not(:empty)
 ##.ad-box_h
 ##.ad-boxamp-wrapper
 ##.ad-boxbottom
@@ -22379,7 +22378,6 @@ _800x80_
 ! baits
 ###ads_top:not(a)
 ##.Ad-Container:not(.adsbygoogle)
-##.ad-area:not(.text-ad)
 ##.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
 ##.ad_box:not(.text-ad)
 ##.ads_container:not(.text-ad)
@@ -22884,10 +22882,8 @@ azclick.jp,tubefilter.com#@##topAd
 analogplanet.com,hifichoice.com,hifinews.com,homecinemachoice.com,shutterbug.com,soundandvision.com,stereophile.com#@##topbannerad
 gamingcools.com#@#.Adsense
 flightview.com#@#.ad-160-600
-job.inshokuten.com,netmile.co.jp#@#.ad-area:not(.text-ad)
 kincho.co.jp,niji-gazo.com,videosad.net#@#.ad-block
 ikkaku.net#@#.ad-bottom
-job.inshokuten.com,sexgr.net,webbtelescope.org,websaver.ca#@#.ad-box:not(#ad-banner):not(:empty)
 dbook.docomo.ne.jp,dmagazine.docomo.ne.jp#@#.ad-button
 livedoorblogstyle.jp#@#.ad-center
 newegg.com#@#.ad-click
@@ -40022,6 +40018,7 @@ browsershots.org#@#.advert_area
 ||gyyylfxjupsfj.website^
 ||gzamaarcaecfv.com^
 ||gzastugagqpu.in^
+||gzbdfblqvjuka.site^
 ||gzberdhytgbsy.website^
 ||gzbivgztyxmdj.site^
 ||gzdsnsgboqrbs.online^
