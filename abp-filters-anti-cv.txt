@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: 6PX1ymbphCOU8C/+Lxr3TA
-! Version: 202612111232
+! Checksum: 02zIeUk0CldwKBcWzpnk+w
+! Version: 202612111242
 ! Title: ABP filters
-! Last modified: 11 Dec 2026 12:32 UTC
+! Last modified: 11 Dec 2026 12:42 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -2007,7 +2007,8 @@ hollywoodreporter.com#$#override-property-read d3d3LmhvbGx5d29vZHJlcG9ydGVyLmNvb
 hollywoodreporter.com#$#override-property-read as_retry 0
 hollywoodreporter.com#$#replace-outbound-value String.prototype.replaceAll '18===e' '18!==e'
 @@||rollingstone.com^$elemhide,genericblock
-rollingstone.com#$#tmp-cover-ads
+rollingstone.com#$#tmp-empty-gam-response;
+rollingstone.com#$#tmp-cover-ads;
 indiewire.com^$csp=script-src-attr 'none'
 ||*/loader.min.js^$script,domain=indiewire.com
 ||error-report.com^$domain=indiewire.com
