@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: PXsuebFOiPOZ9EtfNUJcvA
-! Version: 202612111112
+! Checksum: riW7fHPyPfpGseV29xaQ8A
+! Version: 202612111122
 ! Title: ABP filters
-! Last modified: 11 Dec 2026 11:12 UTC
+! Last modified: 11 Dec 2026 11:22 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -821,6 +821,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||coyoteshell.com^
 ||cramminion.com^
 ||crazychime.com^
+||creekwillow.com^
 ||cricketleaf.com^
 ||cricketlilac.com^
 ||cricketridge.me^
@@ -5126,7 +5127,7 @@ otomoto.*,otodom.*#$#abort-on-property-read Baxter.targeting.ad_price; abort-on-
 otodom.*#$#hide-if-matches-xpath './/div[style[contains(text(), "Reklama")]]'
 otodom.*#$#hide-if-matches-xpath './/div[@*[starts-with(name(), "data-") and contains(., "baxter-slot")]]/parent::div[@*[starts-with(name(), "data-") and contains(.,"AdUnit") or contains(.,"SidebarAdContainer")]]'
 ! #RM-117
-pinterest.*,~ads.pinterest.com#$#replace-outbound-value 'Array.prototype.join' '"is_promoted":true' ''
+pinterest.*,~ads.pinterest.com#$#replace-outbound-value String.fromCharCode '"is_promoted":true' ''
 ! #RM-167
 ! HP&PP
 tokopedia.com#$#hide-if-contains /^Ad$/ 'div[data-testid^="divProductGrid"], div[data-testid^="divProduct"]>div' 'div>div[class][data-testid][data-action]>div[data-testid] a span[data-testid]'
