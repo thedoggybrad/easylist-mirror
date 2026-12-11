@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: xwQIN3PvGxUQjBqzdROrqw
-! Version: 202612111102
+! Checksum: PXsuebFOiPOZ9EtfNUJcvA
+! Version: 202612111112
 ! Title: ABP filters
-! Last modified: 11 Dec 2026 11:02 UTC
+! Last modified: 11 Dec 2026 11:12 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -5283,8 +5283,6 @@ mail.ru#@#[href^="https://dzen.ru"]
 mail.ru#@#[href*="https://dzen.ru"]
 ! FD-9084
 oradesibiu.ro#@#DIV[class^="banner"]
-! https://eyeo.slack.com/archives/C05TRQ5LLJK/p1796820441315739
-pinterest.com#@#[role="listitem"]:has(.box_k[class^="box_k margin"] + .Flex_w .FlexItem_w + .FlexItem_w)
 ! *** abp-filters-anti-cv:distribution/abp-filters-partners.txt ***
 ! Filters to be used by distribution partners
 ! #CV-782
