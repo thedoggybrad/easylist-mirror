@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: ijJx+8O/kZRVfZw0x5WNNw
-! Version: 202612111502
+! Checksum: hIM2A4CSCln7VKmkmVyXwA
+! Version: 202612111512
 ! Title: ABP filters
-! Last modified: 11 Dec 2026 15:02 UTC
+! Last modified: 11 Dec 2026 15:12 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -4154,7 +4154,7 @@ yabeat.org#$#abort-on-property-read __meteor_runtime_config__
 xnxx-sexfilme.com#$#abort-on-property-read open; abort-on-property-write SpacialUp;
 ! Video ads
 chip.de,focus.de#$#json-override 'showAdLoading enableHomadDesktop' false adWaterfallSettings
-t-online.de#$#prevent-listener seeking /seeked/; skip-video 'sn-video video:has(> source[src^="https://"]:not([src*="videos.t-online.de"]))' '//sn-video//video[source[starts-with(@src,"https://") and not(contains(@src,"videos.t-online.de"))]]' -stop-on-video-end:true
+/^https:\/\/ssl\.[0-9]+\.media\.tonlinede\./$media,domain=t-online.de
 chip.de,focus.de,golem.de#$#replace-xhr-response 'jsonpath($.enabled)' false /force_disabled|testadtags/
 ||n-tv.de/videoPlayer/homadClientConfig.json$xmlhttprequest,rewrite=abp-resource:blank-text,domain=n-tv.de
 ||smartclip.net/select$xmlhttprequest,rewrite=abp-resource:blank-html,domain=n-tv.de|gala.de|essen-und-trinken.de|brigitte.de|eltern.de
