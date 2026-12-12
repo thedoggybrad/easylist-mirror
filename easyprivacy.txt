@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612120139
+! Version: 202612120222
 ! Title: EasyPrivacy
-! Last modified: 12 Dec 2026 01:39 UTC
+! Last modified: 12 Dec 2026 02:22 UTC
 ! Expires: 4 days (update frequency)
-! Commit: e7d671ccae3f8e76074e2a9dc4e5903a8cf6a53f
+! Commit: 9f4552721a2791a37dcc9d6a6e007df43939dc48
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -1609,6 +1609,7 @@
 /metatraffic/track.asp?
 /metric/?mid=
 /metric/?wid=
+/metric/collector|
 /metrica/sp.js
 /metricool.js
 /metrics-backend/*
