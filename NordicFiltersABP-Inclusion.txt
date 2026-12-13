@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: /LQa8cigD3Q4DzUV+pffng
-! Version: 202612130521
+! Checksum: yzGummAgsYDAn+vOigBl1A
+! Version: 202612130532
 ! Title: Dandelion Sprout's Nordic Filters+EasyList
-! Last modified: 13 Dec 2026 05:21 UTC
+! Last modified: 13 Dec 2026 05:32 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md
 !
@@ -22378,7 +22378,8 @@ _800x80_
 ! baits
 ###ads_top:not(a)
 ##.Ad-Container:not(.adsbygoogle)
-##.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+##.ad-area:not(.ad-box, .text-ad)
+##.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 ##.ad_box:not(.text-ad)
 ##.ads_container:not(.text-ad)
 ##.sidebar-ad:not(.adsbygoogle)
@@ -22882,6 +22883,7 @@ azclick.jp,tubefilter.com#@##topAd
 analogplanet.com,hifichoice.com,hifinews.com,homecinemachoice.com,shutterbug.com,soundandvision.com,stereophile.com#@##topbannerad
 gamingcools.com#@#.Adsense
 flightview.com#@#.ad-160-600
+job.inshokuten.com,netmile.co.jp#@#.ad-area:not(.ad-box, .text-ad)
 kincho.co.jp,niji-gazo.com,videosad.net#@#.ad-block
 ikkaku.net#@#.ad-bottom
 dbook.docomo.ne.jp,dmagazine.docomo.ne.jp#@#.ad-button
@@ -31396,6 +31398,7 @@ browsershots.org#@#.advert_area
 ||collection-day.com^
 ||collectortack.com^
 ||collectrum.com^
+||collidedecreed.rest^
 ||colloidsaga.click^
 ||colloqcatapan.cyou^
 ||collowhypoxis.com^
@@ -31529,6 +31532,7 @@ browsershots.org#@#.advert_area
 ||confideclassifiedtimer.com^
 ||confinecloakroomnew.com^
 ||confinementroguerecital.com^
+||conflabakhara.click^
 ||conflabbegan.com^
 ||conformityexpertgrounds.com^
 ||confrontationdrunk.com^
@@ -35284,6 +35288,7 @@ browsershots.org#@#.advert_area
 ||eeuhrfbkucxcm.space^
 ||eevhqgeudnqeg.space^
 ||eevifrenxkyui.website^
+||eevpcwprwofhz.online^
 ||eexdpbhuaohsx.online^
 ||eeybexiamabwa.site^
 ||eeztfgqkdagfl.online^
@@ -42953,6 +42958,7 @@ browsershots.org#@#.advert_area
 ||iobolsqkxbxlw.space^
 ||iobswixghwftq.site^
 ||iociewtjvylhg.space^
+||iodbsfairmbse.site^
 ||ioddxtczfheau.space^
 ||iodideeyebath.cam^
 ||iodidtrolled.cfd^
@@ -52089,6 +52095,7 @@ browsershots.org#@#.advert_area
 ||oqxacsald.in^
 ||oqxkasobcn.in^
 ||oqxmxiwaeredc.website^
+||oqzkvcqcfsegc.website^
 ||or6gu73b276xy8.rest^
 ||orachlosable.qpon^
 ||oralismyelloch.com^
@@ -53167,6 +53174,7 @@ browsershots.org#@#.advert_area
 ||pecatprjinwkt.site^
 ||peccavikino.rest^
 ||pechtdequeen.qpon^
+||pechysromeine.cfd^
 ||pecifykhumoriche.qpon^
 ||pecifyspacing.com^
 ||pecirtripyvis.site^
@@ -53804,6 +53812,7 @@ browsershots.org#@#.advert_area
 ||placetobeforever.com^
 ||placidityelite.com^
 ||placiditylever.com^
+||plafondsternal.cfd^
 ||plagaegasping.cyou^
 ||plain-plane.com^
 ||plaincapsize.com^
@@ -62494,6 +62503,7 @@ browsershots.org#@#.advert_area
 ||tonicgoverness.com^
 ||tonicheaviness.com^
 ||toniesglede.cfd^
+||tonishviduate.cfd^
 ||tonjnhcjdovee.space^
 ||tonjonduppa.com^
 ||tonkawaunfancy.cyou^
@@ -81534,6 +81544,7 @@ syfy.com##.ad-block--midbanner
 issuu.com##.ad-block--wide
 sciencenews.org##.ad-block__mq-wrapper
 slashdot.org##.ad-blocked-newsletter
+idropnews.com##.ad-box
 am5.com##.ad-box-pc-3
 am5.com##.ad-box-right-pc-1
 diffchecker.com##.ad-box_container__q9Jhx
