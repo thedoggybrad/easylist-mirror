@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: g1xpqnDOL3ZChzxsNNaWIw
-! Version: 202612130302
+! Checksum: ujv9Xsgerk2F5HyrA5BJvA
+! Version: 202612130311
 ! Title: ABPVN List
-! Last modified: 13 Dec 2026 03:02 UTC
+! Last modified: 13 Dec 2026 03:11 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://abpvn.com/
 !
@@ -10,8 +10,8 @@
 !
 ! *** abpvn:filter/abpvn.txt ***
 ! id: D4028CDD-3D39-4624-ACC7-8140F4EC3888
-! Last modified: 12 Dec 2026 16:40:53 UTC+7
-! Diff-Path: patches/20261212164053235.patch#abpvn
+! Last modified: 13 Dec 2026 10:02:52 UTC+7
+! Diff-Path: patches/20261213100252961.patch#abpvn
 ! Diff-Expires: 60 minutes
 !
 ! ABPVN List filter
@@ -944,7 +944,7 @@ www.vnjpclub.com#@#.adunit
 @@||cdn.adxcontent.com/vlxx/vl-inplayer-adx.js
 @@||pagead2.googlesyndication.com^$domain=gaingon3d.com|cap3.video|qmh.garden
 docufind.org.uk/wp-content/themes/vlxx/js/*-adx.js$script
-||ads.bizwd.net^$image,domain=dandepadua.com
+||ads.bizwd.net^$image,domain=lulea-swedishlapland.com
 ||agtcmuohbt.in^
 ||blogger.googleusercontent.com^*.gif$image,domain=www.gvnvh18z.com
 ||bullionglidingscuttle.com/lv/esnk/2031811/code.js$domain=lxmanga.top,rewrite=abp-resource:blank-js
@@ -958,7 +958,7 @@ docufind.org.uk/wp-content/themes/vlxx/js/*-adx.js$script
 ||creative.mnaspm.com^
 ||crumpetprankerstench.com/on.js$domain=lxmanga.top,script,rewrite=abp-resource:blank-js
 ||cruncherpatiencestoreroom.com^$popup,domain=qmhv3.buzz
-||dance.bytecdn.cfd^*.gif$image,domain=qmhsex.website
+||dance.bytecdn.cfd^*.gif$image,domain=qmhsex.cyou
 ||discordapp.$image,domain=thefaplive.com
 ||gamer18.net^*.gif$image
 ||hentaivn.show/banner_image/$image
@@ -1024,8 +1024,6 @@ cliphot69.garden###custom_html-42
 cliphotvn69.com,dynadot.rsocdomains.com,cliphot69.garden,www.gvnvh18z.com,phimsexhayvne.com,sayhentai.cx,xamvn.help,sexviet69.cc##.float-ck-center-lt
 damconuong.cafe##.catfish-ad
 damconuong.cafe##a[rel="nofollow"]
-dandepadua.com###popup-ad-box
-dandepadua.com##.banner-ad
 fullcliphot.org##div#recent-content:nth-of-type(1)
 fullcliphot.org,fulllivehot.us,clipphot.co##.cashfish
 fullcliphot.org,fulllivehot.us,clipphot.co##.mini-player
@@ -1045,6 +1043,8 @@ javtopxx2.com###fbox-background
 javtopxx2.com##.logo-player
 javtopxx2.com##.sticky_bottom
 laalmirchitakeaway.co.uk##.banner-preload
+lulea-swedishlapland.com###popup-ad-box
+lulea-swedishlapland.com##.banner-ad
 ngaytho.me##.body_wrapper1
 phe69.men###ad-banner
 phe69.men###phe-overlay-root
@@ -1055,7 +1055,7 @@ phim18hd.site##.cash-fish-pc
 phim18hd.site##.preload-pc
 phim18hd.site##.top-mobile-banner
 phim18hd.site##.under-player-pc-banner
-phimsexsuong3x.net,sexhihi18.biz,javhdz.shop,laalmirchitakeaway.co.uk##.catfish-bottom
+phimsexsuong3x.net,txsexhihi.com,javhdz.shop,laalmirchitakeaway.co.uk##.catfish-bottom
 play.zpic.org##.btm_bar
 play.zpic.org##div.ad-container
 qmhv3.buzz##.global-sticky-ads
@@ -1078,7 +1078,7 @@ rphang.bid##div.samCodeUnit[data-position="footer_fixed"]
 rphang.bid##div.samItem:has(video.topmobileads)
 sayhentai.cx#@#.c-ads
 sexmupxinh.pro##.catfix
-sexmupxinh.pro,sexhihi18.biz,laalmirchitakeaway.co.uk##.catfish-top
+sexmupxinh.pro,txsexhihi.com,laalmirchitakeaway.co.uk##.catfish-top
 sexphimhayw.pro,xphimsexvl.com##.quangcaomobile
 sextop.asia##div[style^="position:fixed;inset:0px;z-index:100000;"]
 sextop.asia,dynadot.rsocdomains.com###video_player ~ div[id]
@@ -1109,7 +1109,7 @@ viet69hayz.club###castfish
 viet69vn.at,viet69.be##.footer-fixed-br-container
 vlxxhot.net##.adx1
 vlxxhot.net,vailonxx.me###ab_ctl
-vphimsex.net,sexmupxinh.pro,sexhihi18.biz,sexviet88.ink##.xx-ads
+vphimsex.net,sexmupxinh.pro,txsexhihi.com,sexviet88.ink##.xx-ads
 www.hayvn.net###bar_float_r
 www.hayvn.net##.adspopupgiua
 www.hayvn.net##.adspopupleft
