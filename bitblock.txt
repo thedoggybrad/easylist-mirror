@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: pVxaUCkEUId0Cw301pmYPg
-! Version: 202612130912
+! Checksum: oyUozc2B9GYWl6k2CRYhBg
+! Version: 202612130922
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 13 Dec 2026 09:12 UTC
+! Last modified: 13 Dec 2026 09:22 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -505,6 +505,7 @@ pogoda.com###mapa-loc-shared
 thepage.ua###material-content > .w-full[class*="bg-grey-"]
 nim.ru###mc-login
 publy.ru###md_author__labelshared
+russianfood.com###memo
 newssky.com.ua###menu-straniczy > li > a[href][target="_blank"]
 cameralabs.org###menulogin
 denzadnem.com.ua###mesendzhery
@@ -891,6 +892,7 @@ hvylya.net##.b__share--buttons
 politeka.net##.b__share-buttons
 gazeta.press,gazeta.ru##.b_header-social
 actualcomment.ru##.b_top__sitename_socnet
+russianfood.com##.banner
 reporter.ua##.banner > a[href^="https://t.me/"]
 vgoru.org##.banner--telegram
 unian.info,unian.net,unian.ua##.banner-fb
@@ -7761,13 +7763,18 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 !
 ! косметические правила и скриплеты
 ! news
+mult-fan.tv###RKN
+russianfood.com###bigBanner
 www.kinopoisk.ru###modal-container > [class*="styles_root_"] ~ div:not([class^="styles_modal_"]):not([class^="styles_overlay_"]):not([class^="styles_touch"]):not([class^="styles_closeArea"])
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
 www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, video[x-webkit-airplay])
 knigavuhe.org##+js(remove-node-text, script, "Shadow)
 knigavuhe.org##.-recreativ
+comss.ru##.comss-antigravity-snow:style(max-width: 100% !important)
+hibiny.ru##.lenta_pca
 gamegpu.com##.vendor-banner-container
 2gis.*##+js(set-local-storage-item, onboarding_shown_aiAgentOnboarding, true)
+russianfood.com##img[src*="/images/blg."]
 ya.*,yandex.*##.SerpListFeature > [class*="SerpFeature"] ~ :not([class*="SerpFeature"]):style(display: none !important)
 ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
 ya.ru,yandex.ru,yandex.*##.DirectFeature
@@ -7775,7 +7782,15 @@ ya.ru,yandex.ru,yandex.*##.Skeleton_type_ad_search
 !
 ! сетевые правила
 ! news
+$removeparam=ref,domain=russianfood.com
+$removeparam=token,domain=russianfood.com
 /akod0p?$third-party,xmlhttprequest
+||cdn.nemedia.codes/js/player/*/main.js
+||hibiny.ru/js/adfox_
+||hibiny.ru/js/scripts_floorad.js
+||russianfood.com/*/ad_banner_
+||russianfood.com/images/blg.
+||russianfood.com/rt/rt_all.js
 !
 ! - Филиал Adblock Warning Removal List ---------------------------------------
 ! Сюда попадают аккуратно оформленные и не выбивающиеся из общего оформления
