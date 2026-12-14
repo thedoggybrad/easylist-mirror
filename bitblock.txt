@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: CdH2J3YC6Dp1mZtlfZOn9w
-! Version: 202612140912
+! Checksum: 4P6KiMFRBz0tdyGYmIWzvA
+! Version: 202612140922
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 14 Dec 2026 09:12 UTC
+! Last modified: 14 Dec 2026 09:22 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -6223,7 +6223,9 @@ dtf.ru,vc.ru##.sidebar-apps-promo
 pikabu.ru##.sidebar-block-links__footer
 pikabu.ru##.sidebar-block-links__group ~ .sidebar-block-links__group
 rempc.by##.sidebar-block.banner
+pikabu.ru#?#.sidebar-block__content_pv-medium:-abp-has(> .sidebar-game)
 pikabu.ru##.sidebar-block_no-padding
+pikabu.ru##.sidebar-game
 raenza.ru#?#.sidebar-island:-abp-has(> .heading-primary:-abp-contains(реклама))
 vc.ru##.sidebar-plus-ai-promo
 podillyanews.com##.sidebar-weather
