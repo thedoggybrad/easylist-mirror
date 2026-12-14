@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: Ua+8I1gXXmiXBGRwuXiZKg
-! Version: 202612141712
+! Checksum: GlVQ1vQdEjnq0n1VTZE2gg
+! Version: 202612141732
 ! Title: Dandelion Sprout's Nordic Filters+EasyList
-! Last modified: 14 Dec 2026 17:12 UTC
+! Last modified: 14 Dec 2026 17:32 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md
 !
@@ -18592,6 +18592,7 @@ _800x80_
 ##.dcmads
 ##.dd-ad
 ##.dd-ad-container
+##.dd-dialog-wrapper .response__promoted
 ##.deckAd
 ##.deckads
 ##.demand-supply
@@ -24985,6 +24986,7 @@ browsershots.org#@#.advert_area
 ||adnotebook.com^
 ||adnxs.com^
 ||adnxs.net^
+||adnz.co^
 ||adocean.pl^
 ||adodishonourcrutch.com^
 ||adokutrtb.com^
@@ -27642,6 +27644,7 @@ browsershots.org#@#.advert_area
 ||bbunieesjwuiz.space^
 ||bbvsfhmdpkyrf.online^
 ||bbxkqbbqwzojv.space^
+||bbyqrubxbzdxq.site^
 ||bbytakgwashdp.online^
 ||bbyypnqu.com^
 ||bbyyqitxuplnz.site^
@@ -41508,6 +41511,7 @@ browsershots.org#@#.advert_area
 ||iggfwsbqonyyw.online^
 ||ighogaish.com^
 ||iginimhtppjum.website^
+||igjzfpowzyidt.space^
 ||igkhupjtzyaaa.space^
 ||iglesiacondue.qpon^
 ||iglinptrmtzff.site^
@@ -46106,6 +46110,7 @@ browsershots.org#@#.advert_area
 ||lodgeastronautadore.com^
 ||lodhissmliqjs.website^
 ||loessfraised.com^
+||loevagpdznrms.online^
 ||lofcdljzqswbs.online^
 ||loflersd.com^
 ||lofnbkftlranu.site^
@@ -47250,6 +47255,7 @@ browsershots.org#@#.advert_area
 ||messageaboderunner.com^
 ||messetcanopicclavial.cyou^
 ||messireresows.cfd^
+||messrslavy.cfd^
 ||messy-brain.com^
 ||messyadvance.com^
 ||messyhanging.com^
@@ -54150,6 +54156,7 @@ browsershots.org#@#.advert_area
 ||qfsehfsamzqxf.online^
 ||qfthkikdoahsw.space^
 ||qfukqynwbmatq.space^
+||qfvvqvxfwkfjr.website^
 ||qfxheyyfxnply.site^
 ||qfzsogrsoxiue.site^
 ||qgabsbnqjtljg.online^
@@ -60160,6 +60167,7 @@ browsershots.org#@#.advert_area
 ||teachgallop.com^
 ||teads.tv^
 ||teadumiccdoct.website^
+||teajitters.cyou^
 ||teamspomposity.com^
 ||teapotloquat.com^
 ||tearingrustsally.com^
@@ -62529,6 +62537,7 @@ browsershots.org#@#.advert_area
 ||unkistoutput.qpon^
 ||unknowndeliquencydeliquencypenthouse.com^
 ||unknowndemerge.com^
+||unknownmyiases.rest^
 ||unknowpottled.cfd^
 ||unlawfuldamage.com^
 ||unlaxguttus.com^
@@ -89121,6 +89130,8 @@ gamcore.com##li.d-md-block > a[rel]
 @@||ad.atown.jp/adserver/$domain=ad.atown.jp
 @@||ad.smartmediarep.com/NetInsight/video/smr$domain=programs.sbs.co.kr
 @@||adfurikun.jp/adfurikun/images/$~third-party
+@@||adnz.co/dmp/publisher.js$domain=finanzen.ch
+@@||adnz.co/header.js?adTagId=$domain=finanzen.ch
 @@||ads-i.org/images/ads3.jpg$~third-party
 @@||ads-twitter.com/oct.js$domain=ncsoft.jp
 @@||adsdk.microsoft.com/ast/ast.js$script,domain=prisjakt.no
