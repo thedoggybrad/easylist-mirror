@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: fwShz+2JvOA3q4QbqgIsnQ
-! Version: 202612141232
+! Checksum: A7sLgsYa9WYnrKSoGmckTA
+! Version: 202612141242
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 14 Dec 2026 12:32 UTC
+! Last modified: 14 Dec 2026 12:42 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -2590,6 +2590,7 @@ anifap.com,anifap.xyz,proglib.io##.telegram-btn
 km.ru,kniga-online.com##.telegram-button
 informburo.kz##.telegram-card
 online-knigi.com##.telegram-chanel
+wifigid.ru##.telegram-channel
 1kr.ua##.telegram-chat
 new-magazine.ru##.telegram-feed
 2ip.io##.telegram-float-banner
@@ -6504,6 +6505,7 @@ zaruba.fun##.widget_text
 culturemeter.od.ua#?#.widget_text:-abp-has(> .textwidget > #SinoptikInformer)
 orbit-games.com#?#.widget_text:-abp-has(> div > p > a[href*="patreon.com/"])
 provladimir.ru##.widget_youtube-widget
+wifigid.ru##.wifigid-test-block
 armeniasputnik.am,sputnik-abkhazia.info,sputnik-abkhazia.ru,sputnik-georgia.com,sputnik-georgia.ru,sputnik-news.ee,sputnik-ossetia.com,sputnik-ossetia.ru,sputnik-tj.com,sputnik.az,sputnik.by,sputnik.kg,sputnik.kz,sputnik.md,sputniknews-uz.com,sputniknews.cn,sputniknews.com,sputniknews.gr##.window-push
 drinks.ua##.window_age-wrap
 federal.tv##.windows-app-promo-wrapper
@@ -7781,6 +7783,7 @@ snob.ru##.in-content-ad-slot
 hibiny.ru##.lenta_pca
 gamegpu.com##.vendor-banner-container
 2gis.*##+js(set-local-storage-item, onboarding_shown_aiAgentOnboarding, true)
+wifigid.ru##div[style="min-height: 250px;"]
 russianfood.com##img[src*="/images/blg."]
 ya.*,yandex.*##.SerpListFeature > [class*="SerpFeature"] ~ :not([class*="SerpFeature"]):style(display: none !important)
 ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
