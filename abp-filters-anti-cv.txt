@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: mkR9V6aaSsLUmxIAe3V+ww
-! Version: 202612151252
+! Checksum: NBVs6V+kX2M9jbs7UKGi4w
+! Version: 202612151302
 ! Title: ABP filters
-! Last modified: 15 Dec 2026 12:52 UTC
+! Last modified: 15 Dec 2026 13:02 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -5178,7 +5178,7 @@ otomoto.*,otodom.*#$#abort-on-property-read Baxter.targeting.ad_price; abort-on-
 otodom.*#$#hide-if-matches-xpath './/div[style[contains(text(), "Reklama")]]'
 otodom.*#$#hide-if-matches-xpath './/div[@*[starts-with(name(), "data-") and contains(., "baxter-slot")]]/parent::div[@*[starts-with(name(), "data-") and contains(.,"AdUnit") or contains(.,"SidebarAdContainer")]]'
 ! #RM-117
-pinterest.*,~ads.pinterest.com#$#replace-outbound-value String.fromCharCode '"is_promoted":true' ''
+pinterest.*,~ads.pinterest.com#$#replace-argument RegExp.prototype.exec 0 '/^.*"is_?[pP]romoted":true.*$/s' ''
 ! #RM-167
 ! HP&PP
 tokopedia.com#$#hide-if-contains /^Ad$/ 'div[data-testid^="divProductGrid"], div[data-testid^="divProduct"]>div' 'div>div[class][data-testid][data-action]>div[data-testid] a span[data-testid]'
