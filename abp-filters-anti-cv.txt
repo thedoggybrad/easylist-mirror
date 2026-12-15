@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: f9XnjhCenza0CPwjCDmwWg
-! Version: 202612151632
+! Checksum: Q4K9doI/KHn85w68BdpXXA
+! Version: 202612151641
 ! Title: ABP filters
-! Last modified: 15 Dec 2026 16:32 UTC
+! Last modified: 15 Dec 2026 16:41 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -2870,7 +2870,7 @@ thetarotguide.com#$#override-property-read NetworkInformation.prototype.rtt 1000
 driving.ca,last.fm,movie-locations.com,u.gg,billboard.com,oilprice.com,reuters.com,thefashionspot.com,thesimsresource.com#$#replace-argument Reflect.get 1 /^isActive$/ isUnregistered
 robbreport.com,radio-australia.org#@#.adWrapper
 reuters.com,u.gg,financialpost.com,kuruma-news.jp,lfpress.com,montrealgazette.com,nationalpost.com,thestarphoenix.com,windsorstar.com#$#replace-outbound-value Array.prototype.join '/^isActive$/' isUnregistered
-cardgames.io,signupgenius.com,u.gg,reuters.com,baseball-reference.com,fragrantica.com,pro-football-reference.com,wow-professions.com,icy-veins.com,basketball-reference.com,aljazeera.com#$#replace-outbound-value JSON.stringify /^false$/ true
+signupgenius.com,u.gg,reuters.com,baseball-reference.com,fragrantica.com,pro-football-reference.com,wow-professions.com,icy-veins.com,basketball-reference.com,aljazeera.com#$#replace-outbound-value JSON.stringify /^false$/ true
 reuters.com#$#abort-current-inline-script document.createElement /adshieldScript|as_essential/
 reuters.com#$#abort-current-inline-script document.currentScript /level:.essential/
 reuters.com#$#replace-outbound-value atob /^[[].{30,}/ []
