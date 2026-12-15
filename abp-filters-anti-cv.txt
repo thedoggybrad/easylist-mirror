@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: 6IBRD1bxi/M9F/yOU4A4DQ
-! Version: 202612151412
+! Checksum: up8r8Hpb0FG203MMvxXE7Q
+! Version: 202612151421
 ! Title: ABP filters
-! Last modified: 15 Dec 2026 14:12 UTC
+! Last modified: 15 Dec 2026 14:21 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -4811,7 +4811,6 @@ samsclub.com#$#hide-if-matches-xpath './/span[@class="sc-specials-label"]/follow
 samsclub.com##div[class="analytics"][data-strategy="Sponsored products"]
 ! #RM-9
 ! sl, sc
-instacart.*#$#hide-if-contains /s[^a-z]{0,3}p[^a-z]{0,3}o[^a-z]{0,3}n[^a-z]{0,3}s[^a-z]{0,3}o[^a-z]{0,3}r[^a-z]{0,3}e[^a-z]{0,3}d/i li
 instacart.*#$#hide-if-has-and-matches-style 'img[src*="/assets/rspack/"][src$=".svg"]' li 'div[data-item-card]'
 instacart.*#$#hide-if-has-and-matches-style ':scope > div img[src*="/assets/rspack/"][src$=".svg"]' 'section:has(> ul)'
 ! ta
