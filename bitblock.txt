@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: YG8MnGceKvBk7KwiZQmZag
-! Version: 202612151002
+! Checksum: /by4NH2hDT6XfDJEv8k5+A
+! Version: 202612151011
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 15 Dec 2026 10:02 UTC
+! Last modified: 15 Dec 2026 10:11 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -7768,39 +7768,20 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 !
 ! косметические правила и скриплеты
 ! news
-mult-fan.tv###RKN
-russianfood.com###bigBanner
-www.kinopoisk.ru###modal-container > [class*="styles_root_"] ~ div:not([class^="styles_modal_"]):not([class^="styles_overlay_"]):not([class^="styles_touch"]):not([class^="styles_closeArea"])
-vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
-www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, video[x-webkit-airplay])
-knigavuhe.org##+js(remove-node-text, script, "Shadow)
-knigavuhe.org##.-recreativ
-www.kinopoisk.ru##.adfox-slot
-snob.ru##.article__content__bottom-ad
 varlamov.me##.bnr
-comss.ru##.comss-antigravity-snow:style(max-width: 100% !important)
-snob.ru##.in-content-ad-slot
-hibiny.ru##.lenta_pca
 livejournal.com##.rb-post__after-banner
 livejournal.com##.rb-post__aside-banner
 ya.ru##.rythm-feed-ssr
 varlamov.me##.varlamovBanner
-gamegpu.com##.vendor-banner-container
-2gis.*##+js(set-local-storage-item, onboarding_shown_aiAgentOnboarding, true)
 livejournal.com##div[class$="_banner"]
 livejournal.com##div[class*="_ad "]:style(min-height: 0 !important)
 livejournal.com##div[class*="_ad "][class$="_ad"]
 livejournal.com##div[class*="_ad "][class*="vertical"]
 livejournal.com##div[class*="_billboard"]
 livejournal.com##div[data-ad-anchor]
-wifigid.ru##div[style="min-height: 250px;"]
 livejournal.com##div[style^="--ad-groove"]
-russianfood.com##img[src*="/images/blg."]
-ya.*,yandex.*##.SerpListFeature > [class*="SerpFeature"] ~ :not([class*="SerpFeature"]):style(display: none !important)
-ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
-ya.ru,yandex.ru,yandex.*##.DirectFeature
-ya.ru,yandex.ru,yandex.*##.Skeleton_type_ad_search
+yummy-ani.me,yummyani.me##img[src^="/assets/AdBlock"]
 !
 ! livejournal.com soc
 livejournal.com##.aentry-interaction-bar__share
@@ -7812,17 +7793,10 @@ livejournal.com##[aria-label="Уведомление об использован
 !
 ! сетевые правила
 ! news
-$removeparam=ref,domain=russianfood.com
-$removeparam=token,domain=russianfood.com
+/assets/AdBlock$domain=yummy-ani.me|yummyani.me
 /papk1bctlkst?$third-party,xmlhttprequest
 /plugins/kinobalancer/assets/front/*/otvetai$media,~third-party
 @@||t-static.ru/*/Sharer.js$script,domain=t-j.ru
-||cdn.nemedia.codes/js/player/*/main.js
-||hibiny.ru/js/adfox_
-||hibiny.ru/js/scripts_floorad.js
-||russianfood.com/*/ad_banner_
-||russianfood.com/images/blg.
-||russianfood.com/rt/rt_all.js
 !
 ! - Филиал Adblock Warning Removal List ---------------------------------------
 ! Сюда попадают аккуратно оформленные и не выбивающиеся из общего оформления
