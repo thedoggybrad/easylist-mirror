@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612151634
+! Version: 202612151643
 ! Title: EasyList
-! Last modified: 15 Dec 2026 16:34 UTC
+! Last modified: 15 Dec 2026 16:43 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 0f9732ce799e2622c4a5f7291fa7807a265f0f34
+! Commit: acbba622f6c0efa874f046afc699c0ce6b495b9c
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -31338,6 +31338,7 @@ browsershots.org#@#.advert_area
 ||golnkz.com^
 ||golokamedakaoilers.cfd^
 ||goloshminoan.cyou^
+||golvffbkichjn.space^
 ||gomain.pro^
 ||gomain2.pro^
 ||gomatinequisheoi.com^
@@ -34822,6 +34823,7 @@ browsershots.org#@#.advert_area
 ||isygrmnmxmvfb.site^
 ||isypmogfhabmp.space^
 ||iszvalttjohra.online^
+||itaapteran.com^
 ||itabelog.blog^
 ||itacismjoetiewig.cyou^
 ||italianbeepimpediment.com^
@@ -38547,6 +38549,7 @@ browsershots.org#@#.advert_area
 ||lolzyeiascman.website^
 ||lomftcighpn.com^
 ||lominglaes.com^
+||lomtaretrace.com^
 ||londimprest.rest^
 ||londreschetahs.cyou^
 ||lonelyerror.com^
@@ -39578,6 +39581,7 @@ browsershots.org#@#.advert_area
 ||meet-romanceconnects.com^
 ||meet-womans-meets.com^
 ||meetenballone.qpon^
+||meetenhoaxers.com^
 ||meetflirtmatch.com^
 ||meetingactual.com^
 ||meets-love-connection.com^
@@ -55135,6 +55139,7 @@ browsershots.org#@#.advert_area
 ||unseprcsquiyb.online^
 ||unsettledradiator.com^
 ||unshaveparaphs.com^
+||unshoehacker.com^
 ||unshutcaitiff.com^
 ||unsicksitu.com^
 ||unsightlyaffect.pro^
@@ -78448,8 +78453,8 @@ x.com##[id^="urt"] > ul > li:has([target="_blank"][href*="?twclid="])
 x.com##[id^="urt"] > ul > li[data-index]:has(.x-link+button [href="#icon-more-dots-hor"])
 kayak.com##[role="button"]:has([class*="ad-marking"])
 staples.com##[role="complementary"] #observer-id-temp:has(> #SKU_FeaturedProductCarousel)
-pinterest.com##[role="listitem"]:has(.box_k.marginBottom50_1u > .Flex_w + .Flex_w):not(:has([href*="/pin/"]))
-pinterest.com##[role="listitem"]:has(.box_k.marginTop0_1u + .box_k.marginTop100_1u):not(:has([href*="/pin/"]))
+pinterest.com##[role="listitem"]:has(.box_k.marginBottom50_1u > .xsDisplayFlex_k + .xsDisplayFlex_k):not(:has([href*="/pin/"]))
+pinterest.com##[role="listitem"]:has([class="box_k"] + [class="box_k marginTop100_1u"]):not(:has([href*="/pin/"]))
 mail.aol.com##[role="presentation"]:has(> div[data-ad-row-id])
 kayak.com##[role="tab"]:has([class*="sponsored"])
 pixiv.net##[span="1"]:has(> div > div > div[style="display: block; width: 100%; height: 434px;"])
