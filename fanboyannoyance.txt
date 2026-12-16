@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612162023
+! Version: 202612162031
 ! Title: Fanboy's Annoyance List
-! Last modified: 16 Dec 2026 20:23 UTC
+! Last modified: 16 Dec 2026 20:31 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 4f45fbc02e19a6a25e696dedd5c8caa3c603fdc6
+! Commit: b43739e945fb5b46f1d9a1f073436cc69e4db7bd
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -39605,6 +39605,7 @@ colorit38.com###test_alert
 bitzarium.com###textBox
 fixedbyvonnie.com###tfade
 xtremeplasma.com###tile-gdpr-banner
+tizen.org###tizen-cookie-notice
 fixedbyvonnie.com###tlight
 atel-electronics.com###tmp_cookies
 gotokyo.org###tmp_local_bar
@@ -46828,7 +46829,7 @@ nacesty.cz##div.popup-shade
 studentagency.cz##div[aria-labelledby="cookiesTitle"]
 supraphonline.cz##div[style^="text-align:left; padding: 10px 20px; background-color: #FFF;"]
 ceske-sjezdovky.cz##form[style^="display:block;position: fixed;"]
-seznam.cz##szn-cwl
+novinky.cz,seznam.cz##szn-cwl
 ! 
 ! ---------- Danish ----------
 ! 
@@ -48984,6 +48985,7 @@ ixbt.com##[data-cookie-floating]
 giga.chat##[data-da_name="GdprBanner"]
 cian.ru##[data-name^="CookiesNotification"]
 sravni.id##[data-qa="Card"]:has([href$="/cookie_file_policy_mpl.pdf"])
+hh.ru##[data-qa="cookies-policy-informer"]
 wildberries.ru##[data-testid="AcceptCookies"]
 online.sberbank.ru##[data-testid="cookie-policy"]
 detmir.ru##[data-testid="cookieNotificationText"]
