@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: eEj8SjBCiOSuKQF+LXpLMg
-! Version: 202612160942
+! Checksum: KzlQzgOCKJu0xW708ZXAjw
+! Version: 202612160952
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 16 Dec 2026 09:42 UTC
+! Last modified: 16 Dec 2026 09:52 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -5182,6 +5182,7 @@ one.ua##.alert-secondary
 proekt.media##.alerts
 gecid.com##.alogo > .lleft ~ *
 artlebedev.ru##.als-cookie-button
+amd.online##.am-omega-sale-slot
 telegraf.news##.ancr-sticky
 meteonova.ru##.android
 userstyles.org##.android_button_banner
@@ -7774,6 +7775,7 @@ livejournal.com##.rb-post__after-banner
 livejournal.com##.rb-post__aside-banner
 ya.ru##.rythm-feed-ssr
 varlamov.me##.varlamovBanner
+amd.online##body > .amd-cards-modal-overlay
 livejournal.com##div[class$="_banner"]
 livejournal.com##div[class*="_ad "]:style(min-height: 0 !important)
 livejournal.com##div[class*="_ad "][class$="_ad"]
@@ -7797,6 +7799,7 @@ livejournal.com##[aria-label="Уведомление об использован
 /papk1bctlkst?$third-party,xmlhttprequest
 /plugins/kinobalancer/assets/front/*/otvetai$media,~third-party
 @@||t-static.ru/*/Sharer.js$script,domain=t-j.ru
+||amd.online/templates/*/js/omega-banner.js
 !
 ! - Филиал Adblock Warning Removal List ---------------------------------------
 ! Сюда попадают аккуратно оформленные и не выбивающиеся из общего оформления
