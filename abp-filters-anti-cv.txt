@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: cSCjmygSTsir2NLjJ7KgJw
-! Version: 202612160932
+! Checksum: WWOg+5UeMHeifcuQa2rR4g
+! Version: 202612160942
 ! Title: ABP filters
-! Last modified: 16 Dec 2026 09:32 UTC
+! Last modified: 16 Dec 2026 09:42 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -4832,7 +4832,6 @@ instacart.*##section[data-item-list]:has(> div > div > div > div > span > span:f
 instacart.*#?#:xpath(.//img[contains(@src,"display.instacart.com")]/following-sibling::section/h2/ancestor::a[1]/ancestor::div[@id][1][div/div/section])
 instacart.*##div:has(> div > div > a img[src*="display.instacart.com"]):has(> div > div > a h2) > *
 instacart.*##div[id]:has(> div[id] > a[href*="/brands/"] > picture > img[src*="display.instacart.com"]):has(>div[id] li img[src*="display.instacart.com"]) > *
-instacart.*#?#:xpath(.//img[contains(@src,"display.instacart.com")]/following-sibling::section/h2/ancestor::li[1]/ancestor::div[@id][2])
 ! mc
 instacart.*##section[data-item-list]:has(> div:first-child span > span:first-child + span:empty + span)
 instacart.*#$#hide-if-matches-xpath './/div[h2][div[text()="Sponsored"]]'
