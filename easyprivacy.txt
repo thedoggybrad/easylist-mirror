@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612171052
+! Version: 202612171056
 ! Title: EasyPrivacy
-! Last modified: 17 Dec 2026 10:52 UTC
+! Last modified: 17 Dec 2026 10:56 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 0bd7106f6381d503b97e996141b49f6bc9095876
+! Commit: 9f3691d1e4cedc06e18de42dfd36da725c9d756c
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -16192,6 +16192,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||chartkidmatt.com/page_view
 ||chase.com/apps/services/clientBeacon.html
 ||chat.deepseek.com/api/v0/telemetry
+||chat.deepseek.com/static/fp.min.js
 ||chat.groq.com/global_stats
 ||chatfuel.com/cf-analytics/
 ||chatgpt.com/awe/api/v2/rum^$ping,xmlhttprequest
