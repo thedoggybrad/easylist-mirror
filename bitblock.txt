@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: xAiAXXBXzCZbZRnpqIkMgA
-! Version: 202612181422
+! Checksum: QpXJfHGN2lrBN02x9kIZkA
+! Version: 202612181432
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 18 Dec 2026 14:22 UTC
+! Last modified: 18 Dec 2026 14:32 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -2068,7 +2068,7 @@ cross.expert##.share-auth
 povarenok.ru##.share-bl
 replyua.net##.share-blc
 app2top.ru##.share-block
-drukarnia.com.ua,grazia.ru,mentoday.ru,pravilamag.ru,techinsider.ru,thevoicemag.ru##.share-button
+drukarnia.com.ua,grazia.ru,mentoday.ru,pravilamag.ru,robb.report,techinsider.ru,thevoicemag.ru##.share-button
 lifehacker.ru##.share-button__container
 mel.fm##.share-button__link
 nullcms.ru,osnmedia.ru,theageoffootball.com##.share-buttons
@@ -7777,7 +7777,6 @@ vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-h
 rbc.ru##+js(set-attr, .sidebar a.info-block-title[href*="?from="], target, true)
 varlamov.me##.bnr
 pravilamag.ru#?#.detail-page__article:-abp-has(> div .wrap--ad-bg)
-grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.detail-video-recommendation
 livejournal.com##.layout__rail
 livejournal.com##.rb-post__after-banner
 livejournal.com##.rb-post__aside-banner
@@ -7795,6 +7794,7 @@ livejournal.com##div[class*="_ad "][class$="_ad"]
 livejournal.com##div[class*="_ad "][class*="vertical"]
 livejournal.com##div[class*="_billboard"]
 sovsport.ru##div[class*="_mainPageContainer"] div[class*="_colLeft"] > [data-bookmakers-rating] ~ section
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##div[class*="detail"][class*="video-recommendation"]
 livejournal.com##div[data-ad-anchor]
 livejournal.com##div[style^="--ad-groove"]
 yummy-ani.me,yummyani.me##img[src^="/assets/AdBlock"]
