@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: +QMPDR5tUvpsGS+lA39jrA
-! Version: 202612181242
+! Checksum: 3QI02Y/55fehvWfMltunMA
+! Version: 202612181252
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 18 Dec 2026 12:42 UTC
+! Last modified: 18 Dec 2026 12:52 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -5615,6 +5615,7 @@ drive.ru##.feedsub
 aniliberty.top#?#.ff-body + .v-card:-abp-has(> a[href="https://live.vkvideo.ru/anilibria"])
 amurmedia.ru,chitamedia.su,eaomedia.ru,kamchatkamedia.ru,magadanmedia.ru,nakhodka.media,peterburgmedia.ru,priamurmedia.ru,primamedia.ru,sakhalinmedia.ru,ulanmedia.ru,ussurmedia.ru,yakutiamedia.ru##.finanse
 codes.com.ua##.fixed-bottom
+thevoicemag.ru##.fixed-buy-mazagine
 skidkaonline.by,skidkaonline.ru##.fixed-tabs
 autopilot.ru##.fixed_bottom
 kisameev.ru##.fixed_cookie
@@ -5871,6 +5872,7 @@ glavcom.ua##.mark-as-preferred
 www.kolesa.ru##.marked-post
 niopik.ru##.marketing-popup
 ixbt.com##.marking-footnotes
+techinsider.ru##.mascot-spec-project_name_mascot
 mastergrad.com##.master-compitition
 riatomsk.ru##.master-notice
 khl.ru##.mastercard
@@ -7774,6 +7776,8 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
 rbc.ru##+js(set-attr, .sidebar a.info-block-title[href*="?from="], target, true)
 varlamov.me##.bnr
+pravilamag.ru#?#.detail-page__article:-abp-has(> div .wrap--ad-bg)
+grazia.ru,mentoday.ru,novochag.ru,pravilamag.ru,robb.report,techinsider.ru,thesymbol.ru,thevoicemag.ru##.detail-video-recommendation
 livejournal.com##.layout__rail
 livejournal.com##.rb-post__after-banner
 livejournal.com##.rb-post__aside-banner
