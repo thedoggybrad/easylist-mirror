@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612190143
+! Version: 202612190206
 ! Title: Fanboy's Annoyance List
-! Last modified: 19 Dec 2026 01:43 UTC
+! Last modified: 19 Dec 2026 02:06 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 6b53803de96a307990f4b2ff1a142fbc41e754b5
+! Commit: 24680a720d374499206452fef2ba40702ab28f73
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -40692,6 +40692,7 @@ audi.com##.ensPrivacyManager
 crunchyroll.com##.erc-anonymous-consent
 communitymarkethub.com##.et-cookies-popup-wrapper
 ml-quant.com##.ettof6h4
+blog.vvauban.com##.eu-cookie-notification-dialog
 airproducts.co.uk##.eu-dp
 componentsearchengine.com##.eu-message
 hotelesmares.com,niedersteinhof.it,skinmc.net##.eu-popup
@@ -49015,6 +49016,7 @@ avtocod.ru##cookie-accept-terms
 vmeste.mosreg.ru##dd-cookie-accept-banner
 sostav.ru##div:has(> p>a[href$="/page/policy"])
 rabota.sber.ru##div[class*="styled__CookieWrapper-"]
+mos.ru##div[class^="AcceptCookies_acceptCookies_"]
 meta-ratings.kz,metarating.com.ua,metaratings.by,metaratings.ru,metaratings.tj##div[class^="CookieAllowance-module-"]
 ggsel.net##div[class^="CookieBanner-module"]
 sberbank.com,sberbank.ru##div[class^="CookieWarning-"]
