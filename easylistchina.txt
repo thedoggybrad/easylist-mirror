@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: krh1VpAGFvP/Y9CIVYoCWg
-! Version: 202612200302
+! Checksum: kdKeifIM1HBiPXzzzYvYVQ
+! Version: 202612200311
 ! Title: EasyList China
-! Last modified: 20 Dec 2026 03:02 UTC
+! Last modified: 20 Dec 2026 03:11 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/easylistchina/
 !
@@ -16286,8 +16286,9 @@ guailie.com#@#.google-ad
 !#2
 !#3
 !#4hu.tv
+||4hu.tv/json/i/*.json
 ||instruno.com/public3/json/i/*.json
-###__nuxt img[decoding="async"][loading="eager"][src^="data"]
+###__nuxt img[decoding="async"][loading="eager"][src*="gif"]
 ||blossomfx.cn^
 ||qhdjhsc.com^
 ||tskmnawb.com^
