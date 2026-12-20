@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: GGTJ2gibr4bNL0jTh1mJSg
-! Version: 202612201412
+! Checksum: yNqhl9KrU9ujnVcOcXiz2A
+! Version: 202612201422
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 20 Dec 2026 14:12 UTC
+! Last modified: 20 Dec 2026 14:22 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -728,6 +728,7 @@ animego.cv##.alert-primary
 topwar.ru#?#.alert_in:-abp-has(> div > p > strong > a[href^="https://t.me/"])
 inopressa.ru##.alignright .alignleft > div[style^="height: 120px"]
 life.ru##.amp-footer--wrapper > .amp-left-block ~ li
+animego.online##.animego-online-telega__full
 kinoafisha.info##.anonsHeader_chat
 usm.media##.app-blog__widgets-content > .app-widget ~ .app-widget
 tv3.ru##.app-footer--social
@@ -4329,6 +4330,7 @@ ru##[data-ns-portal] div[class^="mobileApps_"]
 /alert.js$script,domain=news.mail.ru
 /api/*/feedback/nps/check$xmlhttprequest,domain=mail.ru
 /api/related/*?limit=$xmlhttprequest,domain=ixbt.com|ixbt.games|www1.ru
+/app-banner.js$domain=animego.online|jut-su.net|yummyanime.tv
 /bootstrap.min.js$domain=cvnews.cv.ua|ifnews.org.ua|lvnews.org.ua|rvnews.rv.ua|tenews.org.ua|uanews.org.ua
 /control?path=_Common/PayWall&aid=$domain=gd.ru
 /controls/_common/paywall.js$domain=hr-director.ru|kdelo.ru|law.ru|normobr.ru|sekretaria.ru|spravkadrovika.ru
@@ -4723,7 +4725,6 @@ _app_promo$domain=7themes.su|wallscloud.net
 ||youtube.com/embed/?enablejsapi=1&origin=*3dnews.*&widgetid=1$subdocument,domain=3dnews.ru
 ||youtube.com/get_endscreen?
 ||youtube.com^*modestbranding$subdocument,domain=depo.ua|igromania.ru
-||yummyanime.tv/*/app-banner
 ||zahid-sad.com/tilda-blocks-page*.min.js
 ||zaxid.net/assets/lib/pushSubscription.js
 ||zona.media/banner/modal
@@ -5225,7 +5226,6 @@ radioromantika.ru##.apps__container
 vk.com,vk.ru##.apps_feedRightAppsBlock
 partnerkin.com##.apps_icons
 yk-news.kz##.apps_links
-jut-su.net##.appwin
 thebell.io##.arena-banner
 thebell.io##.arena-cut-black
 etc-com.ru##.arendalink
@@ -6080,7 +6080,6 @@ cont.ws##.post_toolbar__promo
 korsars.pro##.post_wrap > center > font[size="14pt"]
 rustrek.ru##.poster
 rbc.ua##.preffered-button
-jut-su.net##.prembn
 textstudio.co##.premium-banner
 aniqit.com,kodik.cc,kodik.info,kodikdb.com,kodikplayer.com##.preview-confirmation
 aniqit.com,kodik.cc,kodik.info,kodikdb.com,kodikplayer.com##.preview-min-age-confirmation
