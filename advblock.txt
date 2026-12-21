@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: OMSjWwCnWWBM7AufWGzl7w
-! Version: 202612211242
+! Checksum: zsYo72a4MxRevyWwEsVn9w
+! Version: 202612211252
 ! Title: RU, UA, UZ, KZ
-! Last modified: 21 Dec 2026 12:42 UTC
+! Last modified: 21 Dec 2026 12:52 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -25898,6 +25898,7 @@ disk.yandex.ru,disk.yandex.*##.awaps__banner
 disk.yandex.ru,disk.yandex.*##.software-header-promo
 disk.yandex.ru,disk.yandex.*##.top-direct-line
 disk.yandex.ru,disk.yandex.*##a[href][style*="storage.mds.yandex.net/get-bstor/"]
+disk.yandex.ru,disk.yandex.*##aside[class^="right-column-module__rightColumn-"]
 disk.yandex.ru,disk.yandex.*##div[class^="direct"]:not([class^="directory-content"])
 docviewer.yandex.ru,docviewer.yandex.*##.js-doc-html > div[class^="pages_"] > div[class]:empty
 docviewer.yandex.ru,docviewer.yandex.*##.with-bottom-direct > div[class] > div[class]:empty
