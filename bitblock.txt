@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 0n4XKQIvCeOAZx0/v7Czrw
-! Version: 202612210922
+! Checksum: gw85A6TBn+51RR5fQV0LNA
+! Version: 202612210932
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 21 Dec 2026 09:22 UTC
+! Last modified: 21 Dec 2026 09:32 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1125,7 +1125,7 @@ chaynikam.info##.divsocs
 uakino.best##.dle_b_telegram
 yakutia-daily.ru##.dmi-action-user
 inform-progulka.by,yakutia-daily.ru##.dmi-menu-social
-edersaas.ru,yakutia-daily.ru##.dmi-news-readuson
+edersaas.ru,sakha-sire.ru,yakutia-daily.ru##.dmi-news-readuson
 edersaas.ru##.dmi-news-share
 sportkp.ru##.dna-share-buttons
 kommersant.ru##.doc-social-networks__wrapper
@@ -7777,7 +7777,11 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 !
 ! косметические правила и скриплеты
 ! news
+edersaas.ru,sakha-sire.ru##.ad-block-post
+sakha-sire.ru,yakutia-daily.ru##.dmi-ads
+sakha-sire.ru##.dmi-ads-header
 sports.ru##div[class^="navigation"][class*="banner"]
+yakutia-daily.ru##div[style="min-height: 320px"]
 yandex.*###content-feed
 yandex.*##.content-feed-ssr
 yandex.*##.promo-fab
