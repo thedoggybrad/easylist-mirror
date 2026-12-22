@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612222230
+! Version: 202612222242
 ! Title: Fanboy's Annoyance List
-! Last modified: 22 Dec 2026 22:30 UTC
+! Last modified: 22 Dec 2026 22:42 UTC
 ! Expires: 4 days (update frequency)
-! Commit: f6e3b6ad30f1a52c9b75eb2d48f146beb82451e6
+! Commit: b23620cc1fe925218293742cd8b4e42768368df0
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -31121,6 +31121,7 @@ ispreview.co.uk##div[style="width:100%;clear:both;"]
 forbes.com##fbs-ad
 celebified.com##footer
 digitalrev.com,makeagif.com,post-gazette.com,tldrlegal.com##uvTab
+www.youtube.com##ytd-brand-video-shelf-renderer:has(a[href*="/channel_memberships"])
 ! ! Self-promo Ads
 ms.now###GLOBAL_POPUP__container
 opb.org###OPB-slideup
@@ -41591,7 +41592,7 @@ cnn.com##.terms-of-service
 fijiairways.com##.terms-of-use
 pixiv.net##.terms-of-use-header
 machinations.io##.terms-privacy
-freeprivacypolicy.com,jangmidiamonds.com##.termsfeed-pc1-notice-banner
+freeprivacypolicy.com,jangmidiamonds.com,termsfeed.com##.termsfeed-pc1-notice-banner
 1news.co.nz##.test-notificationPopup
 trilogyfs.com##.tf-full-screen-search-wrap
 adelaidenow.com.au,cairnspost.com.au,couriermail.com.au,dailytelegraph.com.au,geelongadvertiser.com.au,goldcoastbulletin.com.au,heraldsun.com.au,ntnews.com.au,themercury.com.au,townsvillebulletin.com.au,weeklytimesnow.com.au##.tgc-footer_disclaimer
@@ -42428,7 +42429,7 @@ chaussures.fr,eapavi.lv,eavalyne.lt,ecipele.hr,eobutev.si,epantofi.ro,epapoutsia
 ! ! .cn-layer
 lindner-group.com,lindner-norit.com##.cn-layer
 ! ! .consent
-acast.com,bais.de,birgit-bittermann.de,bkfc.com,boostbike.uk,builds.gg,carobnaknjiga.rs,catcat.com,checkyourmath.com,ciaoflorence.it,codementor.io,configcat.com,culturecalling.com,dateks.lv,discoversouthcarolina.com,franklintech.com,grandepremio.com.br,grips-automation.com,grotekleren-webwinkel.nl,iyengaryoga.it,kasi.money,klartale.no,learn.uof.digital,mbc.net,megfoglak.hu,onzetaal.nl,pinterestacademy.com,properstar.de,scentre.pl,smarttrip.it,speicherguide.de,therisecalifornia.com,uio.no,vpnjantit.com##.consent
+acast.com,bais.de,birgit-bittermann.de,bkfc.com,boostbike.uk,builds.gg,carobnaknjiga.rs,catcat.com,checkyourmath.com,ciaoflorence.it,codementor.io,configcat.com,culturecalling.com,dateks.lv,discoversouthcarolina.com,franklintech.com,grandepremio.com.br,grips-automation.com,grotekleren-webwinkel.nl,iyengaryoga.it,kasi.money,klartale.no,learn.uof.digital,mbc.net,mediamelon.com,megfoglak.hu,onzetaal.nl,pinterestacademy.com,properstar.de,scentre.pl,smarttrip.it,speicherguide.de,therisecalifornia.com,uio.no,vpnjantit.com##.consent
 ! ! .consent-overlay
 2pdfconverter.com,allradio.nl,changefaces.com,chartle.com,diagrameditor.com,elektro-plus.com,fakechatapp.com,files2zip.com,fotofilter.de,hidrive.ionos.com,htmlgames.com,mapimage.com,neonspellen.nl,phideo.com,photocollage.com,photoeditor.com,photoenlarger.com,photofilters.com,photofiltres.fr,photoresizer.com,postermaker.com,qrapp.com,stripbackground.com,toonytool.com,uio.no,v-dem.networdclouds.com,youtubetrimmer.com##.consent-overlay
 ! ! .consents
