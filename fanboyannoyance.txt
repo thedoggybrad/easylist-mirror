@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612222252
+! Version: 202612222259
 ! Title: Fanboy's Annoyance List
-! Last modified: 22 Dec 2026 22:52 UTC
+! Last modified: 22 Dec 2026 22:59 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 654e11cb9012a276ac61cb0f66501d5838181f01
+! Commit: 726197ef86d60dbfcc12681217b8eb67dbe4b316
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -36061,6 +36061,7 @@ minds.com##M-MODAL
 click2houston.com,clickondetroit.com,clickorlando.com,ksat.com,news4jax.com,wsls.com##[aria-label*="newsletter"]
 mashable.com##[aria-label="Newsletter Sign-Up"]
 usatoday.com##[aria-label="Newsletter signup form"]
+blog.github.com##[aria-label="Subscribe to our developer newsletter"]
 piratewires.com##[aria-label="Subscribe"]
 rnz.co.nz##[aria-labelledby="election-newsletter-promo-heading-_r_3_"]
 github.com##[aria-labelledby="subscribe-to-newsletter"]
@@ -40664,7 +40665,7 @@ formstack.com##.drift
 piensasolutions.com##.drop
 questclimate.com##.ds-gdpr
 buffcoach.net##.dsgvowpplugin-globaloptin
-sbnation.com,theverge.com##.duet--navigation--pmc-privacy-banner
+ny.eater.com,sbnation.com,theverge.com##.duet--navigation--pmc-privacy-banner
 singaporeair.com##.dwc--SiaCookie__PopupCookie
 dunelm.com##.e13q590n1
 livelarq.com##.e1jo60ce0
@@ -42009,7 +42010,7 @@ metadefender.com##div[data-testid="banner"]:has(a[href="https://www.opswat.com/l
 context.dev##div[data-testid="consent-banner-root"]
 athenegpt.ai,betterhelp.com,brilliant.org,eurekaforbes.com,regain.us##div[data-testid="cookie-banner"]
 ssense.com##div[data-testid="cookie-banner-overlay"]
-expo.dev,ssense.com##div[data-testid="cookie-banner-root"]
+expo.dev,ssense.com,tacticalgear.com##div[data-testid="cookie-banner-root"]
 theinfinitebookshelf.com##div[data-testid="cookie-consent"]
 link.com##div[data-testid="cookie-consent-cookie-consent-notification"]
 developers.eyeo.com##div[data-testid="cookies-dialog"]
