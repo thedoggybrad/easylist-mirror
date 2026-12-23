@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: tLIdECSi9brHceyhgRRriQ
-! Version: 202612231302
+! Checksum: cPoIPxk9iKT+nOXBS+K7tg
+! Version: 202612231312
 ! Title: ABP filters
-! Last modified: 23 Dec 2026 13:02 UTC
+! Last modified: 23 Dec 2026 13:12 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -965,6 +965,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||elegantbass.biz^
 ||elegantcocoa.com^
 ||elegantcone.com^
+||elegantgrain.info^
 ||elvermehwretched.com^
 ||embossfor.com^
 ||equallyneedily.com^
@@ -1836,6 +1837,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||withoutandwhich.com^
 ||withouthuzzah.com^
 ||withreadily.com^
+||wolfsnow.biz^
 ||woodfrost.info^
 ||woodsunset.com^
 ||wootscratch.com^
@@ -1945,8 +1947,6 @@ si.com##div[id][class][style]:has(div[id][data-gpid]) {remove:true;}
 vwvortex.com#$#override-property-read Date.now noopFunc
 ||*/loader.min.js|$script,domain=vwvortex.com
 ||error-report.com^$domain=vwvortex.com
-watchuseek.com#$#override-property-read Date.now noopFunc
-||*/loader.min.js|$script,domain=watchuseek.com
 ||error-report.com^$domain=watchuseek.com
 inven.co.kr#$#override-property-read Element.prototype.remove noopFunc
 inven.co.kr#$#abort-on-property-write window.confirm
@@ -3036,6 +3036,7 @@ yahoo.com#$#abort-current-inline-script fetch last_bfa_at
 yahoo.com#$#override-property-read YAHOO.enableAdShieldLoadOnly true
 oilprice.com#$#replace-outbound-value Response.prototype.text '/if[(]!1===Reflect[[]/' 'if(!0|| Reflect['
 oilprice.com#$#replace-argument TextEncoder.prototype.encode 0 '/([{][[][a-zA-Z_$]{1,3}[+][a-zA-Z_$]{1,3}][:][a-zA-Z_$]{1,3}[}]=[a-zA-Z_$]{1,3};if[(][^;]{0,30}?)===(JSON[[][a-zA-Z_$]{1,3}[(][0-9]+[)]][(][a-zA-Z_$]{1,3}[)])/' '$1!==$2'
+oilprice.com#$#replace-argument TextEncoder.prototype.encode 0 '/function ([A-Za-z_$]{1,3})[(]([A-Za-z_$]{1,3})[)][{](?=const [A-Za-z_$]{1,3}=[A-Za-z_$]{1,3},[{]url:)/' 'function $1($2){return $2.url;'
 polybuzz.ai#$#abort-current-inline-script String.prototype.slice /join[(]String[.]fromCharCode.*?[(]async[(][)]=>[{]var/
 polybuzz.ai$csp=script-src-attr 'none'
 polybuzz.ai#$#timer-override 1 /^12[0-9][0-9]$|^1300$/ noop timeout
@@ -3070,6 +3071,8 @@ aternos.org#$#replace-argument document.querySelector 0 JhDBwAcDYbiVU nonexisten
 ||page-kit.io^$domain=minecraftskins.com
 ||minecraftskins.com^$csp=script-src-attr 'none'
 minecraftskins.com#$#replace-argument document.querySelector 0 pk/ nonexistent; replace-argument document.querySelector 0 page-kit.io/sdk.js nonexistent; override-property-read as_loader_version true
+4runner6g.com,artnews.com,az-online.de,bronco6g.com,broncosportforum.com,calgaryherald.com,calgarysun.com,caminteresse.fr,canada.com,canadaradiostations.com,canoe.com,carsized.com,civicx.com,civicxi.com,collinsdictionary.com,cults3d.com,cybertruckownersclub.com,dictionary.cambridge.org,driving.ca,ecouter-en-direct.com,edmontonjournal.com,edmontonsun.com,emisoras-puertorico.com,euronews.com,f150gen14.com,f150lightningforum.com,femmeactuelle.fr,financialpost.com,fmradiofree.com,funandnews.de,gamebanana.com,gumtree.com,hna.de,index.hr,integraforums.com,intelligencer.ca,internetradio-horen.de,internetradio-schweiz.ch,jeepgladiatorforum.com,jlwranglerforums.com,laleggepertutti.it,last.fm,leaderpost.com,lfpress.com,macheforum.com,makeitmeme.com,mavericktruckclub.com,meteovista.be,montrealgazette.com,movie-locations.com,mustang6g.com,mustang7g.com,myinstants.com,mytuner-radio.com,nationalpost.com,nemzetisport.hu,nissanzclub.com,onlineradiobox.com,ontariofarmer.com,ottawacitizen.com,ottawasun.com,pcgamesn.com,pembrokeobserver.com,people.com,programme-tv.net,programme.tv,puckpedia.com,radio-ao-vivo.com,radio-australia.org,radio-belgie.be,radio-canada-online.com,radio-danmark.dk,radio-dominicana.com,radio-ecuador.org,radio-en-ligne.fr,radio-en-vivo.mx,radio-espana.es,radio-hk.com,radio-hrvatska.com,radio-italiane.it,radio-korea.com,radio-maroc.org,radio-nederland.nl,radio-new-zealand.co.nz,radio-norge.org,radio-osterreich.at,radio-philippines.com,radio-polska.pl,radio-singapore.com,radio-south-africa.co.za,radio-stations.co.nz,radio-suomi.com,radio-sveriges.se,radio-thai.com,radio-ua.com,radio-uk.co.uk,radioindia.in,radioindonesia.org,radiojapan.org,radiomalaysia.org,radios-argentinas.org,radios-bolivia.com,radios-chilenas.com,radios-guatemala.com,radios-online.pt,radios-uruguay.com,radios-venezuela.com,radiosdelperu.com.pe,radiosdelperu.pe,radiotaiwan.tw,ranger5g.com,ranger6g.com,recorder.ca,rivianforums.com,robbreport.com,sat24.com,satkurier.pl,savvytime.com,seriouseats.com,slateforums.com,speisekarte.de,standard-freeholder.com,stocktwits.com,taycanforum.com,thegrowthop.com,theprovince.com,thestarphoenix.com,thetarotguide.com,thewhig.com,timminspress.com,tj.news,torontosun.com,uppercutmma.com,vancouversun.com,variety.com,vibe.com,voici.fr,watchuseek.com,welt.de,windsorstar.com,wykop.pl#$#replace-outbound-value String.prototype.split '/(return [A-Za-z0-9_$]{1,4}[(]"_"[)])&&!(?=[A-Za-z0-9_$]{1,4}[(][a-z][)][?]null:[A-Za-z0-9_$]{1,4}[(][a-z][)])/' '$1|| ' '' 1
+4runner6g.com,artnews.com,az-online.de,bronco6g.com,broncosportforum.com,calgaryherald.com,calgarysun.com,caminteresse.fr,canada.com,canadaradiostations.com,canoe.com,carsized.com,civicx.com,civicxi.com,collinsdictionary.com,cults3d.com,cybertruckownersclub.com,dictionary.cambridge.org,driving.ca,ecouter-en-direct.com,edmontonjournal.com,edmontonsun.com,emisoras-puertorico.com,euronews.com,f150gen14.com,f150lightningforum.com,femmeactuelle.fr,financialpost.com,fmradiofree.com,funandnews.de,gamebanana.com,gumtree.com,hna.de,index.hr,integraforums.com,intelligencer.ca,internetradio-horen.de,internetradio-schweiz.ch,jeepgladiatorforum.com,jlwranglerforums.com,laleggepertutti.it,last.fm,leaderpost.com,lfpress.com,macheforum.com,makeitmeme.com,mavericktruckclub.com,meteovista.be,montrealgazette.com,movie-locations.com,mustang6g.com,mustang7g.com,myinstants.com,mytuner-radio.com,nationalpost.com,nemzetisport.hu,nissanzclub.com,onlineradiobox.com,ontariofarmer.com,ottawacitizen.com,ottawasun.com,pcgamesn.com,pembrokeobserver.com,people.com,programme-tv.net,programme.tv,puckpedia.com,radio-ao-vivo.com,radio-australia.org,radio-belgie.be,radio-canada-online.com,radio-danmark.dk,radio-dominicana.com,radio-ecuador.org,radio-en-ligne.fr,radio-en-vivo.mx,radio-espana.es,radio-hk.com,radio-hrvatska.com,radio-italiane.it,radio-korea.com,radio-maroc.org,radio-nederland.nl,radio-new-zealand.co.nz,radio-norge.org,radio-osterreich.at,radio-philippines.com,radio-polska.pl,radio-singapore.com,radio-south-africa.co.za,radio-stations.co.nz,radio-suomi.com,radio-sveriges.se,radio-thai.com,radio-ua.com,radio-uk.co.uk,radioindia.in,radioindonesia.org,radiojapan.org,radiomalaysia.org,radios-argentinas.org,radios-bolivia.com,radios-chilenas.com,radios-guatemala.com,radios-online.pt,radios-uruguay.com,radios-venezuela.com,radiosdelperu.com.pe,radiosdelperu.pe,radiotaiwan.tw,ranger5g.com,ranger6g.com,recorder.ca,rivianforums.com,robbreport.com,sat24.com,satkurier.pl,savvytime.com,seriouseats.com,slateforums.com,speisekarte.de,standard-freeholder.com,stocktwits.com,taycanforum.com,thegrowthop.com,theprovince.com,thestarphoenix.com,thetarotguide.com,thewhig.com,timminspress.com,tj.news,torontosun.com,uppercutmma.com,vancouversun.com,variety.com,vibe.com,voici.fr,watchuseek.com,welt.de,windsorstar.com,wykop.pl#$#replace-argument TextEncoder.prototype.encode 0 '/(return [A-Za-z0-9_$]{1,4}[(]"_"[)])&&!(?=[A-Za-z0-9_$]{1,4}[(][a-z][)][?]null:[A-Za-z0-9_$]{1,4}[(][a-z][)])/' '$1|| '
 canadaradiostations.com,fmradiofree.com,internetradio-horen.de,internetradio-schweiz.ch,mytuner-radio.com,onlineradiobox.com,radio-ao-vivo.com,radio-australia.org,radio-belgie.be,radio-canada-online.com,radio-danmark.dk,radio-dominicana.com,radio-ecuador.org,radio-en-ligne.fr,radio-en-vivo.mx,radio-espana.es,radio-hk.com,radio-hrvatska.com,radio-italiane.it,radio-korea.com,radio-maroc.org,radio-nederland.nl,radio-new-zealand.co.nz,radio-norge.org,radio-osterreich.at,radio-philippines.com,radio-polska.pl,radio-singapore.com,radio-south-africa.co.za,radio-stations.co.nz,radio-suomi.com,radio-sveriges.se,radio-thai.com,radio-ua.com,radio-uk.co.uk,radioindia.in,radioindonesia.org,radiojapan.org,radiomalaysia.org,radios-argentinas.org,radios-bolivia.com,radios-chilenas.com,radios-guatemala.com,radios-online.pt,radios-uruguay.com,radios-venezuela.com,radiosdelperu.com.pe,radiosdelperu.pe,radiotaiwan.tw,4runner6g.com,bronco6g.com,broncosportforum.com,civicx.com,civicxi.com,f150gen14.com,f150lightningforum.com,integraforums.com,jeepgladiatorforum.com,jlwranglerforums.com,macheforum.com,mustang6g.com,ranger5g.com,ranger6g.com,rivianforums.com,slateforums.com,taycanforum.com#$#replace-argument Reflect.get 1 isActive isUnregistered blob:
 tj.news,thetarotguide.com,taycanforum.com,robbreport.com,nationalpost.com,lfpress.com,gumtree.com,euronews.com,collinsdictionary.com,carsized.com,makeitmeme.com,nemzetisport.hu,pcgamesn.com,uppercutmma.com,4runner6g.com,bronco6g.com,broncosportforum.com,canadaradiostations.com,civicx.com,civicxi.com,f150gen14.com,f150lightningforum.com,fmradiofree.com,integraforums.com,internetradio-horen.de,internetradio-schweiz.ch,jeepgladiatorforum.com,jlwranglerforums.com,macheforum.com,mustang6g.com,mytuner-radio.com,onlineradiobox.com,radio-ao-vivo.com,radio-australia.org,radio-belgie.be,radio-canada-online.com,radio-danmark.dk,radio-dominicana.com,radio-ecuador.org,radio-en-ligne.fr,radio-en-vivo.mx,radio-espana.es,radio-hk.com,radio-hrvatska.com,radio-italiane.it,radio-korea.com,radio-maroc.org,radio-nederland.nl,radio-new-zealand.co.nz,radio-norge.org,radio-osterreich.at,radio-philippines.com,radio-polska.pl,radio-singapore.com,radio-south-africa.co.za,radio-stations.co.nz,radio-suomi.com,radio-sveriges.se,radio-thai.com,radio-ua.com,radio-uk.co.uk,radioindia.in,radioindonesia.org,radiojapan.org,radiomalaysia.org,radios-argentinas.org,radios-bolivia.com,radios-chilenas.com,radios-guatemala.com,radios-online.pt,radios-uruguay.com,radios-venezuela.com,radiosdelperu.com.pe,radiosdelperu.pe,radiotaiwan.tw,ranger5g.com,ranger6g.com,rivianforums.com,slateforums.com,calgaryherald.com,calgarysun.com,canada.com,canoe.com,driving.ca,edmontonjournal.com,edmontonsun.com,financialpost.com,ontariofarmer.com,ottawacitizen.com,ottawasun.com,theprovince.com,torontosun.com,vancouversun.com,caminteresse.fr,cybertruckownersclub.com,femmeactuelle.fr,laleggepertutti.it,oilprice.com,seriouseats.com,voici.fr#$#replace-outbound-value Array.prototype.join '/(JSON[[][a-zA-Z0-9_$]+[(][0-9]+[)]][(][a-zA-Z_$]{1,3}[)])===(JSON[[][a-zA-Z0-9_$]+[(][0-9]+[)]][(]Array[[][a-zA-Z0-9_$]+[(][0-9]+[)]][(][a-zA-Z_$]{1,3}[)][)])/' '$1!==$2'
 calgaryherald.com,calgarysun.com,canada.com,canoe.com,driving.ca,edmontonjournal.com,edmontonsun.com,financialpost.com,nationalpost.com,ontariofarmer.com,ottawacitizen.com,ottawasun.com,theprovince.com,tj.news,torontosun.com,vancouversun.com#$#replace-outbound-value Array.prototype.join '/([{][[][a-zA-Z_$]{1,3}[+][a-zA-Z_$]{1,3}][:][a-zA-Z_$]{1,3}[}]=[a-zA-Z_$]{1,3};if[(][^;]{0,30}?)===(JSON[[][a-zA-Z_$]{1,3}[(][0-9]+[)]][(][a-zA-Z_$]{1,3}[)])/' '$1!==$2'
@@ -5295,6 +5298,7 @@ otomoto.*,otodom.*#$#abort-on-property-read Baxter.targeting.ad_price; abort-on-
 otodom.*#$#hide-if-matches-xpath './/div[style[contains(text(), "Reklama")]]'
 otodom.*#$#hide-if-matches-xpath './/div[@*[starts-with(name(), "data-") and contains(., "baxter-slot")]]/parent::div[@*[starts-with(name(), "data-") and contains(.,"AdUnit") or contains(.,"SidebarAdContainer")]]'
 ! #RM-117
+pinterest.*#$#hide-if-contains '/^(Ad|Sponsored|Sponsorisé|Gesponsert|Gesponsord|Promocionado|Patrocinado|Sponsorizzato|Sponsorowane|広告|贊助內容|赞助的 Pin 图|후원 핀|ממומן|قيد الدعم|Được tài trợ|प्रायोजित|স্পনসর করা|స్పాన్సర్ చేసారు|Спонсорований)[\u200B-\u200D\uFEFF]*$/' '[data-grid-item]' '[data-grid-item] svg use^^svg^^'
 ! #RM-167
 ! HP&PP
 tokopedia.com#$#hide-if-contains /^Ad$/ 'div[data-testid^="divProductGrid"], div[data-testid^="divProduct"]>div' 'div>div[class][data-testid][data-action]>div[data-testid] a span[data-testid]'
@@ -5571,7 +5575,6 @@ open.spotify.com#$#use-blob
 ||agriculturalcoyhose.com^
 ||ailettefritts.com^
 ||airingsjerky.com^
-||airingslawn.com^
 ||akanexterna.com^
 ||akhlamesouchy.com^
 ||akrabatable.com^
@@ -5824,6 +5827,7 @@ open.spotify.com#$#use-blob
 ||cuvetteacknown.com^
 ||cv4.workers.dev^
 ||cyberspace92.net^
+||cyprussimagre.com^
 ||dabblespaver.com^
 ||daffytrainel.com^
 ||dagobasaspasia.com^
@@ -5868,6 +5872,7 @@ open.spotify.com#$#use-blob
 ||doatyricinic.com^
 ||doekknape.cfd^
 ||doethemydea.com^
+||dofmamonyj.icu^
 ||dogfalcons.com^
 ||dolesdao.com^
 ||doletenantregards.com^
@@ -6148,6 +6153,7 @@ open.spotify.com#$#use-blob
 ||instruments102.com^
 ||intentiontrunkfundamental.com^
 ||intortarguing.com^
+||investingchannel.com^
 ||iodolruddock.com^
 ||iosusclient.icu^
 ||iporngay.com^
@@ -6308,6 +6314,7 @@ open.spotify.com#$#use-blob
 ||mploejuiashsatea.com^
 ||mucuslotos.com^
 ||mudejartitoism.com^
+||mueddinniggles.cfd^
 ||muggurssalited.com^
 ||muragetunnel.com^
 ||myagkotela.link^
@@ -6503,6 +6510,7 @@ open.spotify.com#$#use-blob
 ||ribwortjulep.com^
 ||richardghain.com^
 ||ridge-linen-cdn-76.workers.dev^
+||ridge-river-cdn-92.workers.dev^
 ||rilletsshivoo.com^
 ||risesdarger.rest^
 ||river-pine-cdn-57.workers.dev^
@@ -6706,7 +6714,6 @@ open.spotify.com#$#use-blob
 ||timbrelawsone.com^
 ||tinnerydunging.com^
 ||tinthenorthofuro.com^
-||tishiyamallees.com^
 ||tlcgher.com^
 ||tobjobbnmi.icu^
 ||todsquia.com^
@@ -6751,6 +6758,7 @@ open.spotify.com#$#use-blob
 ||ue7a.net^
 ||ultrathots.live^
 ||unboltsecole.com^
+||unburntbourses.com^
 ||uncodedsmoothy.com^
 ||uncrookcurry.com^
 ||undoubtedlydoerdivided.com^
