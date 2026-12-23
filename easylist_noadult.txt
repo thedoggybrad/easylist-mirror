@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: Q7fiIZjd9puCM9wKbWDnGQ
-! Version: 202612232021
+! Checksum: 7wN/i+p2BUlBUpIXmAnCTg
+! Version: 202612232032
 ! Title: EasyList without rules for adult sites
-! Last modified: 23 Dec 2026 20:21 UTC
+! Last modified: 23 Dec 2026 20:32 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -77496,6 +77496,7 @@ coincarp.com##.text-native-ad
 geeksforgeeks.org##.textBasedMannualAds_2
 sciencedaily.com##.textrule
 kyis.com,thesportsanimal.com,wky930am.com##.textwidget
+pcbshopper.com##.textwidget > div[style]:has(> a[rel="sponsored"])
 tftcentral.co.uk##.tftce-adlabel
 trendhunter.com##.tha__adph
 thejakartapost.com##.the-brief
@@ -77793,6 +77794,7 @@ swisscows.com##.web-results > .a8r-web-page
 northernvirginiamag.com##.website-header__ad--leaderboard
 probuilds.net##.welcome-bnr
 taskcoach.org##.well
+pcbshopper.com##.well > aside.enhanced-text-widget:has(> div > a[rel="sponsored"])
 pcguide.com##.wepc-takeover-sides
 pcguide.com##.wepc-takeover-top
 cpu-monkey.com,gpu-monkey.com##.werb
