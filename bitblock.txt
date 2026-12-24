@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: stDLCNLQFb4sUdJZHdfdeA
-! Version: 202612240912
+! Checksum: mvk3lT+OEHycwcnx1L7DGw
+! Version: 202612240922
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 24 Dec 2026 09:12 UTC
+! Last modified: 24 Dec 2026 09:22 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -2371,6 +2371,7 @@ championat.com,championat.ru,tengrinews.kz,ukrinform.ua,vesti.ru##.social-media
 kopilkasovetov.com##.social-media-area
 prokuzbass.ru##.social-media-buttons
 info24.ru##.social-media-items
+freeradio.com.ua##.social-media-list
 vesti.az##.social-media-wrap
 moika78.ru##.social-menu
 368.media##.social-nav-lg
@@ -2381,7 +2382,7 @@ newsbryansk.ru##.social-network-block
 rbc.ru##.social-networks
 lux.fm##.social-networks-block-wrapper
 lostfilm.download,lostfilm.life,lostfilm.one,lostfilm.pro,lostfilm.space,lostfilm.today,lostfilm.tv,lostfilm.tw,lostfilm.uno,lostfilm.win,lostfilmtv.site,lostfilmtv.uno,lostfilmtv2.site,lostfilmtv3.site,lostfilmtv5.site##.social-pane
-5.ua,novosti-n.org##.social-share
+5.ua,freeradio.com.ua,novosti-n.org##.social-share
 lumpics.ru##.social-share-category
 fraza.com##.social-share-p-wrapper
 lumpics.ru##.social-share-top
@@ -5394,6 +5395,7 @@ hevcclub.com##.btn-outline-hevc
 bigmir.net,isport.ua,kolobok.ua##.btn-warning
 intent.press##.btn[href="/patreon/"]
 habr.com##.burger-button-wrapper > .hint-trigger-button
+freeradio.com.ua##.button--donation
 vgoru.org##.button--head-support
 nashaniva.com##.button-donate
 odessa-life.od.ua##.buttonizer
@@ -6365,6 +6367,7 @@ meta.ua##.subscriptions
 playmaker24.ru##.subscrite-widget-wrap
 recept.ua##.subsribe
 mk.ru##.suggest_push
+freeradio.com.ua##.support-bn
 tribun.com.ua##.support-button-wrapper
 glavred.info,glavred.net##.support-gl-btn
 noob-club.ru##.support-nc
@@ -7767,11 +7770,14 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 ! косметические правила и скриплеты
 ! news
 vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span)
-appstorrent.ru##.item-pane
-appstorrent.ru##.part-inner-row
+kinoafisha.info##.bottomVideoSlot
+appstorrent.ru##.info-slot
+appstorrent.ru##.note-shell-row
+kosht.media##.rek
 !
 ! сетевые правила
 ! news
+||freeradio.com.ua/wp-content/*.cta-popup.min.
 ||tailvpn.app^$popup,domain=~appstorrent.ru.recidiv
 !
 ! - Филиал Adblock Warning Removal List ---------------------------------------
