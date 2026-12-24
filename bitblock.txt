@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 9qtmMbs8OWcd2JBLt1zfNQ
-! Version: 202612242242
+! Checksum: V+qAAB0S9f9073JboH3y5g
+! Version: 202612242252
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 24 Dec 2026 22:42 UTC
+! Last modified: 24 Dec 2026 22:52 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -4333,6 +4333,7 @@ ru##[data-ns-portal] div[class^="mobileApps_"]
 /2promo.octavius.bundle.js$domain=mail.ru
 /_fixedPanel.js$script,domain=news.mail.ru
 /_parallax.js$script,domain=news.mail.ru
+/ai_chips?url=$xmlhttprequest,domain=lenta.news|lenta.ru
 /alert.js$script,domain=news.mail.ru
 /api/*/feedback/nps/check$xmlhttprequest,domain=mail.ru
 /api/related/*?limit=$xmlhttprequest,domain=ixbt.com|ixbt.games|www1.ru
@@ -4658,7 +4659,7 @@ _app_promo$domain=7themes.su|wallscloud.net
 ||static-mon.yandex.net/static/main.js?pid=yandex_mail$xmlhttprequest
 ||static.1tv.ru/uploads/promo_position/video_brand/*.webm|$media
 ||static.fastpic.ru/android.png
-||static.gazeta.ru/*/js/agui_agent_
+||static.gazeta.ru/*/agui_agent_
 ||static.hotjar.com^$domain=kopilkasovetov.com
 ||static.media-golos.mail.ru^$domain=mail.ru|~media-golos.mail.ru|sportmail.ru
 ||static.newsru.*/img/bg.gif
@@ -7770,10 +7771,13 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 ! косметические правила и скриплеты
 ! news
 vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span)
+lenta.news,lenta.ru##._branded
+tvzavr.ru##.ablock-container
 kinoafisha.info##.bottomVideoSlot
 appstorrent.ru##.info-slot
 appstorrent.ru##.note-shell-row
 kosht.media##.rek
+wildberries.ru,wildberries.*##div[class*="-bnr"]
 !
 ! сетевые правила
 ! news
