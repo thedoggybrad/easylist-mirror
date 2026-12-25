@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 73qrXjmO6jvyLioiMVEpBw
-! Version: 202612251302
+! Checksum: rF2E0fp1hU4PxYApiuvNfQ
+! Version: 202612251312
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 25 Dec 2026 13:02 UTC
+! Last modified: 25 Dec 2026 13:12 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -7788,6 +7788,9 @@ wildberries.ru,wildberries.*##div[class*="-bnr"]
 ! сетевые правила
 ! news
 ||freeradio.com.ua/wp-content/*.cta-popup.min.
+||github.com^$document,removeparam=email_source
+||github.com^$document,removeparam=email_token
+||github.com^$document,removeparam=notification_id
 ||tailvpn.app^$popup,domain=~appstorrent.ru.recidiv
 !
 ! - Филиал Adblock Warning Removal List ---------------------------------------
