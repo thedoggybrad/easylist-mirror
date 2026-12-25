@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: XgTAaSO6aupuqBbJwqOrGg
-! Version: 202612251712
+! Checksum: ifo7F+C9tG8tPFIcxPk5Kg
+! Version: 202612251742
 ! Title: ABPVN List
-! Last modified: 25 Dec 2026 17:12 UTC
+! Last modified: 25 Dec 2026 17:42 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://abpvn.com/
 !
@@ -10,8 +10,8 @@
 !
 ! *** abpvn:filter/abpvn.txt ***
 ! id: D4028CDD-3D39-4624-ACC7-8140F4EC3888
-! Last modified: 25 Dec 2026 13:02:38 UTC+7
-! Diff-Path: patches/20261225130238617.patch#abpvn
+! Last modified: 26 Dec 2026 00:35:23 UTC+7
+! Diff-Path: patches/20261226003523166.patch#abpvn
 ! Diff-Expires: 60 minutes
 !
 ! ABPVN List filter
@@ -190,7 +190,7 @@ $popup,domain=truyenfull.live
 ||qthang.net/js/blocker$script,~third-party
 ||quaivatdienanh.com/*banner$image
 ||rophim1.space^*.gif$~third-party
-||rophimz.cat^*.gif,~third-party
+||rophimz.org.uk^*.gif,~third-party
 ||run.vn/widget$script,~third-party
 ||s.lazada.vn^$popup,domain=chillphimmoizz.org
 ||server.zmedia.vn/static/$script
@@ -653,7 +653,7 @@ rakhoizbb.cc##.btn-odds
 rakhoizbb.cc##.footer-banner
 rakhoizbb.cc##.sk_balloon
 reatimes.vn##div[class^="adv-"]
-rophimz.cat,mamphim.space,rophim1.space##.sspp-area
+rophimz.org.uk,mamphim.space,rophim1.space##.sspp-area
 sachmoi.net##.boxzilla-bottom-right-container
 sachmoi.net##[href^="https://gotrackecom.info"]
 saostar.vn###mobi-top
@@ -949,7 +949,7 @@ www.vnjpclub.com#@#.adunit
 @@||cdn.adxcontent.com/vlxx/vl-inplayer-adx.js
 @@||pagead2.googlesyndication.com^$domain=gaingon3d.com|cap3.video|qmh.garden
 docufind.org.uk/wp-content/themes/vlxx/js/*-adx.js$script
-||ads.bizwd.net^$image,domain=horikoshi-iin.com
+||ads.bizwd.net^$image,domain=uoconnor.com
 ||agtcmuohbt.in^
 ||blogger.googleusercontent.com^*.gif$image,domain=www.gvnvh18z.com
 ||bullionglidingscuttle.com/lv/esnk/2031811/code.js$domain=lxmanga.top,rewrite=abp-resource:blank-js
@@ -1041,8 +1041,6 @@ haysexvn.shop,viet69hayz.club##.popup
 hd1.xemtv.net##.sticky_bottom
 hd1.xemtv.net##[data-type="_mgwidget"]
 hentaibox.top##[id$="bnr"]
-horikoshi-iin.com###popup-ad-box
-horikoshi-iin.com##.banner-ad
 javgiga.wordpress.com##.pum-overlay
 javtiful.com###latest-censored-videos>.row>div.pb-3.col:nth-of-type(1)
 javtopxx2.com###fbox-background
@@ -1102,6 +1100,8 @@ truyenfull.live###shoppe_ads_fly
 truyenmmhayr.com##.fixed
 truyennung.net###hide_float_right
 truyensextv.com,lxmanga.top##.sticky-footer
+uoconnor.com###popup-ad-box
+uoconnor.com##.banner-ad
 vailonxx.me##.vailo-sticky
 vailonxx.me##.vailo-under-navbar
 vailonxx.me##.vailo-under-navbar-mobile
