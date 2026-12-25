@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: eZ0WMNVrANOss5kRyk2hAQ
-! Version: 202612252332
+! Checksum: BXCr5ff36K1LlVp5GsuyRg
+! Version: 202612252342
 ! Title: Dandelion Sprout's Nordic Filters+EasyList
-! Last modified: 25 Dec 2026 23:32 UTC
+! Last modified: 25 Dec 2026 23:42 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md
 !
@@ -1394,6 +1394,11 @@ ilaks.no##.rightcolumn-gallery
 ilaks.no##.rightbar-column-gallery-bottom
 ilaks.no##.gallery-full-post
 ilaks.no##.tagdiv-type:has(.desktop-only-ad)
+nettavisen.no##[class$=-contimo_widget]
+sportsbasen.no##.ad-bred
+sportsbasen.no##.ad
+nhi.no##div[class^=mui-style-]:has(> [iscontentmarketing=true])
+nhi.no##.MuiTypography-root[href^="/annonsorinnhold/"]
 ! — — — — — — — — — — — — — — — — —
 ! 🇳🇴：Oppføringer for minst 3 nettsteder
 ! 🇬🇧：Entries for at least 3 websites
@@ -3381,6 +3386,14 @@ triplx.dk##.aff-inner-col
 ||idj.no^
 ://1.14.61.188^
 ||trafikkskoleapp.no^
+! Places where you probably don't want to run into any problems regardless of which other lists are enabled
+@@||kommune.no^$generichide
+@@||helsenorge.no^$generichide
+@@||nav.no^$generichide
+@@||altinn.no^$generichide
+@@||idporten.no^$generichide
+@@||3dsecure.no^$generichide
+@@||difi.no^$generichide
 ! 🇬🇧：Intended for Adblock Plus
 @@||prosent.no^$generichide
 @@||tv2.no^$generichide
@@ -6593,7 +6606,7 @@ nytid.no,tipsbladet.no#@#div.td-a-rec img
 dn.se##.bad--panorama
 dn.se##.bad--insider-tall
 ! Description: Finnish adblock list
-! Last modified: Sat, 19 Dec 2026 01:51:08 +0200
+! Last modified: Thu, 24 Dec 2026 19:48:10 +0200
 ! Finnish section's homepage: https://github.com/finnish-easylist-addition/finnish-easylist-addition
 ! License: https://unlicense.org/
 ! Raportoi mainoksenestoon liittyvistä ongelmista tai estämättömistä mainoksista täällä / Please report adblocking related issues or unblocked ads at:
@@ -7076,6 +7089,7 @@ keskustelu.suomi24.fi##div[class*=FooterAdWrapper]
 keskustelu.suomi24.fi##div[class*=HeaderAdWrapper]
 keskustelu.suomi24.fi##div[class*=__AdWrapper]
 keskustelu.suomi24.fi##div[class^=RightSidePanel__AdContainer]
+keventajat.fi##.code-block:has(> .ad-label)
 kiakkoradio.fi##[class|="wp-block-ultimate-post-post-list"]:has(.ultp-cat-mainos)
 kiekkofani.com##.kiekk-footer-sticky[data-kiekk-trackbid]
 kiekkofani.com,penkkiurheilu.com##[style^="text-align:center;margin-left:auto !important;margin-right:auto !important;height: 420px; margin-top:60px"]
@@ -68706,6 +68720,7 @@ browsershots.org#@#.advert_area
 ||wyobfuaxwpicb.site^
 ||wyojunmhapedc.site^
 ||wyprvtlugifle.site^
+||wyqgahzwqtwzc.website^
 ||wyrkxpdolvfeh.online^
 ||wytingpuffingfattily.cyou^
 ||wyuaxwofqyyzd.space^
