@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: ahbyaUbUGgylf8NZjpzDcA
-! Version: 202612261032
+! Checksum: McI9p1r+/BGjK7M/3l9+kw
+! Version: 202612261042
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 26 Dec 2026 10:32 UTC
+! Last modified: 26 Dec 2026 10:42 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -7781,11 +7781,11 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 !
 ! косметические правила и скриплеты
 ! news
+appstorrent.ru###GroupButton > div > a[target="_blank"]
 vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span)
 lenta.news,lenta.ru##._branded
 tvzavr.ru##.ablock-container
 kinoafisha.info##.bottomVideoSlot
-appstorrent.ru##.info-sheet-row
 sports.ru##.match-card-broadcast-button__logo[alt="KINOPOISK"]
 uaserials.com##.noads-btn
 kosht.media##.rek
