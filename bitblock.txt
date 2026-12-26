@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: VmfYB6rXF6YQ9FNH9AVrzw
-! Version: 202612261251
+! Checksum: C7/7q6NhA9uFTRm2oO5PSQ
+! Version: 202612261302
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 26 Dec 2026 12:51 UTC
+! Last modified: 26 Dec 2026 13:02 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -5409,7 +5409,6 @@ nashaniva.com##.button-donate
 odessa-life.od.ua##.buttonizer
 today.ua##.buttons-block
 kinorium.com##.bwannners-left-box
-pornolab.biz,pornolab.cc,pornolab.lib,pornolab.net##.bypass-alert
 focus.ua##.c-banner__support
 allboxing.ru##.c-box-toppest
 computeruniverse.net##.c-consentLayer
@@ -7117,6 +7116,7 @@ benzin-price.ru##p:first-child + p > table[align="center"]
 pikabu.*##.snowflakes-container {remove:true;}
 pimpletv.ru,pimpletv.*##.articles_i
 pimpletv.ru,pimpletv.*,tribun.com.ua,ukrlib.com.ua##.support
+pornolab.net,pornolab.*##.bypass-alert
 thebell.io##privacy-consent-widget
 rozetka.com.ua##rz-top-page-banner
 hardwareluxx.ru##section > aside ~ aside:nth-child(-n+4)
@@ -7274,8 +7274,8 @@ rutr.life,rutracker.lib,rutracker.net,rutracker.org###topic_main > [id^="post_"]
 rutr.life,rutracker.lib,rutracker.net,rutracker.org##.ali-promocode
 rutr.life,rutracker.lib,rutracker.net,rutracker.org##.post_body > .clear + .post-align > span > span > a[href="viewtopic.php?t=5989204"]
 rutr.life,rutracker.lib,rutracker.net,rutracker.org#?#.post_body > .clear + .post-align:-abp-has(> span > span > a[href="viewtopic.php?t=5989204"])
-pornolab.biz,pornolab.cc,pornolab.lib,pornolab.net,rutr.life,rutracker.lib,rutracker.net,rutracker.org##.top-alert
 rutr.life,rutracker.lib,rutracker.net,rutracker.org##[class^="internal-promo-"]
+pornolab.net,pornolab.*,rutr.life,rutracker.lib,rutracker.net,rutracker.org##.top-alert
 !
 ! - Mail.ru -------------------------------------------------------------------
 mail.ru###grid .promo-news
@@ -7797,6 +7797,7 @@ rutube.ru##div[class*="home-promo-animation-module_"]
 lenta.news,lenta.ru##div[class*="magnit-widget"]
 24tv.ua##html.cdk-global-scrollblock .cdk-overlay-container
 24tv.ua##html.cdk-global-scrollblock:style(overflow: auto !important)
+pornolab.net,pornolab.*##.vsexshop-banner
 wildberries.ru,wildberries.*##div[class*="-bnr"]
 !
 ! сетевые правила
