@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 0oQJqTfEzriKpL9vrtxZxA
-! Version: 202612271112
+! Checksum: RwGuhn9u3+/qJFx7AIwmgw
+! Version: 202612271122
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 27 Dec 2026 11:12 UTC
+! Last modified: 27 Dec 2026 11:22 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -7793,10 +7793,13 @@ uaserials.com##.noads-btn
 kosht.media##.rek
 segodnya.co.il##[aria-label^="Реклама"]
 www.ixbt.com##[data-testid="home-grid-news-column"] div[class*=":empty"]
+kinozal.cloudns.nz,kinozal.guru,kinozal.me,kinozal.tv,kinozaltv.life##a[href*="-banner"]
 mt.today##a[href*="wildberries.ru/"]:style(pointer-events: none !important; text-decoration: none !important; color: inherit !important)
 appstorrent.ru##article > .right > div > a[target="_blank"]
 rutube.ru##div[class*="home-promo-animation-module_"]
 lenta.news,lenta.ru##div[class*="magnit-widget"]
+www.kinopoisk.ru##div[class*="styles_watchingWithBenefits"]
+www.kinopoisk.ru##div[style^="--integration-brand-color:"]
 24tv.ua##html.cdk-global-scrollblock .cdk-overlay-container
 24tv.ua##html.cdk-global-scrollblock:style(overflow: auto !important)
 pornolab.net,pornolab.*##.vsexshop-banner
