@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: yQhsxcT5Q+hkyjEF0sxNyw
-! Version: 202612272241
+! Checksum: Nt9nUcDXblChuUeCdHSuwQ
+! Version: 202612272252
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 27 Dec 2026 22:41 UTC
+! Last modified: 27 Dec 2026 22:52 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -7762,6 +7762,8 @@ www.google.*##^script:has-text(cookieUpdateConsentUrl)
 forum.ru-board.*##body:style(padding-top: 0 !important)
 market.yandex.*##div[data-zone-name="morda_context"] > div > div:nth-child(-n+2) > div[data-tid] > div[class] > div[class]:not([data-tid]) > div[class]:not([data-tid]):first-child + div:style(width: inherit !important)
 market.yandex.*##div[data-zone-name="morda_context"] > div > div:nth-child(-n+2) > div[data-tid] > div[class] > div[class]:not([data-tid]) > div[class]:not([data-tid]):first-child:style(padding-right: unset !important; width: inherit !important; max-width: 100% !important)
+reddit.com##body.rpl-scroll-lock div[id^="configured-xpromo-"]:style(display: none !important)
+reddit.com##body.rpl-scroll-lock:style(overflow: auto !important)
 unian.*##.content-column .home-top-block > .main-unit {margin-bottom:12px;margin-right:0;width:100%;}
 unian.*##.content-column .home-top-block > .main-unit:style(margin-bottom: 12px !important; margin-right: 0 !important; width: 100% !important)
 vk.*##body.anonym > #box_layer_bg:style(display: none !important)
