@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 5TrUALxQH18bJwSnA0jh4Q
-! Version: 202612272142
+! Checksum: rbpLNNkK0HA0xPKC0vnB0Q
+! Version: 202612272152
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 27 Dec 2026 21:42 UTC
+! Last modified: 27 Dec 2026 21:52 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1410,6 +1410,7 @@ hitfm.ru,rusradio.ru#?#.group.relative.flex.cursor-pointer.items-center.justify-
 thealphacentauri.net##.group.sidebar-top
 buhgalter.com.ua,buhgalter911.com##.groups-item-telegram
 medialeaks.ru##.gshare__list
+gsminfo.com.ua##.gsm-follow
 rbclifemedia.ru#?#.gutter-b:-abp-has(> .social-sharing)
 free-kassa.ru##.h-soc
 playua.net##.h-social
@@ -2451,7 +2452,7 @@ blokino.org##.socialknopka
 novosti.dn.ua##.sociall
 glianec.com,rebenok.by##.sociallike
 electrotests.ru,tests24.su##.socialmedia
-101.ru,1news.az,5koleso.ru,acmc.ua,agents.media,agrotimes.ua,avtovzglyad.ru,bitcoinmagazine.ua,bzh.life,cherkasy.live,comedy-radio.ru,dp.ua,dumka.media,edyna.media,forbes.kz,fraza.com,gotennis.ru,hdrezka.inc,infox.ru,kanaldim.tv,kiprinform.com,komersant.ua,korrespondent.net,ku66.ru,kurs.if.ua,kyivpost.com,lifehacker.ru,mi100.info,mos-holidays.ru,muz-tv.ru,nashbryansk.ru,nevnov.ru,new-magazine.ru,nsp.ru,overclockers.ua,paperpaper.ru,podillyanews.com,poltava.ua,pravo.by,radioromantika.ru,realnoevremya.ru,regnum.ru,relax-fm.ru,report.az,retail.ru,rezka.biz,rozetked.me,securitymedia.org,sknews.net,speka.ua,stopcor.org,teleprogramma.org,thegirl.ru,turkrutv.net,tvoemisto.tv,uatv.ua,usionline.com,virtualbrest.ru,womanhit.ru##.socials
+101.ru,1news.az,5koleso.ru,acmc.ua,agents.media,agrotimes.ua,avtovzglyad.ru,bitcoinmagazine.ua,bzh.life,cherkasy.live,comedy-radio.ru,dp.ua,dumka.media,edyna.media,finposter.com.ua,forbes.kz,fraza.com,gotennis.ru,hdrezka.inc,infox.ru,kanaldim.tv,kiprinform.com,komersant.ua,korrespondent.net,ku66.ru,kurs.if.ua,kyivpost.com,lifehacker.ru,mi100.info,mos-holidays.ru,muz-tv.ru,nashbryansk.ru,nevnov.ru,new-magazine.ru,nsp.ru,overclockers.ua,paperpaper.ru,podillyanews.com,poltava.ua,pravo.by,radioromantika.ru,realnoevremya.ru,regnum.ru,relax-fm.ru,report.az,retail.ru,rezka.biz,rozetked.me,securitymedia.org,sknews.net,speka.ua,stopcor.org,teleprogramma.org,thegirl.ru,turkrutv.net,tvoemisto.tv,uatv.ua,usionline.com,virtualbrest.ru,womanhit.ru##.socials
 73online.ru##.socials > div > a[rel="nofollow"]
 kinonews.ru##.socials > ul
 gotennis.ru##.socials-a
@@ -2536,7 +2537,7 @@ cubiq.ru,soel.ru##.subs
 report.az##.subs-in-social
 rau.ua##.subs-social
 soccer365.com.ua,soccer365.ru##.subscr
-allgoodmood.ru,gdeichto.ru,kulturologia.ru,stopcor.org##.subscribe
+allgoodmood.ru,finposter.com.ua,gdeichto.ru,kulturologia.ru,stopcor.org##.subscribe
 news.ru,risu.ua,rivne1.tv,rozetked.me,today.ua##.subscribe-block
 crimea-news.com##.subscribe-email
 sports.ru##.subscribe-feed
@@ -2596,6 +2597,7 @@ bfm.ru,business-gazeta.ru,calend.ru,city-n.ru,fakty.ua,frankmedia.ru,gordonua.co
 securitylab.ru,spot.uz,uatv.ua##.telegram-block
 anifap.com,anifap.xyz,proglib.io##.telegram-btn
 km.ru,kniga-online.com##.telegram-button
+shtab.info##.telegram-callout
 informburo.kz##.telegram-card
 online-knigi.com##.telegram-chanel
 wifigid.ru##.telegram-channel
@@ -2656,7 +2658,7 @@ sostav.ua##.tgzen
 sostav.ru##.tgzen--tg
 vedomosti.ru##.the-footer__social
 1jazz.ru##.the_content_wrapper > center
-blitzfoxhub.com,cikavosti.com,gsminfo.com.ua##.theiaStickySidebar
+blitzfoxhub.com,cikavosti.com##.theiaStickySidebar
 433175.ru#?#.theiaStickySidebar > .widget:-abp-has(> .social-counter .vk)
 newsauto.com.ua##.theiaStickySidebar > .widget_block
 nikopolnews.net,v-tatarstane.ru##.theiaStickySidebar > .widget_custom_html
@@ -2946,6 +2948,8 @@ psychologies.ru##[data-autogoal-click*="PROMO"]
 xn--80aaae1cn1aw5e.xn--p1ai##[data-bazooka]
 teleport2001.ru##[data-block-plugin-id="system_menu_block:social"]
 newsland.com##[data-block-type="social-card"]
+finposter.com.ua##[data-block="inline-tg"]
+finposter.com.ua##[data-block="sidebar-tg"]
 dumatv.ru##[data-bs-target="#subscribeModal"]
 yandex.ru##[data-c^="click.social/pageName="]
 rambler.ru##[data-cerber^="footer::social_button"]
@@ -5664,6 +5668,7 @@ footboom1.com##.footer-seo
 gastronom.ru,officelife.media##.footer-subscribe
 incrypted.com##.footer-top-part__col-2
 ridus.ru##.footerActions
+obozrevatel.com##.footerGoogle
 travelask.ru##.footer__app
 latifundist.com,zemliak.com##.footer__flex-wrap
 themoscowtimes.com##.footer__form
@@ -5725,6 +5730,7 @@ gamebomb.ru##.grid-100p-301-rc > .container[style^="background-color"]
 116.ru,14.ru,161.ru,164.ru,173.ru,178.ru,26.ru,29.ru,35.ru,43.ru,45.ru,48.ru,51.ru,53.ru,56.ru,59.ru,60.ru,63.ru,68.ru,71.ru,72.ru,74.ru,76.ru,86.ru,89.ru,93.ru,chita.ru,e1.ru,ircity.ru,izh1.ru,mgorsk.ru,msk1.ru,ngs.ru,ngs22.ru,ngs24.ru,ngs42.ru,ngs55.ru,ngs70.ru,nn.ru,sochi1.ru,sterlitamak1.ru,tolyatty.ru,ufa1.ru,v1.ru,vladivostok1.ru,voronezh1.ru,ya62.ru#?#.gridMinHeight:-abp-has(> div > div div:empty + a)
 116.ru,14.ru,161.ru,164.ru,173.ru,178.ru,26.ru,29.ru,35.ru,43.ru,45.ru,48.ru,51.ru,53.ru,56.ru,59.ru,60.ru,63.ru,68.ru,71.ru,72.ru,74.ru,76.ru,86.ru,89.ru,93.ru,chita.ru,e1.ru,ircity.ru,izh1.ru,mgorsk.ru,msk1.ru,ngs.ru,ngs22.ru,ngs24.ru,ngs42.ru,ngs55.ru,ngs70.ru,nn.ru,sochi1.ru,sterlitamak1.ru,tolyatty.ru,ufa1.ru,v1.ru,vladivostok1.ru,voronezh1.ru,ya62.ru##.gridThinBlock ~ .gridThinBlock ~ .gridThinBlock
 interfax.ru,sport-interfax.ru##.group-btns
+gsminfo.com.ua##.gsm-source-card
 securitylab.ru##.hacker-banner
 pushkinsdelal.ru##.has-pale-cyan-blue-background-color
 gmshospital.ru##.head-notification--cookie
@@ -6255,7 +6261,6 @@ ktonanovenkogo.ru##.sidebar_top
 siver.com.ua#?#.sidebox > .sidetitle:-abp-has(> span:-abp-contains(/погода/i))
 izhlife.ru##.signup-form
 teplica-exp.ru##.similar-info > .title_for_corousel
-gsminfo.com.ua##.single-body > .code-block
 newssky.com.ua##.single-content > .single-entry-summary ~ :not(:last-child)
 price.ua##.site-announcer
 bibliofond.ru##.site-cont .doc-cost
@@ -6488,7 +6493,6 @@ rutube.ru#?#.wdp-showcase-module__wdp-showcase:-abp-has(> [aria-label^="Гале
 porodakoshki.ru##.webnavoz_notificationbox
 eecmedical.ru##.welcome
 deep-well.ru##.welcome-pt-modal
-gsminfo.com.ua##.wenews
 24tv.ua##.whatsapp-subscribe-widget
 gb.ru##.wheel-widget
 doc-tv.ru##.widget--subscribe
@@ -7788,19 +7792,30 @@ rbc.ua##+js(remove-node-text, script, "Shadow)
 lenta.news,lenta.ru##._branded
 tvzavr.ru##.ablock-container
 kinoafisha.info##.bottomVideoSlot
+tribuna.com##.card__bookie-widget
+finposter.com.ua##.hero-deco
+finposter.com.ua##.hv-offers
 www.ixbt.com##.ixc-news-list [class*=":empty"]
 sports.ru##.match-card-broadcast-button__logo[alt="KINOPOISK"]
+prostomob.com##.mgid-ad-wrapper
 uaserials.com##.noads-btn
+prostomob.com##.post-after-content-ads
+prostomob.com##.rcv-ad-wrapper
 kosht.media##.rek
 sports.ru##[app-props-facade]
 segodnya.co.il##[aria-label^="Реклама"]
+finposter.com.ua##[data-block="inline-credit"]
+finposter.com.ua##[data-block="sidebar-credits"]
 www.ixbt.com##[data-testid="home-grid-news-column"] div[class*=":empty"]
 kinozal.cloudns.nz,kinozal.guru,kinozal.me,kinozal.tv,kinozaltv.life##a[href*="-banner"]
 mt.today##a[href*="wildberries.ru/"]:style(pointer-events: none !important; text-decoration: none !important; color: inherit !important)
 appstorrent.ru##article > .right > div > a[target="_blank"]
+obozrevatel.com##body:style(overflow: auto !important)
 rutube.ru##div[class*="home-promo-animation-module_"]
 lenta.news,lenta.ru##div[class*="magnit-widget"]
 www.kinopoisk.ru##div[class*="styles_watchingWithBenefits"]
+itnet.com.ua#?#div[class^="r"]:-abp-has(> div[id]:empty:only-child)
+itnet.com.ua##div[id^="phoenix"]
 www.kinopoisk.ru##div[style^="--integration-brand-color:"]
 24tv.ua##html.cdk-global-scrollblock .cdk-overlay-container
 24tv.ua##html.cdk-global-scrollblock:style(overflow: auto !important)
