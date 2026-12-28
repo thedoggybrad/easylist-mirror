@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: OxXvUKEnMVWtl5drUf/WPQ
-! Version: 202612280903
+! Checksum: aG2OVG/ChSYzViifMj43oA
+! Version: 202612280912
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 28 Dec 2026 09:03 UTC
+! Last modified: 28 Dec 2026 09:12 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -3292,7 +3292,6 @@ auto.ru##div[class^="CardActions-"] > .HoveredTooltip__trigger:nth-child(2)
 igromania.ru##div[class^="CommonInnerHeader_header_pagetitle_right"] > [class] ~ div
 mir24.tv##div[class^="FooterTopSection_TopSection__actions"]
 daily.afisha.ru##div[class^="Footer_Social"]
-uchi.ru##div[class^="Footer_footer__social"]
 afisha.ru##div[class^="Footer_social"]
 360tv.ru##div[class^="Footer_socialBox"]
 kod.ru##div[class^="Footer_social_"]
@@ -3317,6 +3316,7 @@ tass.ru##div[class^="SocialLinks_wrapper"]
 daily.afisha.ru##div[class^="SocialPlate_Container"]
 atas.info,bel.ru##div[class^="Socials"]
 sravni.ru##div[class^="Socials_module_container_"]
+uchi.ru##div[class^="Socials_wrapper_"]
 rg.ru##div[class^="StoryContentMainShare_root_"]
 start.rt.ru##div[class^="StyledFooterInfoBlockSocialIcons-"]
 atas.info,bel.ru##div[class^="Subscribe_subscribe"]
@@ -4398,7 +4398,6 @@ _app_promo$domain=7themes.su|wallscloud.net
 ||api.vp.rambler.ru/api/v*/records/byFilter|$xmlhttprequest
 ||apihost.ru/js/function.js|$script,domain=apihost.ru
 ||assets.teinon.net/assets/dist/5112.$domain=ficbook.net
-||assets.uchi.ru/assets/check_cookies-
 ||asus.com^*/banner/
 ||aum.news/themes/default/inc/t3-assets/
 ||auth-ac.vkplay.ru/api/*/autologin/
@@ -6895,6 +6894,7 @@ www.afisha.ru##div[class^="Footer_qr-code"]
 hromadske.radio##div[class^="Footer_sub_section"]
 meduza.io##div[class^="GDPRPanel"]
 afisha.ru##div[class^="HeaderAdvert"] a[href*="afisha.ru/"]
+uchi.ru##div[class^="HeaderBanners_wrapper_"]
 daily.afisha.ru##div[class^="Layout_Layout"] > a > div
 igromania.ru##div[class^="LinkingButtonsOfArticle_root__"]
 auto.ru##div[class^="MatchApplicationBanner-"]
@@ -7790,6 +7790,7 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 appstorrent.ru###GroupButton > div > a[target="_blank"]
 appstorrent.ru###OlderVersions > div > a[target="_blank"]
 vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span)
+uchi.ru##+js(json-prune-fetch-response, otvety_top_banner otvety_side_banners)
 rbc.ua##+js(remove-node-text, script, "Shadow)
 lenta.news,lenta.ru##._branded
 tvzavr.ru##.ablock-container
@@ -7810,6 +7811,7 @@ finposter.com.ua##[data-block="inline-credit"]
 finposter.com.ua##[data-block="sidebar-credits"]
 www.ixbt.com##[data-testid="home-grid-news-column"] div[class*=":empty"]
 kinozal.cloudns.nz,kinozal.guru,kinozal.me,kinozal.tv,kinozaltv.life##a[href*="-banner"]
+uchi.ru##a[href*="clck.ru"]
 mt.today##a[href*="wildberries.ru/"]:style(pointer-events: none !important; text-decoration: none !important; color: inherit !important)
 appstorrent.ru##article > .right > div > a[target="_blank"]
 obozrevatel.com##body:style(overflow: auto !important)
