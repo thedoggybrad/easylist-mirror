@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: c0yq1eM9Wsun0f2gM8yDVg
-! Version: 202612281712
+! Checksum: 5L12FJ8Grz/H/Fu/4Re6fg
+! Version: 202612281732
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 28 Dec 2026 17:12 UTC
+! Last modified: 28 Dec 2026 17:32 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1220,7 +1220,6 @@ fast-fiml.ru,fast-torrent.club,fast-torrent.ru,fast-torrent.su,filmpotok.ru,kino
 processer.media##.fc-icons
 wikia.com#?#.feed-item:-abp-has(> .feed-item__well > .feed-item__content > .is-social)
 gorodche.ru##.feed_sub
-ku66.ru##.feedback-mob a[target="_blank"]
 forumhouse.ru##.fh-b-footer-social-menu
 forumhouse.ru##.fh-c-media-socials
 finam.ru##.fhr_socnets
@@ -2452,7 +2451,7 @@ blokino.org##.socialknopka
 novosti.dn.ua##.sociall
 glianec.com,rebenok.by##.sociallike
 electrotests.ru,tests24.su##.socialmedia
-101.ru,1news.az,5koleso.ru,acmc.ua,agents.media,agrotimes.ua,avtovzglyad.ru,bitcoinmagazine.ua,bzh.life,cherkasy.live,comedy-radio.ru,dp.ua,dumka.media,edyna.media,finposter.com.ua,forbes.kz,fraza.com,gotennis.ru,hdrezka.inc,infox.ru,kanaldim.tv,kiprinform.com,komersant.ua,korrespondent.net,ku66.ru,kurs.if.ua,kyivpost.com,lifehacker.ru,mi100.info,mos-holidays.ru,muz-tv.ru,nashbryansk.ru,nevnov.ru,new-magazine.ru,nsp.ru,overclockers.ua,paperpaper.ru,podillyanews.com,poltava.ua,pravo.by,radioromantika.ru,realnoevremya.ru,regnum.ru,relax-fm.ru,report.az,retail.ru,rezka.biz,rozetked.me,securitymedia.org,sknews.net,speka.ua,stopcor.org,teleprogramma.org,thegirl.ru,turkrutv.net,tvoemisto.tv,uatv.ua,usionline.com,virtualbrest.ru,womanhit.ru##.socials
+101.ru,1news.az,5koleso.ru,acmc.ua,agents.media,agrotimes.ua,avtovzglyad.ru,bitcoinmagazine.ua,bzh.life,cherkasy.live,comedy-radio.ru,dp.ua,dumka.media,edyna.media,finposter.com.ua,forbes.kz,fraza.com,gotennis.ru,hdrezka.inc,infox.ru,kanaldim.tv,kiprinform.com,komersant.ua,korrespondent.net,kurs.if.ua,kyivpost.com,lifehacker.ru,mi100.info,mos-holidays.ru,muz-tv.ru,nashbryansk.ru,nevnov.ru,new-magazine.ru,nsp.ru,overclockers.ua,paperpaper.ru,podillyanews.com,poltava.ua,pravo.by,radioromantika.ru,realnoevremya.ru,regnum.ru,relax-fm.ru,report.az,retail.ru,rezka.biz,rozetked.me,securitymedia.org,sknews.net,speka.ua,stopcor.org,teleprogramma.org,thegirl.ru,turkrutv.net,tvoemisto.tv,uatv.ua,usionline.com,virtualbrest.ru,womanhit.ru##.socials
 73online.ru##.socials > div > a[rel="nofollow"]
 kinonews.ru##.socials > ul
 gotennis.ru##.socials-a
@@ -2888,6 +2887,7 @@ shadowcore.ru##[aria-label="Telegram"]
 shadowcore.ru##[aria-label="VK"]
 theuk.one##[aria-label="facebook"]
 xn----7sbbeeptbfadjdvm5ab9bqj.xn--p1ai##[aria-label="Баннер соцсети"]
+ku66.ru##[aria-label="Действия с материалом"]
 rg.ru##[aria-label="Наш Telegram"]
 dzen.ru,sportsdzen.ru##[aria-label="Нравится"] ~ [aria-label="Комментарии"] ~ div > button
 mivmeste.info##[aria-label="Панель соцсетей"]
@@ -5537,7 +5537,6 @@ obrkarta.ru##.data-banner > #vk
 officemag.ru##.ddMainInfoPanel--cookies
 fb.ru##.deed.is-opened
 dailylviv.com#?#.defTitleCap:-abp-has(> #SinoptikInformer)
-ku66.ru##.desk-raiting
 drive.ru##.desktop-bottom-advert + .hr
 politexpert.net##.detail-btns
 meestposhta.com.ua##.df__cookie-popup
@@ -7787,6 +7786,10 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 !
 ! косметические правила и скриплеты
 ! news
+kutv.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, filterAndSortMediaOptions)
+ku66.ru##[data-ad-load-state]
+ku66.ru##div[class*="hidden"] > .relative.block
+!
 appstorrent.ru###GroupButton > div > a[target="_blank"]
 appstorrent.ru###OlderVersions > div > a[target="_blank"]
 vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span)
@@ -7829,6 +7832,9 @@ yandex.ru,yandex.*##.sidebar-view__panel .card-placeholder-view
 !
 ! сетевые правила
 ! news
+||ku66.ru/api/ads/
+||ku66.ru/uploads/ads/
+!
 ||alfapartners.tech^$third-party
 ||freeradio.com.ua/wp-content/*.cta-popup.min.
 ||github.com^$document,removeparam=email_source
