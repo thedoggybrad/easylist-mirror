@@ -1,8 +1,8 @@
 [Adblock Plus 1.1]
-! Checksum: /aKIcgYajaGnkQqg5MHEWw
-! Version: 202612290932
+! Checksum: ThuNpJuclJL7CiZW9gfIiQ
+! Version: 202612290942
 ! Title: EasyPrivacy without international filters
-! Last modified: 29 Dec 2026 09:32 UTC
+! Last modified: 29 Dec 2026 09:42 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -3329,6 +3329,12 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||ade.googlesyndication.com^
 ||adfox.yandex.ru^
 ||adlog.com.com^
+||adnz.co/api/ws-clickstream-collector/
+||adnz.co/api/ws-convey/
+||adnz.co/api/ws-visitor/
+||adnz.co/cis/
+||adnz.co/semantiq/
+||adnz.co/yaleo/track/
 ||adobedc.net/collector/
 ||adora-cdn.com/adora-start.js
 ||ads-tracking.beop.io^
@@ -3928,6 +3934,10 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdn-js.xyz/code?
 ||cdn-staging.delivr.ai/pixels/
 ||cdn.9gtb.com^
+||cdn.adnz.co/channel-host/
+||cdn.adnz.co/convey-scripts/
+||cdn.adnz.co/oneid/
+||cdn.adnz.co/viewability-tracker/
 ||cdn.app.cfigroup.com/webmon/$script
 ||cdn.clkmc.com/cmc.js
 ||cdn.cuty.io/fps.js
