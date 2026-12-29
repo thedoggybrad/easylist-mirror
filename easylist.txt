@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612291352
+! Version: 202612291403
 ! Title: EasyList
-! Last modified: 29 Dec 2026 13:52 UTC
+! Last modified: 29 Dec 2026 14:03 UTC
 ! Expires: 4 days (update frequency)
-! Commit: d2e46afdc07c050c0515a93826bfdd2a083ae1aa
+! Commit: d9303e7bb37fb0479de9c341c1b4da911fe68962
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -878,6 +878,8 @@ wss://www.*.xyz/ws^$third-party
 /in/track?data=
 /senddata?site=banner
 /senddata?site=inpage
+! NameSilo ab1n.net CNAME adserver
+/splash.php?*idzone=
 ! propu.sh variants
 /ntfc.php?$script
 ! Clickadu servers
@@ -63380,6 +63382,7 @@ browsershots.org#@#.advert_area
 ||ycudnnaaoxwuo.space^
 ||ycuhegvfjtifp.site^
 ||ycuixpwkugaot.space^
+||ycuyzvhjqmjso.space^
 ||ycvhkfhflhirq.online^
 ||ycwkyxuspaxhm.space^
 ||ycwsiwxfokyhn.site^
