@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: mkjpwrzV28c/WhRG7XU4Lg
-! Version: 202612291212
+! Checksum: ceCyEcDW1JNI5teE215ZSg
+! Version: 202612291222
 ! Title: Dandelion Sprout's Nordic Filters+EasyList
-! Last modified: 29 Dec 2026 12:12 UTC
+! Last modified: 29 Dec 2026 12:22 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md
 !
@@ -53458,6 +53458,7 @@ browsershots.org#@#.advert_area
 ||oqisfnvewbcaz.online^
 ||oqkbvcvsokqjc.online^
 ||oqladzzieevrm.online^
+||oqlqkyzyznwzq.website^
 ||oqmiadfkmlcwz.website^
 ||oqmjiikaoomyy.online^
 ||oqmobxwufwu.in^
@@ -89583,6 +89584,7 @@ cooljugator.com##[data-fuse]
 cumbriacrack.com,euromaidanpress.com##[data-hbwrap]
 tvzoneuk.com##[data-hook="HtmlComponent"]
 blackbeltmag.com##[data-hook="bgLayers"]
+twitter.com,x.com##[data-href^="/search"][data-href*="src=promoted_trend_click"]
 hackster.io##[data-hypernova-key="ModularAd"]
 forbes.com##[data-id="ad-container"]
 health.clevelandclinic.org##[data-identity*="billboard-ad"]
