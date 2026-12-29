@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: qqknkdHofKQAKob2xP0exQ
-! Version: 202612291341
+! Checksum: y4ckDA9aU/WngbshQgV6ww
+! Version: 202612291352
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 29 Dec 2026 13:41 UTC
+! Last modified: 29 Dec 2026 13:52 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -7788,6 +7788,7 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 ! news
 vk.ru#?##spa_layout_content > div[style="z-index: 1100;"]:-abp-has(h2 > span + span)
 kutv.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, filterAndSortMediaOptions)
+ku66.ru##+js(set-cookie, ku66.ru, false)
 ku66.ru##[data-ad-load-state]
 ku66.ru##div[class*="hidden"] > .relative.block
 !
