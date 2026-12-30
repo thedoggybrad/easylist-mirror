@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: UoECTycQwtvvA5BbdXCHrA
-! Version: 202612301641
+! Checksum: 17lr9VHBRaBfWR4X+hg/uA
+! Version: 202612301651
 ! Title: ABP filters
-! Last modified: 30 Dec 2026 16:41 UTC
+! Last modified: 30 Dec 2026 16:51 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -3294,7 +3294,7 @@ youporn.com#$#abort-on-property-read zone_underplayer; abort-on-property-read zo
 pornhub.*,tube8.*#$#abort-on-property-read HTMLElement.prototype.attachShadow; override-property-read page_params.holiday_promo_prem true;
 theyarehuge.com#$#abort-on-property-read Element.prototype.attachShadow
 ! #CV-663
-thegatewaypundit.com,wltreport.com,wnd.com,100percentfedup.com,thelibertydaily.com,toptenz.net,thehayride.com,telexplorer.com.ar,americanlookout.com,protrumpnews.com,fastweather.com,naturalblaze.com,conservativegateway.com,welovetrump.com,feedsnorth.com,mamieastuce.com,beforeitsnews.com,procoinnews.com#$#replace-argument JSON.parse 0 /"unit_list_/ '"x_unit_list_'; replace-argument String.prototype.replace 0 '/^"(?:unit_list|observe)"$/' '"x"'; replace-argument JSON.parse 0 '/"(?:unit_[a-z0-9_]*list[a-z0-9_]*|observe_[a-z0-9]+|exclude_url_list|ad_to_(?:link|sprite))"/' '"x"'
+thegatewaypundit.com,wltreport.com,wnd.com,100percentfedup.com,thelibertydaily.com,toptenz.net,thehayride.com,telexplorer.com.ar,americanlookout.com,protrumpnews.com,fastweather.com,naturalblaze.com,conservativegateway.com,welovetrump.com,feedsnorth.com,mamieastuce.com,beforeitsnews.com,procoinnews.com#$#replace-argument JSON.parse 0 /"unit_list_/ '"x_unit_list_'; replace-argument String.prototype.replace 0 '/^"(?:unit_list|observe)"$/' '"x"'; replace-argument JSON.parse 0 '/"(?:unit_[a-z0-9_]*list[a-z0-9_]*|observe_[a-z0-9]+|exclude_url_list|ad_to_(?:link|sprite))"/' '"x"'; replace-argument JSON.parse 0 '/^[{].*"(?:sprite_width|link_redirect_url|[a-z0-9_]*unit_[a-z0-9_]*list|[a-z0-9_]*ad_to_sprite[a-z0-9_]*)".*[}]$/s' '{}'
 ! #CV-673
 hotmovs.com##div[class^="vda-closeplay"]
 beeg.com,hdzog.com,hotmovs.com,oral-amateure.com,upornia.com,voyeurhit.com#$#abort-on-property-write ads_priv
@@ -4129,7 +4129,6 @@ virginiatech.sportswar.com#$#hide-if-matches-xpath './/a[contains(@href,"bit.ly"
 hqq.to###thispays {remove:true;}
 hqq.to##iframe[class="ppxls_awersd"] {remove:true;}
 hqq.to###bigplaybutxt {remove:true;}
-thegatewaypundit.com#$#abort-on-property-read navigator.userAgent false; abort-current-inline-script JSON.parse /decodeURI/
 updown.*#$#timer-override 1 offsetHeight noop timeout
 updown.*#$#hide-if-matches-xpath '//div[contains(@style,"z-index: 2147483647")]/ancestor-or-self::*[1]'
 hurawatch.*#$#prevent-listener '/break;case \\$/';
@@ -4257,6 +4256,9 @@ asiansex.life#$#hide-if-matches-xpath '//div[contains(@class,"full-bn")][.//img[
 viper.to#$#abort-current-inline-script Document.prototype.createElement 'var pick = banners'
 ||stellar.rip/api/ui/assets/*$script
 ||stats.mapple.fun^$xmlhttprequest,ping,domain=stellar.rip
+thothd.com#$#abort-on-property-read player_obj.conf.protect_block_html
+||thothd.com/cdn/ads-loader.js^$script
+||thothd.com/ads/native/
 ! Video ads
 3movs.com#$#override-property-read adman_preroll_disabled 1
 xhamster.*,xhamster1.desi,xhamster2.com,xhamster3.com,xhamster19.com,xhaccess.com,xhopen.com,xhbig.com,xhvid.com,xhtotal.com,xhofficial.com,xhspot.com,megaxh.com,xhwebsite.com#$#replace-xhr-response <Ad <Xd VAST; replace-fetch-response <Ad <Xd VAST
