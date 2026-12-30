@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: IJdEnP4tzlmshDBzD4aV0A
-! Version: 202612300842
+! Checksum: 0K7888lLQLxn43lxrePKCQ
+! Version: 202612300852
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 30 Dec 2026 08:42 UTC
+! Last modified: 30 Dec 2026 08:52 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -7790,15 +7790,22 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 vk.ru#?##spa_layout_content > div[style="z-index: 1100;"]:-abp-has(h2 > span + span)
 kutv.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, filterAndSortMediaOptions)
 ku66.ru##+js(set-cookie, ku66.ru, false)
+ixbt.com##.branding__disclosure
 championat.com,championat.ru##.mc-banner
 radikal.host##.rh-iv-banner
 ku66.ru##[data-ad-load-state]
 ixbt.com,ixbt.games,ixbt.pro##[data-unit]
 ku66.ru##div[class*="hidden"] > .relative.block
 ixbt.com,ixbt.games,ixbt.pro##div[data-adv-box]
+www.ixbt.com##html:not([data-design="classic"]) > body:style(background-color: inherit !important)
+www.ixbt.com##html[data-design="classic"] > body:style(background-color: #ffffff !important)
 !
 ! сетевые правила
 ! news
+||avatars.mds.yandex.net/get-adfox-content/$domain=abw.by|ixbt.com|ixbt.games|ixbt.pro
+||ixbt.*/build/earlyhb/early-ads-adfox-
+||ixbt.com/api/prism/
+||ixbt.su/ixbt-images/
 ||ku66.ru/api/ads/
 ||ku66.ru/uploads/ads/
 !
