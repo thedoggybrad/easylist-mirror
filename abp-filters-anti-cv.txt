@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: eJPNiNOAmjTUNcz6gxT0bg
-! Version: 202612301202
+! Checksum: 1Kn3TWiTq4Qr5i2L0yoAiA
+! Version: 202612301212
 ! Title: ABP filters
-! Last modified: 30 Dec 2026 12:02 UTC
+! Last modified: 30 Dec 2026 12:12 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -4502,6 +4502,8 @@ onvista.de#$#hide-if-contains /^W[^a-z]*e[^a-z]*r[^a-z]*b[^a-z]*u[^a-z]*n[^a-z]*
 ||xnxx-sexfilme.com/*froload.js?v=2^$domain=xnxx-sexfilme.com
 ||pushpad.xyz^$third-party,domain=xnxx-sexfilme.com
 chip.de##a:has(img[src*="quadro.burda-forward.de/ctf/"][alt=""]:not([srcset]):not([loading]):not([data-hk]):not([data-qa-channel-promo-banner-image]))
+windowspro.de##.wip-node-content .field--name-body > div:has(> span > div[id]):has(> script)
+windowspro.de##article.node--view-mode-teaser:not([class*="node--type-"])
 ! *** abp-filters-anti-cv:hebrew.txt ***
 ! #CV-890
 sheee.co.il,walla.co.il##iframe[id]:not([src])[frameborder="0"][scrolling="no"]:not(#rufous-sandbox)
