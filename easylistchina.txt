@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: z0JVW26MC73sFEw9Pe2cjg
-! Version: 202701011512
+! Checksum: MvU33dsTJ8i3BLT/PJiHSg
+! Version: 202701011522
 ! Title: EasyList China
-! Last modified: 01 Jan 2027 15:12 UTC
+! Last modified: 01 Jan 2027 15:22 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/easylistchina/
 !
@@ -10037,6 +10037,8 @@ meijutt.*/js/pcjs/
 ||huijiwiki.com/api/advertising/
 !------------------------Specific element hiding rules------------------------!
 159i.net##.a3
+kdslife.com##.game-zone-ad
+kdslife.com##.sb-header-banner
 ping0.cc###adkright
 ping0.cc##.xfeles
 webkaka.com###adMatrixContainer
@@ -17450,9 +17452,9 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 torkitty.com,torrentkitty.app,torrentkitty.io,torrentkitty.lol,torrentkitty.net,torrentkitty.se,torrentkitty.tv##a[href*="/aff_"]
 !#u
 !#vikacg.com
-vikacg.cc,vikacg.com##a.w-full[data-ad-index]
-vikacg.com##a[href^="http"] > img[src*="/assets/moonlight/"]
-vikacg.com##div[role="link"] > img[src*="/assets/moonlight/"]
+vikacg.work,vikacg.com##a.w-full[data-ad-index]
+vikacg.work,vikacg.com##a[href^="http"] > img[src*="/assets/moonlight/"]
+vikacg.work,vikacg.com##div[role="link"] > img[src*="/assets/moonlight/"]
 !#webkaka.com
 webkaka.com##.pNavigateAd
 webkaka.com##.pTopTextAd
