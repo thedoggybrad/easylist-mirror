@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: qAt4iSyd57BuwnAGK0B+bQ
-! Version: 202701010732
+! Checksum: LF6OvK2c+XBcG65GIY59lQ
+! Version: 202701010741
 ! Title: ABPVN List
-! Last modified: 01 Jan 2027 07:32 UTC
+! Last modified: 01 Jan 2027 07:41 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://abpvn.com/
 !
@@ -10,8 +10,8 @@
 !
 ! *** abpvn:filter/abpvn.txt ***
 ! id: D4028CDD-3D39-4624-ACC7-8140F4EC3888
-! Last modified: 31 Dec 2026 16:38:25 UTC+7
-! Diff-Path: patches/20261231163825426.patch#abpvn
+! Last modified: 01 Jan 2027 14:37:32 UTC+7
+! Diff-Path: patches/20270101143732705.patch#abpvn
 ! Diff-Expires: 60 minutes
 !
 ! ABPVN List filter
@@ -166,6 +166,7 @@ $popup,domain=truyenfull.live
 ||lauphimhay.com/ads/ads.min.js
 ||lh3.googleusercontent.com/*=s0$image,domain=animevietsub.zone|googleapiscdn.com
 ||listnhacai88.com^*.gif$image
+||lyngflix.xyz/api/ad-banner$xhr,~third-party
 ||media.chuoichientv.net/media/20260606_121404_9d4f2849.jpg$image
 ||media.chuoichientv.net^*.gif$domain=live16.chuoichientv.me
 ||media.nghean24h.vn$image,domain=nghean24h.vn
