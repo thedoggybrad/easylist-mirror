@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: hQsBLsqH8265CAzS1XSQtw
-! Version: 202701011431
+! Checksum: oDFZncrBUqbWPZOujrYY8g
+! Version: 202701011442
 ! Title: EasyList China
-! Last modified: 01 Jan 2027 14:31 UTC
+! Last modified: 01 Jan 2027 14:42 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/easylistchina/
 !
@@ -10037,6 +10037,9 @@ meijutt.*/js/pcjs/
 ||huijiwiki.com/api/advertising/
 !------------------------Specific element hiding rules------------------------!
 159i.net##.a3
+ping0.cc###adkright
+ping0.cc##.xfeles
+webkaka.com###adMatrixContainer
 oursogo.com###wp > .none
 oursogo.com##.mn > .none
 169bbs.com##.t_f > div[style="text-align:center;overflow:hidden;margin-bottom:10px;"]
@@ -10239,7 +10242,6 @@ mianhuatang520.com###addiv2
 iqiyi.com###adflash
 eol.cn###adfloat_l
 eol.cn###adfloat_r
-ping0.cc###adjright
 51live.com###adquality
 ahtv.cn,frdic.com,huasing.net,it168.com,qinbing.cn###ads
 nownews.com###ads-footer-bar
@@ -12163,7 +12165,7 @@ ifeng.com##.cont_bottom_YySmall
 u-car.com.tw##.contad
 dragon-guide.net##.container > .gutter:first-child
 zxzjtv.com##.container > .none
-supercloudsms.com##.container > a > img
+supercloudsms.com##.container > img
 ygdy8.cc##.container > a[href^="/"]
 vpsdx.com##.container-fluid > .gsfha3 > .gsfha3
 78dm.net##.container-fluid > a[href*=".taobao.com"]
@@ -14095,7 +14097,6 @@ sohu.com##.x-adv-pause-nonlinear-panel
 liaoxuefeng.com##.x-sponsor
 tongxiang.net##.x15sdv.display_3_3
 sina.cn##.xc_da
-ping0.cc##.xeeles
 bejson.com##.xf2-gg-left
 uuzzw.com##.xgtj-recom
 xinhuanet.com##.xhdf_moreAdv
