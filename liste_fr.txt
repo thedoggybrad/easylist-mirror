@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: +VKONh+1jJbV75TlsgD89Q
-! Version: 202701012052
+! Checksum: y6LDVWC1wwCl2kilvmTq6A
+! Version: 202701012102
 ! Title: Liste FR
-! Last modified: 01 Jan 2027 20:52 UTC
+! Last modified: 01 Jan 2027 21:02 UTC
 ! Expires: 1 days (fréquence des mises a jour automatiques)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=91
 !
@@ -12747,12 +12747,13 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ##.zone_pub_orange
 ##.zonepub
 ##[class*="-ad-placeholder-"]
+##[class^="optidigital-ad"]
 ##[data-ad-position]
 ##[data-ad-text]
 ##[id^="adswidget"]
 ##[id^="dfp_ban_"]
 ##[id^="dfp_banner"]
-##[id^="optidigital-adslot"]
+##[id^="optidigital-ad"]
 ##a[href*=".ajrkm3.com/"]
 ##a[href*=".antfa.link/"]
 ##a[href*=".antj.link/"]
@@ -14038,6 +14039,7 @@ jeu.fr##[data-fallback-type="image"]
 frandroid.com##[data-gtm-bic]
 qub.ca##[data-hide-empty-ads]
 cheriefm.fr##[data-page-builder--block-analytics-block-title-value="ad"]
+bevolt.com##[data-ref="billboard"]
 manomano.fr##[data-sponsored-product]
 dealabs.com##[data-t="bannerAd"]
 leboncoin.fr##[data-test-id^="advertising"]
