@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202701020221
+! Version: 202701020243
 ! Title: Fanboy's Anti-Newsletter List
-! Last modified: 02 Jan 2027 02:21 UTC
+! Last modified: 02 Jan 2027 02:43 UTC
 ! Expires: 4 days (update frequency)
-! Commit: a1fb4fa8f77934e81310ee2fd49ff783467845ad
+! Commit: d024b1c1f06ace9983a8535ac48d337bafed9c96
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -4177,6 +4177,7 @@ newser.com##article > div > .NewsletterPromoBox
 refinery29.com##aside
 cfe.dev##aside.sticky.top-\[114px\].mt-12
 decisiondeskhq.com##astro-island[component-url*="/_astro/Newsletter."]
+bitwarden.com#?#.callout:has-text(sign up)
 cars.com##cars-newsletter-signup
 dansinker.com#?#.bg-orange-200:has-text(I write about)
 blockworks.co##div > .p-10.gap-4
